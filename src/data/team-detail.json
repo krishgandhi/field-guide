@@ -513,12 +513,12 @@
               "draftedBy": "2024: Rd 1, Pk 30 (BAL)"
             },
             {
-              "id": "3126356",
-              "name": "Marlon Humphrey",
+              "id": "4575483",
+              "name": "T.J. Tampa",
               "label": "CB",
-              "debutYear": 2017,
-              "experience": 10,
-              "draftedBy": "2017: Rd 1, Pk 16 (BAL)"
+              "debutYear": null,
+              "experience": 3,
+              "draftedBy": "2024: Rd 4, Pk 130 (BAL)"
             }
           ],
           "rank": 28,
@@ -1486,8 +1486,8 @@
               "draftedBy": null
             },
             {
-              "id": "4808839",
-              "name": "Isaiah Bond",
+              "id": "4601080",
+              "name": "Raheim Sanders",
               "label": "KR",
               "debutYear": null,
               "experience": 2,
@@ -2982,12 +2982,12 @@
         "specialTeams": {
           "players": [
             {
-              "id": "3055899",
-              "name": "Harrison Butker",
+              "id": "15683",
+              "name": "Justin Tucker",
               "label": "K",
-              "debutYear": 2017,
-              "experience": 10,
-              "draftedBy": "2017: Rd 7, Pk 233 (CAR)"
+              "debutYear": 2012,
+              "experience": 13,
+              "draftedBy": null
             },
             {
               "id": "4832955",
@@ -3813,12 +3813,12 @@
               "draftedBy": "2019: Rd 1, Pk 8 (DET)"
             },
             {
-              "id": "4239140",
-              "name": "Ryan Van Demark",
+              "id": "4361985",
+              "name": "Christian Darrisaw",
               "label": "OT",
               "debutYear": null,
-              "experience": 4,
-              "draftedBy": null
+              "experience": 6,
+              "draftedBy": "2021: Rd 1, Pk 23 (MIN)"
             }
           ],
           "rank": 30,
@@ -3977,20 +3977,20 @@
               "draftedBy": "2021: Rd 4, Pk 120 (NE)"
             },
             {
-              "id": "4047646",
-              "name": "A.J. Brown",
-              "label": "WR",
-              "debutYear": 2019,
-              "experience": 8,
-              "draftedBy": "2019: Rd 2, Pk 51 (TEN)"
-            },
-            {
               "id": "2991662",
               "name": "Mack Hollins",
               "label": "WR",
               "debutYear": 2017,
               "experience": 10,
               "draftedBy": "2017: Rd 4, Pk 118 (PHI)"
+            },
+            {
+              "id": "4427095",
+              "name": "DeMario Douglas",
+              "label": "WR",
+              "debutYear": null,
+              "experience": 4,
+              "draftedBy": "2023: Rd 6, Pk 210 (NE)"
             },
             {
               "id": "3046439",
