@@ -200,6 +200,15 @@
       "pointsAgainst": 200,
       "conferenceRank": 7
     },
+    "CAR": {
+      "wins": 6,
+      "losses": 5,
+      "ties": 0,
+      "pointDifferential": 3,
+      "pointsFor": 292,
+      "pointsAgainst": 289,
+      "conferenceRank": 4
+    },
     "GB": {
       "wins": 6,
       "losses": 5,
@@ -217,15 +226,6 @@
       "pointsFor": 240,
       "pointsAgainst": 195,
       "conferenceRank": 9
-    },
-    "CAR": {
-      "wins": 5,
-      "losses": 5,
-      "ties": 0,
-      "pointDifferential": -15,
-      "pointsFor": 254,
-      "pointsAgainst": 269,
-      "conferenceRank": 4
     },
     "WSH": {
       "wins": 5,
@@ -256,11 +256,11 @@
     },
     "TB": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointDifferential": 14,
-      "pointsFor": 223,
-      "pointsAgainst": 209,
+      "pointDifferential": -4,
+      "pointsFor": 243,
+      "pointsAgainst": 247,
       "conferenceRank": 13
     },
     "ATL": {

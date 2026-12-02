@@ -1,6 +1,52 @@
 {
   "candidates": [
     {
+      "id": "50656723",
+      "headline": "Cowboys waive pass rusher Von Miller, NFL's active sacks leader",
+      "description": "The Cowboys have waived eight-time Pro Bowler Von Miller, who had signed a one-year contract with the team in the offseason.",
+      "published": "2026-12-01",
+      "likelyKind": "transaction",
+      "teams": [
+        "Dallas Cowboys"
+      ],
+      "teamIds": [
+        "DAL"
+      ],
+      "players": [
+        {
+          "id": "13976",
+          "name": "Von Miller",
+          "position": "Linebacker",
+          "currentTeam": "DAL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader",
+      "attempts": 0
+    },
+    {
+      "id": "50654574",
+      "headline": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday",
+      "description": "The Giants waived safety Jason Pinnock after he was a healthy scratch for Sunday's win over the Colts.",
+      "published": "2026-12-01",
+      "likelyKind": "transaction",
+      "teams": [
+        "New York Giants"
+      ],
+      "teamIds": [
+        "NYG"
+      ],
+      "players": [
+        {
+          "id": "4240706",
+          "name": "Jason Pinnock",
+          "position": "Safety",
+          "currentTeam": "NYG"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+      "attempts": 0
+    },
+    {
       "id": "50647954",
       "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
       "description": "The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade.",
@@ -1035,7 +1081,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50459330/broncos-say-trade-chargers-lb-henley-not-finalized",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50456881",
       "headline": "Veteran WR Keenan Allen feeling energized by trade to 49ers",
@@ -1057,7 +1105,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50456881/veteran-wr-keenan-allen-feels-energized-trade-49ers",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-02"
     },
     {
       "id": "50456405",
@@ -1080,10 +1130,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50456405/fernando-mendoza-relishes-once-life-opportunity-raiders-starting-qb",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-02"
+    },
     {
       "id": "50455775",
       "headline": "Kirk Cousins makes first comments on Minnesota trade at Great Clips",
@@ -3974,62 +4024,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-02"
-    },
-    {
-      "id": "50219961",
-      "headline": "Mayfield to practice this week but Buccaneers to prep as if Daniels will play",
-      "description": "Baker Mayfield will return to practice Wednesday for the Buccaneers, but the team will prepare as if Jalon Daniels will start at QB, coach Todd Bowles said.",
-      "published": "2026-10-19",
-      "likelyKind": "role",
-      "teams": [
-        "Tampa Bay Buccaneers"
-      ],
-      "teamIds": [
-        "TB"
-      ],
-      "players": [
-        {
-          "id": "3052587",
-          "name": "Baker Mayfield",
-          "position": "Quarterback",
-          "currentTeam": "TB"
-        },
-        {
-          "id": "4596472",
-          "name": "Jalon Daniels",
-          "position": "Quarterback",
-          "currentTeam": "TB"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50219961/mayfield-practice-buccaneers-prep-daniels-play",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-01"
-    },
-    {
-      "id": "50218623",
-      "headline": "What does firing GM Ballard mean for Colts coach Steichen?",
-      "description": "Carlie Irsay-Gordon made a big change Monday, but is it the first of many as the trade deadline nears?",
-      "published": "2026-10-19",
-      "likelyKind": "transaction",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "3917792",
-          "name": "Daniel Jones",
-          "position": "Quarterback",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50218623/colts-fire-gm-chris-ballard-shane-steichen",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-01"
     }
   ]
 }

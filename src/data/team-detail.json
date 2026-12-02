@@ -75,11 +75,11 @@
             },
             "_sacks": {
               "value": "32",
-              "rank": 7
+              "rank": 9
             },
             "yards per carry": {
               "value": "4.1",
-              "rank": 17
+              "rank": 18
             },
             "yards per pass": {
               "value": "5.8",
@@ -170,17 +170,17 @@
               "draftedBy": "2023: Rd 4, Pk 112 (NE)"
             },
             {
-              "id": "4039050",
-              "name": "Devin Duvernay",
+              "id": "4570738",
+              "name": "Ke'Shawn Williams",
               "label": "KR",
-              "debutYear": 2020,
-              "experience": 6,
-              "draftedBy": "2020: Rd 3, Pk 92 (BAL)"
+              "debutYear": null,
+              "experience": 2,
+              "draftedBy": null
             }
           ],
-          "rank": 8,
+          "rank": 7,
           "score": 4,
-          "note": "Better than most at kicking field goals so far this season, 8th of 32.",
+          "note": "Better than most at kicking field goals so far this season, 7th of 32.",
           "stats": {
             "field goal percentage": {
               "value": "92.0",
@@ -275,7 +275,7 @@
             },
             "rushing touchdowns": {
               "value": "12",
-              "rank": 10
+              "rank": 12
             },
             "passing touchdowns": {
               "value": "11",
@@ -333,13 +333,13 @@
               "draftedBy": "2020: Rd 1, Pk 9 (JAX)"
             }
           ],
-          "rank": 24,
+          "rank": 23,
           "score": 2,
-          "note": "Below average for points allowed so far this season, 24th of 32.",
+          "note": "Below average for points allowed so far this season, 23rd of 32.",
           "stats": {
             "sacks": {
               "value": "22",
-              "rank": 22
+              "rank": 23
             },
             "takeaways": {
               "value": "10",
@@ -437,13 +437,13 @@
               "draftedBy": "2016: Rd 1, Pk 6 (BAL)"
             }
           ],
-          "rank": 12,
+          "rank": 13,
           "score": 4,
-          "note": "Better than most for points scored so far this season, 12th of 32.",
+          "note": "Better than most for points scored so far this season, 13th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "336",
-              "rank": 3
+              "rank": 4
             },
             "_passAttempts": {
               "value": "360",
@@ -709,9 +709,9 @@
               "draftedBy": "2026: Rd 2, Pk 62 (BUF)"
             }
           ],
-          "rank": 8,
+          "rank": 7,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 8th of 32.",
+          "note": "Better than most for points allowed so far this season, 7th of 32.",
           "stats": {
             "sacks": {
               "value": "24",
@@ -742,9 +742,9 @@
               "draftedBy": null
             }
           ],
-          "rank": 2,
+          "rank": 1,
           "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 2nd of 32.",
+          "note": "Among the best in the league at kicking field goals so far this season — 1st of 32.",
           "stats": {
             "field goal percentage": {
               "value": "96.3",
@@ -813,45 +813,45 @@
               "draftedBy": "2022: Rd 7, Pk 249 (GB)"
             }
           ],
-          "rank": 15,
-          "score": 3,
-          "note": "Middle of the league for points scored so far this season, 15th of 32.",
+          "rank": 8,
+          "score": 4,
+          "note": "Better than most for points scored so far this season, 8th of 32.",
           "stats": {
             "_runAttempts": {
-              "value": "256",
-              "rank": 30
+              "value": "283",
+              "rank": 22
             },
             "_passAttempts": {
-              "value": "373",
-              "rank": 12
+              "value": "402",
+              "rank": 5
             },
             "_sacks": {
-              "value": "32",
-              "rank": 7
+              "value": "34",
+              "rank": 6
             },
             "yards per carry": {
-              "value": "4.1",
-              "rank": 17
+              "value": "4.4",
+              "rank": 10
             },
             "yards per pass": {
-              "value": "7.2",
-              "rank": 17
+              "value": "7.5",
+              "rank": 12
             },
             "rushing touchdowns": {
-              "value": "11",
-              "rank": 14
+              "value": "14",
+              "rank": 8
             },
             "passing touchdowns": {
-              "value": "18",
-              "rank": 13
+              "value": "20",
+              "rank": 11
             },
             "turnovers given away": {
-              "value": "13",
-              "rank": 18
+              "value": "14",
+              "rank": 15
             }
           },
-          "passPlayShare": 62.6,
-          "passPlayShareRank": 5,
+          "passPlayShare": 61.8,
+          "passPlayShareRank": 7,
           "quarterbackCarries": 14
         },
         "defence": {
@@ -897,17 +897,17 @@
               "draftedBy": "2019: Rd 5, Pk 158 (DAL)"
             }
           ],
-          "rank": 20,
+          "rank": 24,
           "score": 2,
-          "note": "Below average for points allowed so far this season, 20th of 32.",
+          "note": "Below average for points allowed so far this season, 24th of 32.",
           "stats": {
             "sacks": {
-              "value": "17",
-              "rank": 32
+              "value": "23",
+              "rank": 21
             },
             "takeaways": {
-              "value": "16",
-              "rank": 9
+              "value": "18",
+              "rank": 5
             }
           }
         },
@@ -935,7 +935,7 @@
           "note": "Better than most at kicking field goals so far this season, 12th of 32.",
           "stats": {
             "field goal percentage": {
-              "value": "89.5",
+              "value": "90.0",
               "rank": 5
             }
           }
@@ -1011,7 +1011,7 @@
             },
             "_passAttempts": {
               "value": "379",
-              "rank": 11
+              "rank": 12
             },
             "_sacks": {
               "value": "26",
@@ -1085,9 +1085,9 @@
               "draftedBy": "2023: Rd 2, Pk 56 (CHI)"
             }
           ],
-          "rank": 11,
+          "rank": 10,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 11th of 32.",
+          "note": "Better than most for points allowed so far this season, 10th of 32.",
           "stats": {
             "sacks": {
               "value": "33",
@@ -1095,7 +1095,7 @@
             },
             "takeaways": {
               "value": "16",
-              "rank": 9
+              "rank": 10
             }
           }
         },
@@ -1199,7 +1199,7 @@
             },
             "_passAttempts": {
               "value": "399",
-              "rank": 5
+              "rank": 6
             },
             "_sacks": {
               "value": "21",
@@ -1227,7 +1227,7 @@
             }
           },
           "passPlayShare": 66.6,
-          "passPlayShareRank": 2,
+          "passPlayShareRank": 1,
           "quarterbackCarries": 34
         },
         "defence": {
@@ -1273,9 +1273,9 @@
               "draftedBy": "2023: Rd 2, Pk 60 (CIN)"
             }
           ],
-          "rank": 10,
+          "rank": 9,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 10th of 32.",
+          "note": "Better than most for points allowed so far this season, 9th of 32.",
           "stats": {
             "sacks": {
               "value": "31",
@@ -1306,9 +1306,9 @@
               "draftedBy": null
             }
           ],
-          "rank": 3,
+          "rank": 2,
           "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 3rd of 32.",
+          "note": "Among the best in the league at kicking field goals so far this season — 2nd of 32.",
           "stats": {
             "field goal percentage": {
               "value": "94.4",
@@ -1383,7 +1383,7 @@
           "stats": {
             "_runAttempts": {
               "value": "277",
-              "rank": 25
+              "rank": 26
             },
             "_passAttempts": {
               "value": "361",
@@ -1399,7 +1399,7 @@
             },
             "yards per pass": {
               "value": "7.4",
-              "rank": 15
+              "rank": 16
             },
             "rushing touchdowns": {
               "value": "9",
@@ -1411,7 +1411,7 @@
             },
             "turnovers given away": {
               "value": "13",
-              "rank": 18
+              "rank": 19
             }
           },
           "passPlayShare": 60.3,
@@ -1461,9 +1461,9 @@
               "draftedBy": "2021: Rd 2, Pk 33 (JAX)"
             }
           ],
-          "rank": 12,
+          "rank": 11,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 12th of 32.",
+          "note": "Better than most for points allowed so far this season, 11th of 32.",
           "stats": {
             "sacks": {
               "value": "33",
@@ -1571,7 +1571,7 @@
           "stats": {
             "_runAttempts": {
               "value": "324",
-              "rank": 6
+              "rank": 7
             },
             "_passAttempts": {
               "value": "448",
@@ -1583,7 +1583,7 @@
             },
             "yards per carry": {
               "value": "4.1",
-              "rank": 17
+              "rank": 18
             },
             "yards per pass": {
               "value": "7.5",
@@ -1753,9 +1753,9 @@
               "draftedBy": "2017: Rd 1, Pk 20 (DEN)"
             }
           ],
-          "rank": 18,
+          "rank": 19,
           "score": 3,
-          "note": "Middle of the league for points scored so far this season, 18th of 32.",
+          "note": "Middle of the league for points scored so far this season, 19th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "283",
@@ -1775,11 +1775,11 @@
             },
             "yards per pass": {
               "value": "5.9",
-              "rank": 29
+              "rank": 30
             },
             "rushing touchdowns": {
               "value": "12",
-              "rank": 10
+              "rank": 12
             },
             "passing touchdowns": {
               "value": "12",
@@ -1837,9 +1837,9 @@
               "draftedBy": "2023: Rd 3, Pk 83 (DEN)"
             }
           ],
-          "rank": 13,
+          "rank": 12,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 13th of 32.",
+          "note": "Better than most for points allowed so far this season, 12th of 32.",
           "stats": {
             "sacks": {
               "value": "32",
@@ -1947,7 +1947,7 @@
           "stats": {
             "_runAttempts": {
               "value": "324",
-              "rank": 6
+              "rank": 7
             },
             "_passAttempts": {
               "value": "370",
@@ -2129,9 +2129,9 @@
               "draftedBy": "2024: Rd 1, Pk 25 (GB)"
             }
           ],
-          "rank": 22,
+          "rank": 23,
           "score": 2,
-          "note": "Below average for points scored so far this season, 22nd of 32.",
+          "note": "Below average for points scored so far this season, 23rd of 32.",
           "stats": {
             "_runAttempts": {
               "value": "233",
@@ -2139,7 +2139,7 @@
             },
             "_passAttempts": {
               "value": "399",
-              "rank": 5
+              "rank": 6
             },
             "_sacks": {
               "value": "26",
@@ -2167,7 +2167,7 @@
             }
           },
           "passPlayShare": 66,
-          "passPlayShareRank": 3,
+          "passPlayShareRank": 2,
           "quarterbackCarries": 14
         },
         "defence": {
@@ -2213,9 +2213,9 @@
               "draftedBy": "2026: Rd 2, Pk 52 (GB)"
             }
           ],
-          "rank": 16,
+          "rank": 15,
           "score": 3,
-          "note": "Middle of the league for points allowed so far this season, 16th of 32.",
+          "note": "Middle of the league for points allowed so far this season, 15th of 32.",
           "stats": {
             "sacks": {
               "value": "30",
@@ -2223,7 +2223,7 @@
             },
             "takeaways": {
               "value": "21",
-              "rank": 1
+              "rank": 2
             }
           }
         },
@@ -2317,17 +2317,17 @@
               "draftedBy": "2025: Rd 2, Pk 48 (HOU)"
             }
           ],
-          "rank": 9,
+          "rank": 10,
           "score": 4,
-          "note": "Better than most for points scored so far this season, 9th of 32.",
+          "note": "Better than most for points scored so far this season, 10th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "282",
-              "rank": 23
+              "rank": 24
             },
             "_passAttempts": {
               "value": "392",
-              "rank": 8
+              "rank": 9
             },
             "_sacks": {
               "value": "26",
@@ -2355,7 +2355,7 @@
             }
           },
           "passPlayShare": 62.8,
-          "passPlayShareRank": 4,
+          "passPlayShareRank": 3,
           "quarterbackCarries": 34
         },
         "defence": {
@@ -2401,9 +2401,9 @@
               "draftedBy": "2024: Rd 2, Pk 42 (HOU)"
             }
           ],
-          "rank": 15,
+          "rank": 14,
           "score": 3,
-          "note": "Middle of the league for points allowed so far this season, 15th of 32.",
+          "note": "Middle of the league for points allowed so far this season, 14th of 32.",
           "stats": {
             "sacks": {
               "value": "35",
@@ -2434,9 +2434,9 @@
               "draftedBy": null
             }
           ],
-          "rank": 7,
-          "score": 4,
-          "note": "Better than most at kicking field goals so far this season, 7th of 32.",
+          "rank": 6,
+          "score": 5,
+          "note": "Among the best in the league at kicking field goals so far this season — 6th of 32.",
           "stats": {
             "field goal percentage": {
               "value": "92.3",
@@ -2505,17 +2505,17 @@
               "draftedBy": "2022: Rd 3, Pk 77 (IND)"
             }
           ],
-          "rank": 20,
+          "rank": 21,
           "score": 2,
-          "note": "Below average for points scored so far this season, 20th of 32.",
+          "note": "Below average for points scored so far this season, 21st of 32.",
           "stats": {
             "_runAttempts": {
               "value": "335",
-              "rank": 4
+              "rank": 5
             },
             "_passAttempts": {
               "value": "380",
-              "rank": 10
+              "rank": 11
             },
             "_sacks": {
               "value": "28",
@@ -2523,7 +2523,7 @@
             },
             "yards per carry": {
               "value": "4.3",
-              "rank": 12
+              "rank": 13
             },
             "yards per pass": {
               "value": "5.7",
@@ -2719,7 +2719,7 @@
             },
             "rushing touchdowns": {
               "value": "13",
-              "rank": 9
+              "rank": 11
             },
             "passing touchdowns": {
               "value": "22",
@@ -2783,11 +2783,11 @@
           "stats": {
             "sacks": {
               "value": "21",
-              "rank": 27
+              "rank": 28
             },
             "takeaways": {
               "value": "17",
-              "rank": 7
+              "rank": 8
             }
           }
         },
@@ -2810,9 +2810,9 @@
               "draftedBy": "2015: Rd 2, Pk 54 (DET)"
             }
           ],
-          "rank": 5,
+          "rank": 4,
           "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 5th of 32.",
+          "note": "Among the best in the league at kicking field goals so far this season — 4th of 32.",
           "stats": {
             "field goal percentage": {
               "value": "92.6",
@@ -2881,9 +2881,9 @@
               "draftedBy": null
             }
           ],
-          "rank": 10,
+          "rank": 11,
           "score": 4,
-          "note": "Better than most for points scored so far this season, 10th of 32.",
+          "note": "Better than most for points scored so far this season, 11th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "295",
@@ -2907,7 +2907,7 @@
             },
             "rushing touchdowns": {
               "value": "12",
-              "rank": 10
+              "rank": 12
             },
             "passing touchdowns": {
               "value": "22",
@@ -2971,7 +2971,7 @@
           "stats": {
             "sacks": {
               "value": "22",
-              "rank": 22
+              "rank": 23
             },
             "takeaways": {
               "value": "15",
@@ -3079,7 +3079,7 @@
             },
             "_passAttempts": {
               "value": "316",
-              "rank": 30
+              "rank": 31
             },
             "_sacks": {
               "value": "41",
@@ -3087,7 +3087,7 @@
             },
             "yards per carry": {
               "value": "4.3",
-              "rank": 12
+              "rank": 13
             },
             "yards per pass": {
               "value": "6.5",
@@ -3159,7 +3159,7 @@
           "stats": {
             "sacks": {
               "value": "18",
-              "rank": 29
+              "rank": 31
             },
             "takeaways": {
               "value": "15",
@@ -3257,17 +3257,17 @@
               "draftedBy": null
             }
           ],
-          "rank": 11,
+          "rank": 12,
           "score": 4,
-          "note": "Better than most for points scored so far this season, 11th of 32.",
+          "note": "Better than most for points scored so far this season, 12th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "335",
-              "rank": 4
+              "rank": 5
             },
             "_passAttempts": {
               "value": "398",
-              "rank": 7
+              "rank": 8
             },
             "_sacks": {
               "value": "16",
@@ -3287,7 +3287,7 @@
             },
             "passing touchdowns": {
               "value": "19",
-              "rank": 11
+              "rank": 12
             },
             "turnovers given away": {
               "value": "16",
@@ -3347,7 +3347,7 @@
           "stats": {
             "sacks": {
               "value": "22",
-              "rank": 22
+              "rank": 23
             },
             "takeaways": {
               "value": "15",
@@ -3445,9 +3445,9 @@
               "draftedBy": "2018: Rd 1, Pk 15 (OAK)"
             }
           ],
-          "rank": 8,
+          "rank": 9,
           "score": 4,
-          "note": "Better than most for points scored so far this season, 8th of 32.",
+          "note": "Better than most for points scored so far this season, 9th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "303",
@@ -3467,7 +3467,7 @@
             },
             "yards per pass": {
               "value": "7.4",
-              "rank": 15
+              "rank": 16
             },
             "rushing touchdowns": {
               "value": "6",
@@ -3479,7 +3479,7 @@
             },
             "turnovers given away": {
               "value": "14",
-              "rank": 14
+              "rank": 15
             }
           },
           "passPlayShare": 60.4,
@@ -3562,9 +3562,9 @@
               "draftedBy": "2024: Rd 6, Pk 208 (LV)"
             }
           ],
-          "rank": 6,
+          "rank": 5,
           "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 6th of 32.",
+          "note": "Among the best in the league at kicking field goals so far this season — 5th of 32.",
           "stats": {
             "field goal percentage": {
               "value": "92.6",
@@ -3639,19 +3639,19 @@
           "stats": {
             "_runAttempts": {
               "value": "282",
-              "rank": 23
+              "rank": 24
             },
             "_passAttempts": {
               "value": "315",
-              "rank": 31
+              "rank": 32
             },
             "_sacks": {
               "value": "34",
-              "rank": 5
+              "rank": 6
             },
             "yards per carry": {
               "value": "4.2",
-              "rank": 15
+              "rank": 16
             },
             "yards per pass": {
               "value": "6.4",
@@ -3663,11 +3663,11 @@
             },
             "passing touchdowns": {
               "value": "8",
-              "rank": 30
+              "rank": 31
             },
             "turnovers given away": {
               "value": "14",
-              "rank": 14
+              "rank": 15
             }
           },
           "passPlayShare": 55.8,
@@ -3717,13 +3717,13 @@
               "draftedBy": "2023: Rd 2, Pk 44 (IND)"
             }
           ],
-          "rank": 21,
+          "rank": 20,
           "score": 2,
-          "note": "Below average for points allowed so far this season, 21st of 32.",
+          "note": "Below average for points allowed so far this season, 20th of 32.",
           "stats": {
             "sacks": {
               "value": "18",
-              "rank": 29
+              "rank": 31
             },
             "takeaways": {
               "value": "12",
@@ -3915,7 +3915,7 @@
             },
             "takeaways": {
               "value": "21",
-              "rank": 1
+              "rank": 2
             }
           }
         },
@@ -4009,9 +4009,9 @@
               "draftedBy": "2025: Rd 1, Pk 4 (NE)"
             }
           ],
-          "rank": 14,
+          "rank": 15,
           "score": 3,
-          "note": "Middle of the league for points scored so far this season, 14th of 32.",
+          "note": "Middle of the league for points scored so far this season, 15th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "311",
@@ -4027,7 +4027,7 @@
             },
             "yards per carry": {
               "value": "4.2",
-              "rank": 15
+              "rank": 16
             },
             "yards per pass": {
               "value": "8.1",
@@ -4149,12 +4149,12 @@
         "offence": {
           "players": [
             {
-              "id": "4360689",
-              "name": "Tyler Shough",
+              "id": "4426339",
+              "name": "Spencer Rattler",
               "label": "QB",
               "debutYear": null,
-              "experience": 2,
-              "draftedBy": "2025: Rd 2, Pk 40 (NO)"
+              "experience": 3,
+              "draftedBy": "2024: Rd 5, Pk 150 (NO)"
             },
             {
               "id": "4239996",
@@ -4197,13 +4197,13 @@
               "draftedBy": "2025: Rd 1, Pk 9 (NO)"
             }
           ],
-          "rank": 23,
+          "rank": 24,
           "score": 2,
-          "note": "Below average for points scored so far this season, 23rd of 32.",
+          "note": "Below average for points scored so far this season, 24th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "274",
-              "rank": 26
+              "rank": 27
             },
             "_passAttempts": {
               "value": "425",
@@ -4211,7 +4211,7 @@
             },
             "_sacks": {
               "value": "31",
-              "rank": 10
+              "rank": 11
             },
             "yards per carry": {
               "value": "3.7",
@@ -4234,9 +4234,9 @@
               "rank": 5
             }
           },
-          "passPlayShare": 66.8,
-          "passPlayShareRank": 1,
-          "quarterbackCarries": 47
+          "passPlayShare": 62.5,
+          "passPlayShareRank": 4,
+          "quarterbackCarries": 0
         },
         "defence": {
           "players": [
@@ -4281,9 +4281,9 @@
               "draftedBy": "2022: Rd 3, Pk 68 (CLE)"
             }
           ],
-          "rank": 23,
+          "rank": 22,
           "score": 2,
-          "note": "Below average for points allowed so far this season, 23rd of 32.",
+          "note": "Below average for points allowed so far this season, 22nd of 32.",
           "stats": {
             "sacks": {
               "value": "30",
@@ -4385,9 +4385,9 @@
               "draftedBy": "2020: Rd 1, Pk 4 (NYG)"
             }
           ],
-          "rank": 13,
-          "score": 4,
-          "note": "Better than most for points scored so far this season, 13th of 32.",
+          "rank": 14,
+          "score": 3,
+          "note": "Middle of the league for points scored so far this season, 14th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "312",
@@ -4399,7 +4399,7 @@
             },
             "_sacks": {
               "value": "33",
-              "rank": 6
+              "rank": 8
             },
             "yards per carry": {
               "value": "3.9",
@@ -4407,11 +4407,11 @@
             },
             "yards per pass": {
               "value": "7.2",
-              "rank": 17
+              "rank": 18
             },
             "rushing touchdowns": {
               "value": "11",
-              "rank": 14
+              "rank": 15
             },
             "passing touchdowns": {
               "value": "15",
@@ -4469,13 +4469,13 @@
               "draftedBy": "2021: Rd 3, Pk 76 (NO)"
             }
           ],
-          "rank": 14,
-          "score": 3,
-          "note": "Middle of the league for points allowed so far this season, 14th of 32.",
+          "rank": 13,
+          "score": 4,
+          "note": "Better than most for points allowed so far this season, 13th of 32.",
           "stats": {
             "sacks": {
               "value": "20",
-              "rank": 28
+              "rank": 29
             },
             "takeaways": {
               "value": "15",
@@ -4587,7 +4587,7 @@
             },
             "_sacks": {
               "value": "35",
-              "rank": 4
+              "rank": 5
             },
             "yards per carry": {
               "value": "4.0",
@@ -4714,7 +4714,7 @@
           "players": [
             {
               "id": "4360698",
-              "name": "Joe Milton",
+              "name": "Joe Milton III",
               "label": "QB",
               "debutYear": null,
               "experience": 3,
@@ -4767,7 +4767,7 @@
           "stats": {
             "_runAttempts": {
               "value": "257",
-              "rank": 29
+              "rank": 30
             },
             "_passAttempts": {
               "value": "355",
@@ -4799,7 +4799,7 @@
             }
           },
           "passPlayShare": 62.1,
-          "passPlayShareRank": 7,
+          "passPlayShareRank": 6,
           "quarterbackCarries": 17
         },
         "defence": {
@@ -4845,9 +4845,9 @@
               "draftedBy": "2024: Rd 1, Pk 22 (PHI)"
             }
           ],
-          "rank": 22,
+          "rank": 21,
           "score": 2,
-          "note": "Below average for points allowed so far this season, 22nd of 32.",
+          "note": "Below average for points allowed so far this season, 21st of 32.",
           "stats": {
             "sacks": {
               "value": "24",
@@ -4878,9 +4878,9 @@
               "draftedBy": null
             }
           ],
-          "rank": 4,
+          "rank": 3,
           "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 4th of 32.",
+          "note": "Among the best in the league at kicking field goals so far this season — 3rd of 32.",
           "stats": {
             "field goal percentage": {
               "value": "92.9",
@@ -4949,21 +4949,21 @@
               "draftedBy": "2024: Rd 1, Pk 20 (PIT)"
             }
           ],
-          "rank": 19,
-          "score": 3,
-          "note": "Middle of the league for points scored so far this season, 19th of 32.",
+          "rank": 20,
+          "score": 2,
+          "note": "Below average for points scored so far this season, 20th of 32.",
           "stats": {
             "_runAttempts": {
               "value": "267",
-              "rank": 27
+              "rank": 28
             },
             "_passAttempts": {
               "value": "381",
-              "rank": 9
+              "rank": 10
             },
             "_sacks": {
               "value": "32",
-              "rank": 7
+              "rank": 9
             },
             "yards per carry": {
               "value": "4.6",
@@ -4993,12 +4993,12 @@
         "defence": {
           "players": [
             {
-              "id": "4682980",
-              "name": "Derrick Harmon",
-              "label": "DT",
+              "id": "4430947",
+              "name": "Yahya Black",
+              "label": "DE",
               "debutYear": null,
               "experience": 2,
-              "draftedBy": "2025: Rd 1, Pk 21 (PIT)"
+              "draftedBy": "2025: Rd 5, Pk 164 (PIT)"
             },
             {
               "id": "13977",
@@ -5043,7 +5043,7 @@
             },
             "takeaways": {
               "value": "17",
-              "rank": 7
+              "rank": 8
             }
           }
         },
@@ -5137,9 +5137,9 @@
               "draftedBy": "2022: Rd 1, Pk 9 (SEA)"
             }
           ],
-          "rank": 21,
+          "rank": 22,
           "score": 2,
-          "note": "Below average for points scored so far this season, 21st of 32.",
+          "note": "Below average for points scored so far this season, 22nd of 32.",
           "stats": {
             "_runAttempts": {
               "value": "318",
@@ -5151,7 +5151,7 @@
             },
             "_sacks": {
               "value": "31",
-              "rank": 10
+              "rank": 11
             },
             "yards per carry": {
               "value": "4.0",
@@ -5167,7 +5167,7 @@
             },
             "passing touchdowns": {
               "value": "19",
-              "rank": 11
+              "rank": 12
             },
             "turnovers given away": {
               "value": "18",
@@ -5409,9 +5409,9 @@
               "draftedBy": "2021: Rd 5, Pk 172 (SF)"
             }
           ],
-          "rank": 9,
+          "rank": 8,
           "score": 4,
-          "note": "Better than most for points allowed so far this season, 9th of 32.",
+          "note": "Better than most for points allowed so far this season, 8th of 32.",
           "stats": {
             "sacks": {
               "value": "26",
@@ -5513,46 +5513,46 @@
               "draftedBy": "2020: Rd 1, Pk 13 (TB)"
             }
           ],
-          "rank": 24,
-          "score": 2,
-          "note": "Below average for points scored so far this season, 24th of 32.",
+          "rank": 18,
+          "score": 3,
+          "note": "Middle of the league for points scored so far this season, 18th of 32.",
           "stats": {
             "_runAttempts": {
-              "value": "322",
-              "rank": 8
+              "value": "339",
+              "rank": 3
             },
             "_passAttempts": {
-              "value": "273",
-              "rank": 32
+              "value": "319",
+              "rank": 30
             },
             "_sacks": {
-              "value": "31",
-              "rank": 10
+              "value": "37",
+              "rank": 4
             },
             "yards per carry": {
-              "value": "5.0",
+              "value": "5.2",
               "rank": 1
             },
             "yards per pass": {
-              "value": "5.9",
+              "value": "6.1",
               "rank": 29
             },
             "rushing touchdowns": {
-              "value": "12",
-              "rank": 10
+              "value": "14",
+              "rank": 8
             },
             "passing touchdowns": {
-              "value": "8",
-              "rank": 30
+              "value": "9",
+              "rank": 29
             },
             "turnovers given away": {
-              "value": "14",
-              "rank": 14
+              "value": "16",
+              "rank": 11
             }
           },
-          "passPlayShare": 50.4,
+          "passPlayShare": 53.1,
           "passPlayShareRank": 32,
-          "quarterbackCarries": 23
+          "quarterbackCarries": 25
         },
         "defence": {
           "players": [
@@ -5597,16 +5597,16 @@
               "draftedBy": "2025: Rd 3, Pk 84 (TB)"
             }
           ],
-          "rank": 7,
-          "score": 4,
-          "note": "Better than most for points allowed so far this season, 7th of 32.",
+          "rank": 16,
+          "score": 3,
+          "note": "Middle of the league for points allowed so far this season, 16th of 32.",
           "stats": {
             "sacks": {
-              "value": "18",
+              "value": "20",
               "rank": 29
             },
             "takeaways": {
-              "value": "21",
+              "value": "22",
               "rank": 1
             }
           }
@@ -5630,13 +5630,13 @@
               "draftedBy": null
             }
           ],
-          "rank": 1,
-          "score": 5,
-          "note": "Among the best in the league at kicking field goals so far this season — 1st of 32.",
+          "rank": 8,
+          "score": 4,
+          "note": "Better than most at kicking field goals so far this season, 8th of 32.",
           "stats": {
             "field goal percentage": {
-              "value": "100.0",
-              "rank": 1
+              "value": "91.7",
+              "rank": 3
             }
           }
         }
@@ -5707,7 +5707,7 @@
           "stats": {
             "_runAttempts": {
               "value": "263",
-              "rank": 28
+              "rank": 29
             },
             "_passAttempts": {
               "value": "353",
@@ -5735,11 +5735,11 @@
             },
             "turnovers given away": {
               "value": "14",
-              "rank": 14
+              "rank": 15
             }
           },
           "passPlayShare": 62.5,
-          "passPlayShareRank": 6,
+          "passPlayShareRank": 5,
           "quarterbackCarries": 38
         },
         "defence": {
@@ -5791,7 +5791,7 @@
           "stats": {
             "sacks": {
               "value": "22",
-              "rank": 22
+              "rank": 23
             },
             "takeaways": {
               "value": "12",
@@ -5907,7 +5907,7 @@
             },
             "yards per carry": {
               "value": "4.3",
-              "rank": 12
+              "rank": 13
             },
             "yards per pass": {
               "value": "6.8",
@@ -5979,7 +5979,7 @@
           "stats": {
             "sacks": {
               "value": "22",
-              "rank": 22
+              "rank": 23
             },
             "takeaways": {
               "value": "20",
