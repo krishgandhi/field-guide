@@ -1,6 +1,118 @@
 {
   "candidates": [
     {
+      "id": "50667780",
+      "headline": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
+      "description": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+      "published": "2026-12-03",
+      "likelyKind": "transaction",
+      "teams": [
+        "New York Giants",
+        "Dallas Cowboys"
+      ],
+      "teamIds": [
+        "NYG",
+        "DAL"
+      ],
+      "players": [
+        {
+          "id": "13976",
+          "name": "Von Miller",
+          "position": "Linebacker",
+          "currentTeam": "NYG"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
+      "attempts": 0
+    },
+    {
+      "id": "50666481",
+      "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
+      "description": "The Broncos waived running back J.K. Dobbins following his suspension last week for \"conduct detrimental.\" He is now subject to waivers.",
+      "published": "2026-12-03",
+      "likelyKind": "transaction",
+      "teams": [
+        "Denver Broncos"
+      ],
+      "teamIds": [
+        "DEN"
+      ],
+      "players": [
+        {
+          "id": "4241985",
+          "name": "J.K. Dobbins",
+          "position": "Running Back",
+          "currentTeam": "DEN"
+        },
+        {
+          "id": "4702555",
+          "name": "Jonah Coleman",
+          "position": "Running Back",
+          "currentTeam": "DEN"
+        },
+        {
+          "id": "4362748",
+          "name": "Tyler Badie",
+          "position": "Running Back",
+          "currentTeam": "DEN"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
+      "attempts": 0
+    },
+    {
+      "id": "50667708",
+      "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
+      "description": "Kevin Stefanski said Michael Penix Jr. will remain Atlanta's QB1, and for now, newly signed Daniel Jones will not see many practice reps.",
+      "published": "2026-12-02",
+      "likelyKind": "transaction",
+      "teams": [
+        "Atlanta Falcons"
+      ],
+      "teamIds": [
+        "ATL"
+      ],
+      "players": [
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "4360423",
+          "name": "Michael Penix Jr.",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
+      "attempts": 0
+    },
+    {
+      "id": "50665450",
+      "headline": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
+      "description": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
+      "published": "2026-12-02",
+      "likelyKind": "role",
+      "teams": [
+        "Cleveland Browns"
+      ],
+      "teamIds": [
+        "CLE"
+      ],
+      "players": [
+        {
+          "id": "4432762",
+          "name": "Shedeur Sanders",
+          "position": "Quarterback",
+          "currentTeam": "CLE"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1",
+      "attempts": 0
+    },
+    {
       "id": "50656723",
       "headline": "Cowboys waive pass rusher Von Miller, NFL's active sacks leader",
       "description": "The Cowboys have waived eight-time Pro Bowler Von Miller, who had signed a one-year contract with the team in the offseason.",
@@ -957,7 +1069,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50472481/jaguars-holding-new-players-jordan-davis-jessie-bates-give-bye",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50471659",
       "headline": "Falcons sign DE Cameron Thomas, CB C.J. Henderson to multiyear extensions",
@@ -985,7 +1099,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50471659/falcons-sign-de-thomas-cb-henderson-multiyear-extensions",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-03"
     },
     {
       "id": "50456429",
@@ -1020,7 +1136,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50456429/jaguars-trade-takeaways-james-gladstone-btj",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-03"
     },
     {
       "id": "50454225",
@@ -1055,7 +1173,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50454225/jets-2026-trade-deadline-garrett-wilson-geno-smith",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-03"
     },
     {
       "id": "50459330",
@@ -1080,10 +1200,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50459330/broncos-say-trade-chargers-lb-henley-not-finalized",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-03"
+    },
     {
       "id": "50456881",
       "headline": "Veteran WR Keenan Allen feeling energized by trade to 49ers",
@@ -3903,124 +4023,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50229491/sources-dolphins-release-riley-patterson-amid-kickoff-woes",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-02"
-    },
-    {
-      "id": "50228692",
-      "headline": "Titans abruptly release DT Jordan Elliott for undisclosed reasons",
-      "description": "The Titans abruptly released defensive tackle Jordan Elliott on Tuesday, citing an undisclosed \"incident\" from Thursday at the team's facility.",
-      "published": "2026-10-20",
-      "likelyKind": "transaction",
-      "teams": [
-        "Tennessee Titans"
-      ],
-      "teamIds": [
-        "TEN"
-      ],
-      "players": [
-        {
-          "id": "4039052",
-          "name": "Jordan Elliott",
-          "position": "Defensive Tackle",
-          "currentTeam": "TEN"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50228692/titans-abruptly-release-dt-jordan-elliott-undisclosed-reasons",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-02"
-    },
-    {
-      "id": "50221426",
-      "headline": "Rams suffer several major injuries, including to WR Adams, who's out 6-10 weeks",
-      "description": "Rams wideout Davante Adams ruptured a hamstring in Sunday's loss to the Cardinals, and he will be sidelined for six to 10 weeks, coach Sean McVay announced.",
-      "published": "2026-10-20",
-      "likelyKind": "injury",
-      "teams": [
-        "Los Angeles Rams"
-      ],
-      "teamIds": [
-        "LAR"
-      ],
-      "players": [
-        {
-          "id": "16800",
-          "name": "Davante Adams",
-          "position": "Wide Receiver",
-          "currentTeam": "LAR"
-        },
-        {
-          "id": "3125114",
-          "name": "Poona Ford",
-          "position": "Defensive Tackle",
-          "currentTeam": "LAR"
-        },
-        {
-          "id": "4250621",
-          "name": "Kobie Turner",
-          "position": "Defensive End",
-          "currentTeam": "LAR"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50221426/rams-lose-star-wr-davante-adams-6-10-weeks-mcvay-says",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-02"
-    },
-    {
-      "id": "50221241",
-      "headline": "John Harbaugh: Giants 'honing in on' QB decision for Sunday vs. Texans",
-      "description": "The Giants are \"honing in on\" a decision on who will start at quarterback for Sunday's game against the Texans, coach John Harbaugh said Monday.",
-      "published": "2026-10-19",
-      "likelyKind": "role",
-      "teams": [
-        "New York Giants"
-      ],
-      "teamIds": [
-        "NYG"
-      ],
-      "players": [
-        {
-          "id": "4433970",
-          "name": "J.J. McCarthy",
-          "position": "Quarterback",
-          "currentTeam": "NYG"
-        },
-        {
-          "id": "2969939",
-          "name": "Jameis Winston",
-          "position": "Quarterback",
-          "currentTeam": "NYG"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50221241/john-harbaugh-giants-honing-qb-decision-week-7",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-02"
-    },
-    {
-      "id": "50220744",
-      "headline": "Colts to stick with Daniel Jones at quarterback vs. Vikings",
-      "description": "Daniel Jones will remain the Indianapolis Colts' starting quarterback when they travel to play the Minnesota Vikings in Week 7, coach Shane Steichen said.",
-      "published": "2026-10-19",
-      "likelyKind": "role",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "3917792",
-          "name": "Daniel Jones",
-          "position": "Quarterback",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50220744/colts-stick-daniel-jones-quarterback-vs-vikings",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-02"

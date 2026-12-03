@@ -1227,7 +1227,7 @@
             }
           },
           "passPlayShare": 66.6,
-          "passPlayShareRank": 1,
+          "passPlayShareRank": 2,
           "quarterbackCarries": 34
         },
         "defence": {
@@ -2167,7 +2167,7 @@
             }
           },
           "passPlayShare": 66,
-          "passPlayShareRank": 2,
+          "passPlayShareRank": 3,
           "quarterbackCarries": 14
         },
         "defence": {
@@ -2355,7 +2355,7 @@
             }
           },
           "passPlayShare": 62.8,
-          "passPlayShareRank": 3,
+          "passPlayShareRank": 4,
           "quarterbackCarries": 34
         },
         "defence": {
@@ -4149,12 +4149,12 @@
         "offence": {
           "players": [
             {
-              "id": "4426339",
-              "name": "Spencer Rattler",
+              "id": "4360689",
+              "name": "Tyler Shough",
               "label": "QB",
               "debutYear": null,
-              "experience": 3,
-              "draftedBy": "2024: Rd 5, Pk 150 (NO)"
+              "experience": 2,
+              "draftedBy": "2025: Rd 2, Pk 40 (NO)"
             },
             {
               "id": "4239996",
@@ -4234,9 +4234,9 @@
               "rank": 5
             }
           },
-          "passPlayShare": 62.5,
-          "passPlayShareRank": 4,
-          "quarterbackCarries": 0
+          "passPlayShare": 66.8,
+          "passPlayShareRank": 1,
+          "quarterbackCarries": 47
         },
         "defence": {
           "players": [
@@ -4737,12 +4737,12 @@
               "draftedBy": "2021: Rd 1, Pk 10 (PHI)"
             },
             {
-              "id": "4715355",
-              "name": "Darius Cooper",
+              "id": "4870795",
+              "name": "Makai Lemon",
               "label": "WR",
               "debutYear": null,
-              "experience": 2,
-              "draftedBy": null
+              "experience": 0,
+              "draftedBy": "2026: Rd 1, Pk 20 (PHI)"
             },
             {
               "id": "3121023",
