@@ -10,7 +10,7 @@
       "age": 37,
       "height": "6' 3\"",
       "weight": "245 lbs",
-      "experience": null,
+      "experience": "16th Season",
       "draft": "2011: Rd 1, Pk 2 (DEN)",
       "college": "Texas A&M",
       "awards": [
@@ -81,9 +81,9 @@
         }
       ],
       "career": {
-        "Total Tackles": "559",
-        "Solo Tackles": "346",
-        "Assist Tackles": "213",
+        "Total Tackles": "562",
+        "Solo Tackles": "348",
+        "Assist Tackles": "214",
         "Sacks": "112.5",
         "Forced Fumbles": "24",
         "Fumbles Recovered": "8",
@@ -94,7 +94,7 @@
         "Interception Touchdowns": "0",
         "Long Interception": "0",
         "Passes Defended": "22",
-        "Stuffs": "113.5",
+        "Stuffs": "114",
         "Stuff Yards": "267",
         "Kicks Blocked": "0"
       },
@@ -191,8 +191,8 @@
         }
       ],
       "career": {
-        "Total Tackles": "418",
-        "Solo Tackles": "299",
+        "Total Tackles": "419",
+        "Solo Tackles": "300",
         "Assist Tackles": "119",
         "Sacks": "128.5",
         "Forced Fumbles": "24",
@@ -204,7 +204,7 @@
         "Interception Touchdowns": "0",
         "Long Interception": "0",
         "Passes Defended": "18",
-        "Stuffs": "66",
+        "Stuffs": "67",
         "Stuff Yards": "107",
         "Kicks Blocked": "3"
       },
@@ -454,9 +454,9 @@
       "college": "Washington",
       "awards": [],
       "career": {
-        "Total Tackles": "275",
-        "Solo Tackles": "199",
-        "Assist Tackles": "76",
+        "Total Tackles": "281",
+        "Solo Tackles": "203",
+        "Assist Tackles": "78",
         "Sacks": "5.5",
         "Forced Fumbles": "8",
         "Fumbles Recovered": "0",
@@ -466,9 +466,9 @@
         "Average Interception Yards": "10.0",
         "Interception Touchdowns": "0",
         "Long Interception": "26",
-        "Passes Defended": "43",
-        "Stuffs": "12",
-        "Stuff Yards": "28",
+        "Passes Defended": "44",
+        "Stuffs": "12.5",
+        "Stuff Yards": "29",
         "Kicks Blocked": "0"
       },
       "headshot": "/players/4426405.png"

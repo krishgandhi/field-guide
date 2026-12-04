@@ -11,6 +11,15 @@
       "pointsAgainst": 218,
       "conferenceRank": 1
     },
+    "KC": {
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "pointDifferential": 112,
+      "pointsFor": 298,
+      "pointsAgainst": 186,
+      "conferenceRank": 2
+    },
     "JAX": {
       "wins": 8,
       "losses": 3,
@@ -18,7 +27,7 @@
       "pointDifferential": 137,
       "pointsFor": 324,
       "pointsAgainst": 187,
-      "conferenceRank": 2
+      "conferenceRank": 3
     },
     "CIN": {
       "wins": 8,
@@ -27,7 +36,7 @@
       "pointDifferential": 93,
       "pointsFor": 317,
       "pointsAgainst": 224,
-      "conferenceRank": 3
+      "conferenceRank": 4
     },
     "DEN": {
       "wins": 8,
@@ -36,15 +45,6 @@
       "pointDifferential": 4,
       "pointsFor": 241,
       "pointsAgainst": 237,
-      "conferenceRank": 4
-    },
-    "KC": {
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "pointDifferential": 105,
-      "pointsFor": 281,
-      "pointsAgainst": 176,
       "conferenceRank": 5
     },
     "PIT": {
@@ -193,11 +193,11 @@
     },
     "LAR": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pointDifferential": 74,
-      "pointsFor": 274,
-      "pointsAgainst": 200,
+      "pointDifferential": 67,
+      "pointsFor": 284,
+      "pointsAgainst": 217,
       "conferenceRank": 7
     },
     "CAR": {

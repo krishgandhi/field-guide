@@ -7,9 +7,9 @@
       "kickoff": "2026-12-04T01:15Z",
       "home": "LAR",
       "away": "KC",
-      "spread": 1.5,
-      "favourite": "away",
-      "overUnder": 42.5,
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
       "broadcast": "Prime Video",
       "venue": "SoFi Stadium",
       "neutralSite": false
@@ -19,9 +19,9 @@
       "kickoff": "2026-12-06T18:00Z",
       "home": "ATL",
       "away": "DET",
-      "spread": 4.5,
+      "spread": 6.5,
       "favourite": "away",
-      "overUnder": 54.5,
+      "overUnder": 53.5,
       "broadcast": "CBS",
       "venue": "Mercedes-Benz Stadium",
       "neutralSite": false
@@ -33,7 +33,7 @@
       "away": "JAX",
       "spread": 3,
       "favourite": "home",
-      "overUnder": 45.5,
+      "overUnder": 44.5,
       "broadcast": "Fox",
       "venue": "Soldier Field",
       "neutralSite": false
@@ -43,9 +43,9 @@
       "kickoff": "2026-12-06T18:00Z",
       "home": "CLE",
       "away": "CIN",
-      "spread": 6.5,
+      "spread": 7,
       "favourite": "away",
-      "overUnder": 42.5,
+      "overUnder": 41.5,
       "broadcast": "CBS",
       "venue": "Huntington Bank Field",
       "neutralSite": false
@@ -57,7 +57,7 @@
       "away": "WSH",
       "spread": 3.5,
       "favourite": "away",
-      "overUnder": 44.5,
+      "overUnder": 43.5,
       "broadcast": "CBS",
       "venue": "Nissan Stadium",
       "neutralSite": false
@@ -79,7 +79,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "home": "NYG",
       "away": "SF",
-      "spread": 6.5,
+      "spread": 7,
       "favourite": "away",
       "overUnder": 46.5,
       "broadcast": "Fox",
@@ -91,9 +91,9 @@
       "kickoff": "2026-12-06T18:00Z",
       "home": "TB",
       "away": "LAC",
-      "spread": 6.5,
+      "spread": 6,
       "favourite": "home",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "broadcast": "CBS",
       "venue": "Raymond James Stadium",
       "neutralSite": false
@@ -117,7 +117,7 @@
       "away": "PHI",
       "spread": 4.5,
       "favourite": "away",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "broadcast": "Fox",
       "venue": "State Farm Stadium",
       "neutralSite": false
@@ -139,9 +139,9 @@
       "kickoff": "2026-12-06T21:25Z",
       "home": "NE",
       "away": "BUF",
-      "spread": 9.5,
+      "spread": 8.5,
       "favourite": "away",
-      "overUnder": 42.5,
+      "overUnder": 44.5,
       "broadcast": "CBS",
       "venue": "Gillette Stadium",
       "neutralSite": false
@@ -153,7 +153,7 @@
       "away": "HOU",
       "spread": 2.5,
       "favourite": "away",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "broadcast": "NBC",
       "venue": "Acrisure Stadium",
       "neutralSite": false
@@ -182,23 +182,59 @@
       {
         "player": "Carson Beck",
         "position": "QB",
-        "status": "Doubtful"
-      },
-      {
-        "player": "Cody Simon",
-        "position": "LB",
         "status": "Out"
       },
       {
         "player": "Bam Knight",
         "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Cody Simon",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "ATL": [
+      {
+        "player": "Divine Deablo",
+        "position": "LB",
         "status": "Doubtful"
+      },
+      {
+        "player": "Billy Bowman Jr.",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Jahan Dotson",
+        "position": "WR",
+        "status": "Out"
       }
     ],
     "CHI": [
       {
         "player": "Colston Loveland",
         "position": "TE",
+        "status": "Out"
+      }
+    ],
+    "CLE": [
+      {
+        "player": "Malachi Corley",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Derek Barnett",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
+    "DAL": [
+      {
+        "player": "KaVontae Turpin",
+        "position": "WR",
         "status": "Out"
       }
     ],
@@ -233,6 +269,13 @@
         "status": "Out"
       }
     ],
+    "KC": [
+      {
+        "player": "Garrett Nussmeier",
+        "position": "QB",
+        "status": "Out"
+      }
+    ],
     "LV": [
       {
         "player": "Darrell Luter Jr.",
@@ -247,15 +290,76 @@
     ],
     "LAC": [
       {
+        "player": "Brenen Thompson",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
         "player": "Kimani Vidal",
         "position": "RB",
-        "status": "Doubtful"
+        "status": "Out"
+      },
+      {
+        "player": "Derius Davis",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Daiyan Henley",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "LAR": [
+      {
+        "player": "Ty Simpson",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Desjuan Johnson",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Larrell Murchison",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Darryl Peterson III",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "MIA": [
+      {
+        "player": "Jared Wayne",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "MIN": [
+      {
+        "player": "Isaiah Rodgers",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Blake Cashman",
+        "position": "LB",
+        "status": "Out"
       }
     ],
     "NE": [
       {
         "player": "Drake Maye",
         "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Carlton Davis III",
+        "position": "CB",
         "status": "Out"
       }
     ],
@@ -280,7 +384,29 @@
         "status": "Doubtful"
       }
     ],
+    "TEN": [
+      {
+        "player": "Chimere Dike",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
     "WSH": [
+      {
+        "player": "Ale Kaho",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Amik Robertson",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Luke McCaffrey",
+        "position": "WR",
+        "status": "Out"
+      },
       {
         "player": "Antonio Williams",
         "position": "WR",
