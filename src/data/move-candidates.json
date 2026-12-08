@@ -1,6 +1,52 @@
 {
   "candidates": [
     {
+      "id": "50725312",
+      "headline": "Sources: Bears cutting former starting CB Tyrique Stevenson",
+      "description": "The Bears are waiving veteran cornerback Tyrique Stevenson Sr., sources told ESPN's Adam Schefter on Tuesday.",
+      "published": "2026-12-08",
+      "likelyKind": "transaction",
+      "teams": [
+        "Chicago Bears"
+      ],
+      "teamIds": [
+        "CHI"
+      ],
+      "players": [
+        {
+          "id": "4426374",
+          "name": "Tyrique Stevenson Sr.",
+          "position": "Cornerback",
+          "currentTeam": "CHI"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+      "attempts": 0
+    },
+    {
+      "id": "50722679",
+      "headline": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+      "description": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
+      "published": "2026-12-08",
+      "likelyKind": "injury",
+      "teams": [
+        "Minnesota Vikings"
+      ],
+      "teamIds": [
+        "MIN"
+      ],
+      "players": [
+        {
+          "id": "3133487",
+          "name": "Andrew Van Ginkel",
+          "position": "Linebacker",
+          "currentTeam": "MIN"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+      "attempts": 0
+    },
+    {
       "id": "50714612",
       "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
       "description": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
@@ -1003,7 +1049,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50502391/dolphins-cut-kicker-zane-gonzalez-day-costly-misses",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50501291",
       "headline": "Sources: Lions' Aidan Hutchinson out for season with knee injury",
@@ -1025,7 +1073,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50501291/sources-aidan-hutchinson-season-torn-acl",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-08"
     },
     {
       "id": "50485164",
@@ -1048,10 +1098,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50485164/sources-raiders-had-fernando-mendoza-plan-even-no-cousins-trade",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-08"
+    },
     {
       "id": "50479874",
       "headline": "Sources: Vikings made initial Kirk Cousins trade call to Raiders before MNF",
@@ -3955,68 +4005,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50275489/browns-maliek-collins-lands-2-year-extension-agent-says",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50258881",
-      "headline": "Inside the silent messages Boye Mafe sends every game day",
-      "description": "The Bengals defensive end uses sign language to say \"I love you\" to his mother, Bola, who died of pancreatic cancer in 2018.",
-      "published": "2026-10-24",
-      "likelyKind": "transaction",
-      "teams": [
-        "Cincinnati Bengals"
-      ],
-      "teamIds": [
-        "CIN"
-      ],
-      "players": [
-        {
-          "id": "4240754",
-          "name": "Boye Mafe",
-          "position": "Defensive End",
-          "currentTeam": "CIN"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50258881/cincinnati-bengals-boye-mafe-sign-language",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50260899",
-      "headline": "Giants LB Tremaine Edmunds (chest) out for year, source says",
-      "description": "Giants linebacker Tremaine Edmunds will miss the rest of the season with a torn chest muscle, a source told ESPN's Jordan Raanan. Edmunds leads the team with 50 tackles and wears the green dot to make the calls on defense.",
-      "published": "2026-10-23",
-      "likelyKind": "injury",
-      "teams": [
-        "New York Giants"
-      ],
-      "teamIds": [
-        "NYG"
-      ],
-      "players": [
-        {
-          "id": "3929950",
-          "name": "Tremaine Edmunds",
-          "position": "Linebacker",
-          "currentTeam": "NYG"
-        },
-        {
-          "id": "4036132",
-          "name": "Chauncey Golston",
-          "position": "Defensive End",
-          "currentTeam": "NYG"
-        },
-        {
-          "id": "4371961",
-          "name": "Micah McFadden",
-          "position": "Linebacker",
-          "currentTeam": "NYG"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50260899/giants-lb-tremaine-edmunds-chest-year-source-says",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-04"

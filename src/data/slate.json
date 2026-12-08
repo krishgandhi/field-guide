@@ -3,18 +3,6 @@
   "week": 13,
   "games": [
     {
-      "id": "401873108",
-      "kickoff": "2026-12-08T01:15Z",
-      "home": "SEA",
-      "away": "DAL",
-      "spread": 6,
-      "favourite": "home",
-      "overUnder": 51.5,
-      "broadcast": "ESPN, ABC",
-      "venue": "Lumen Field",
-      "neutralSite": false
-    },
-    {
       "id": "401873096",
       "kickoff": "2026-12-04T01:15Z",
       "home": "LAR",
@@ -169,6 +157,18 @@
       "broadcast": "NBC",
       "venue": "Acrisure Stadium",
       "neutralSite": false
+    },
+    {
+      "id": "401873108",
+      "kickoff": "2026-12-08T01:15Z",
+      "home": "SEA",
+      "away": "DAL",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "ESPN, ABC",
+      "venue": "Lumen Field",
+      "neutralSite": false
     }
   ],
   "byes": [
@@ -185,18 +185,18 @@
         "status": "Out"
       },
       {
-        "player": "Cody Simon",
+        "player": "Eku Leota",
         "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Bam Knight",
-        "position": "RB",
         "status": "Out"
       },
       {
         "player": "Max Melton",
         "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Cody Simon",
+        "position": "LB",
         "status": "Out"
       }
     ],
@@ -205,56 +205,12 @@
         "player": "Michael Penix Jr.",
         "position": "QB",
         "status": "Out"
-      },
-      {
-        "player": "Jahan Dotson",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Billy Bowman Jr.",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "CHI": [
       {
         "player": "Colston Loveland",
         "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Kyler Gordon",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "CIN": [
-      {
-        "player": "Tee Higgins",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Demetrius Knight Jr.",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "CLE": [
-      {
-        "player": "Malachi Corley",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Derek Barnett",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Carson Schwesinger",
-        "position": "LB",
         "status": "Out"
       }
     ],
@@ -270,92 +226,7 @@
         "status": "Out"
       },
       {
-        "player": "Devin Moore",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
         "player": "Jake Ferguson",
-        "position": "TE",
-        "status": "Out"
-      }
-    ],
-    "DET": [
-      {
-        "player": "Derrick Moore",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Ennis Rakestraw Jr.",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "HOU": [
-      {
-        "player": "Nikko Remigio",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Jake Hansen",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Danielle Hunter",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Kayshon Boutte",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "IND": [
-      {
-        "player": "Charvarius Ward",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Will Mallory",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Seth McGowan",
-        "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "JAX": [
-      {
-        "player": "Brenton Strange",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Bhayshul Tuten",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Parker Washington",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "LV": [
-      {
-        "player": "Darrell Luter Jr.",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Brock Bowers",
         "position": "TE",
         "status": "Out"
       }
@@ -364,22 +235,7 @@
       {
         "player": "Kimani Vidal",
         "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Derius Davis",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Bud Dupree",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Daiyan Henley",
-        "position": "LB",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "LAR": [
@@ -389,42 +245,10 @@
         "status": "Doubtful"
       }
     ],
-    "MIA": [
-      {
-        "player": "Seydou Traore",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Jared Wayne",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Willie Gay Jr.",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "JuJu Brents",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
     "MIN": [
       {
-        "player": "Blake Cashman",
+        "player": "Andrew Van Ginkel",
         "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Myles Price",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Isaiah Rodgers",
-        "position": "CB",
         "status": "Out"
       }
     ],
@@ -432,11 +256,6 @@
       {
         "player": "Drake Maye",
         "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Carlton Davis III",
-        "position": "CB",
         "status": "Out"
       }
     ],
@@ -450,89 +269,12 @@
         "player": "Barion Brown",
         "position": "WR",
         "status": "Doubtful"
-      },
-      {
-        "player": "Quincy Riley",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Martin Emerson Jr.",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "NYG": [
-      {
-        "player": "Cam Skattebo",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Abdul Carter",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "NYJ": [
-      {
-        "player": "Omar Cooper Jr.",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "PHI": [
-      {
-        "player": "Dallas Goedert",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Jonathan Jones",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "PIT": [
-      {
-        "player": "Jack Sawyer",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Brandin Echols",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "SF": [
-      {
-        "player": "Deebo Samuel Sr.",
-        "position": "WR",
-        "status": "Out"
       }
     ],
     "SEA": [
       {
-        "player": "Nick Mullens",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
         "player": "Jadarian Price",
         "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "TEN": [
-      {
-        "player": "Alontae Taylor",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "John Franklin-Myers",
-        "position": "DE",
         "status": "Out"
       }
     ],
@@ -540,16 +282,6 @@
       {
         "player": "Antonio Williams",
         "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Luke McCaffrey",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Amik Robertson",
-        "position": "CB",
         "status": "Out"
       }
     ]
