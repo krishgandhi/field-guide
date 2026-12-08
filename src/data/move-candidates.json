@@ -1,6 +1,29 @@
 {
   "candidates": [
     {
+      "id": "50714612",
+      "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
+      "description": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
+      "published": "2026-12-07",
+      "likelyKind": "transaction",
+      "teams": [
+        "Jacksonville Jaguars"
+      ],
+      "teamIds": [
+        "JAX"
+      ],
+      "players": [
+        {
+          "id": "4241985",
+          "name": "J.K. Dobbins",
+          "position": "Running Back",
+          "currentTeam": "JAX"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
+      "attempts": 0
+    },
+    {
       "id": "50694733",
       "headline": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
       "description": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
@@ -1026,7 +1049,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50485164/sources-raiders-had-fernando-mendoza-plan-even-no-cousins-trade",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50479874",
       "headline": "Sources: Vikings made initial Kirk Cousins trade call to Raiders before MNF",
@@ -1050,10 +1075,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50479874/sources-vikings-first-called-kirk-cousins-mnf",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-08"
+    },
     {
       "id": "50466331",
       "headline": "Why the Raiders named Fernando Mendoza as the starter",
@@ -3992,31 +4017,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50260899/giants-lb-tremaine-edmunds-chest-year-source-says",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50256842",
-      "headline": "Sources: Jaguars LT Harrison out for season after surgery reveals torn ACL",
-      "description": "Jaguars left tackle Anton Harrison will miss the rest of the season because of a torn ACL in his right knee, league sources told NFL Network's Ian Rapoport.",
-      "published": "2026-10-23",
-      "likelyKind": "injury",
-      "teams": [
-        "Jacksonville Jaguars"
-      ],
-      "teamIds": [
-        "JAX"
-      ],
-      "players": [
-        {
-          "id": "4692525",
-          "name": "Anton Harrison",
-          "position": "Offensive Tackle",
-          "currentTeam": "JAX"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50256842/sources-jaguars-lt-anton-harrison-season-torn-acl",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-04"
