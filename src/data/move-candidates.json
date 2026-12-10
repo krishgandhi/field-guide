@@ -1,6 +1,87 @@
 {
   "candidates": [
     {
+      "id": "50733764",
+      "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+      "description": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
+      "published": "2026-12-09",
+      "likelyKind": "transaction",
+      "teams": [
+        "Chicago Bears"
+      ],
+      "teamIds": [
+        "CHI"
+      ],
+      "players": [
+        {
+          "id": "4426374",
+          "name": "Tyrique Stevenson Sr.",
+          "position": "Cornerback",
+          "currentTeam": "CHI"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50733764/bears-johnson-cb-stevenson-release-mutually-beneficial",
+      "attempts": 0
+    },
+    {
+      "id": "50732418",
+      "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+      "description": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+      "published": "2026-12-09",
+      "likelyKind": "injury",
+      "teams": [
+        "Atlanta Falcons"
+      ],
+      "teamIds": [
+        "ATL"
+      ],
+      "players": [
+        {
+          "id": "4360423",
+          "name": "Michael Penix Jr.",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "14012",
+          "name": "Andy Dalton",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+      "attempts": 0
+    },
+    {
+      "id": "50727080",
+      "headline": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
+      "description": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
+      "published": "2026-12-09",
+      "likelyKind": "injury",
+      "teams": [
+        "Seattle Seahawks"
+      ],
+      "teamIds": [
+        "SEA"
+      ],
+      "players": [
+        {
+          "id": "3116385",
+          "name": "Joe Mixon",
+          "position": "Running Back",
+          "currentTeam": "SEA"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+      "attempts": 0
+    },
+    {
       "id": "50725312",
       "headline": "Sources: Bears cutting former starting CB Tyrique Stevenson",
       "description": "The Bears are waiving veteran cornerback Tyrique Stevenson Sr., sources told ESPN's Adam Schefter on Tuesday.",
@@ -980,7 +1061,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50532392/sources-broncos-sign-cb-riley-moss-four-year-extension",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50523261",
       "headline": "Titans WR Wan'Dale Robinson out for season with ankle injury",
@@ -1002,7 +1085,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50523261/titans-wr-wandale-robinson-season-ankle-injury",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-10"
     },
     {
       "id": "50513896",
@@ -1025,7 +1110,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50513896/source-dolphins-jordan-phillips-miss-rest-season",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-10"
     },
     {
       "id": "50502391",
@@ -1048,10 +1135,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50502391/dolphins-cut-kicker-zane-gonzalez-day-costly-misses",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-10"
+    },
     {
       "id": "50501291",
       "headline": "Sources: Lions' Aidan Hutchinson out for season with knee injury",
@@ -3918,93 +4005,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50291573/cardinals-jalen-brooks-wrist-miss-rest-season",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50291280",
-      "headline": "Panthers RT Taylor Moton to undergo season-ending ankle surgery",
-      "description": "Panthers right tackle Taylor Moton will undergo season-ending ankle surgery while also recovering from a fractured fibula in his left leg.",
-      "published": "2026-10-26",
-      "likelyKind": "injury",
-      "teams": [
-        "Carolina Panthers"
-      ],
-      "teamIds": [
-        "CAR"
-      ],
-      "players": [
-        {
-          "id": "2973051",
-          "name": "Taylor Moton",
-          "position": "Offensive Tackle",
-          "currentTeam": "CAR"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50291280/panthers-taylor-moton-season-ending-ankle-surgery",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50272352",
-      "headline": "Sources: Colts face big decisions on star players as NFL trade deadline looms",
-      "description": "The Colts are expected to field trade inquiries on some of their star players, including Jonathan Taylor, DeForest Buckner and Quenton Nelson.",
-      "published": "2026-10-25",
-      "likelyKind": "transaction",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "4242335",
-          "name": "Jonathan Taylor",
-          "position": "Running Back",
-          "currentTeam": "IND"
-        },
-        {
-          "id": "3129308",
-          "name": "Quenton Nelson",
-          "position": "Guard",
-          "currentTeam": "IND"
-        },
-        {
-          "id": "2971282",
-          "name": "DeForest Buckner",
-          "position": "Defensive Tackle",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50272352/sources-decisions-loom-colts-nfl-trade-deadline",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50275489",
-      "headline": "Browns DT Maliek Collins lands 2-year extension worth $30 million, agent says",
-      "description": "The Browns and DT Maliek Collins have agreed to terms on a two-year, $30M extension that includes $23M guaranteed, his agent told ESPN and NFL Network.",
-      "published": "2026-10-25",
-      "likelyKind": "transaction",
-      "teams": [
-        "Cleveland Browns"
-      ],
-      "teamIds": [
-        "CLE"
-      ],
-      "players": [
-        {
-          "id": "3040471",
-          "name": "Maliek Collins",
-          "position": "Defensive Tackle",
-          "currentTeam": "CLE"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50275489/browns-maliek-collins-lands-2-year-extension-agent-says",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-04"
