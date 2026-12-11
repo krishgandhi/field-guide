@@ -1,6 +1,54 @@
 {
   "candidates": [
     {
+      "id": "50745907",
+      "headline": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+      "description": "Cornerback Tyrique Stevenson Sr. is signing with the Dolphins, sources told ESPN on Thursday.",
+      "published": "2026-12-11",
+      "likelyKind": "transaction",
+      "teams": [
+        "Miami Dolphins",
+        "Chicago Bears"
+      ],
+      "teamIds": [
+        "MIA",
+        "CHI"
+      ],
+      "players": [
+        {
+          "id": "4426374",
+          "name": "Tyrique Stevenson Sr.",
+          "position": "Cornerback",
+          "currentTeam": "MIA"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
+      "attempts": 0
+    },
+    {
+      "id": "50726456",
+      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
+      "description": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
+      "published": "2026-12-10",
+      "likelyKind": "transaction",
+      "teams": [
+        "New England Patriots"
+      ],
+      "teamIds": [
+        "NE"
+      ],
+      "players": [
+        {
+          "id": "4047646",
+          "name": "A.J. Brown",
+          "position": "Wide Receiver",
+          "currentTeam": "NE"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
+      "attempts": 0
+    },
+    {
       "id": "50733764",
       "headline": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
       "description": "Bears coach Ben Johnson characterized the release of veteran cornerback Tyrique Stevenson as mutually beneficial for the player and team.",
@@ -985,7 +1033,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50525533",
       "headline": "NFL offseason free agent and trade acquisitions that have and have not worked",
@@ -1037,7 +1087,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-11"
     },
     {
       "id": "50532392",
@@ -1060,10 +1112,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50532392/sources-broncos-sign-cb-riley-moss-four-year-extension",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-11"
+    },
     {
       "id": "50523261",
       "headline": "Titans WR Wan'Dale Robinson out for season with ankle injury",
@@ -3934,80 +3986,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-05"
-    },
-    {
-      "id": "50278890",
-      "headline": "Seven things Solak thinks entering NFL Week 8: WR trade for Chiefs? Goff for MVP?",
-      "description": "Get ready for Week 8 with takes on the Chiefs' trade deadline plan, Jared Goff's sneaky season, Kevin Stefanski's Coach of the Year case and the Ravens' struggling defense.",
-      "published": "2026-10-27",
-      "likelyKind": "transaction",
-      "teams": [
-        "Kansas City Chiefs",
-        "Atlanta Falcons",
-        "Baltimore Ravens",
-        "Indianapolis Colts",
-        "Denver Broncos",
-        "Detroit Lions",
-        "Carolina Panthers"
-      ],
-      "teamIds": [
-        "KC",
-        "ATL",
-        "BAL",
-        "IND",
-        "DEN",
-        "DET",
-        "CAR"
-      ],
-      "players": [
-        {
-          "id": "3046779",
-          "name": "Jared Goff",
-          "position": "Quarterback",
-          "currentTeam": "DET"
-        },
-        {
-          "id": "4702555",
-          "name": "Jonah Coleman",
-          "position": "Running Back",
-          "currentTeam": "DEN"
-        },
-        {
-          "id": "4685720",
-          "name": "Bryce Young",
-          "position": "Quarterback",
-          "currentTeam": "CAR"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50278890/week-8-seven-things-solak-thinks-chiefs-trade-goff-mvp",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
-    },
-    {
-      "id": "50291573",
-      "headline": "Cardinals WR Jalen Brooks to miss rest of season with wrist injury",
-      "description": "Cardinals wide receiver Jalen Brooks posted on social media Monday that he will miss the rest of the season with a wrist injury.",
-      "published": "2026-10-26",
-      "likelyKind": "injury",
-      "teams": [
-        "Arizona Cardinals"
-      ],
-      "teamIds": [
-        "ARI"
-      ],
-      "players": [
-        {
-          "id": "4692835",
-          "name": "Jalen Brooks",
-          "position": "Wide Receiver",
-          "currentTeam": "ARI"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50291573/cardinals-jalen-brooks-wrist-miss-rest-season",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-04"
     }
   ]
 }
