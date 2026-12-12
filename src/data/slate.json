@@ -21,7 +21,7 @@
       "away": "KC",
       "spread": 2.5,
       "favourite": "away",
-      "overUnder": 47.5,
+      "overUnder": 48.5,
       "broadcast": "Fox",
       "venue": "Paycor Stadium",
       "neutralSite": false
@@ -43,7 +43,7 @@
       "kickoff": "2026-12-13T18:00Z",
       "home": "DET",
       "away": "TEN",
-      "spread": 9.5,
+      "spread": 10,
       "favourite": "home",
       "overUnder": 53.5,
       "broadcast": "Fox",
@@ -93,7 +93,7 @@
       "away": "HOU",
       "spread": 3,
       "favourite": "away",
-      "overUnder": 44.5,
+      "overUnder": 45.5,
       "broadcast": "CBS",
       "venue": "Northwest Stadium",
       "neutralSite": false
@@ -151,7 +151,7 @@
       "kickoff": "2026-12-13T21:25Z",
       "home": "SEA",
       "away": "NYG",
-      "spread": 8.5,
+      "spread": 9.5,
       "favourite": "home",
       "overUnder": 39.5,
       "broadcast": "Fox",
@@ -210,15 +210,60 @@
         "status": "Out"
       }
     ],
-    "CHI": [
+    "ATL": [
       {
-        "player": "Josh Blackwell",
+        "player": "Billy Bowman Jr.",
         "position": "CB",
         "status": "Out"
       },
       {
+        "player": "LaCale London",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Beaux Collins",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "BAL": [
+      {
+        "player": "Rashod Bateman",
+        "position": "WR",
+        "status": "Doubtful"
+      },
+      {
+        "player": "Trey Hendrickson",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "BUF": [
+      {
+        "player": "Greg Rousseau",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "CAR": [
+      {
+        "player": "Patrick Jones II",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "CHI": [
+      {
         "player": "Colston Loveland",
         "position": "TE",
+        "status": "Out"
+      }
+    ],
+    "CLE": [
+      {
+        "player": "Quinshon Judkins",
+        "position": "RB",
         "status": "Out"
       }
     ],
@@ -239,9 +284,83 @@
         "status": "Out"
       }
     ],
+    "DET": [
+      {
+        "player": "Joe Bachie",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "GB": [
+      {
+        "player": "Skyy Moore",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "HOU": [
+      {
+        "player": "Jake Hansen",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Kayshon Boutte",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "IND": [
+      {
+        "player": "Arden Key",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Will Mallory",
+        "position": "TE",
+        "status": "Out"
+      }
+    ],
+    "LV": [
+      {
+        "player": "Darrell Luter Jr.",
+        "position": "CB",
+        "status": "Out"
+      }
+    ],
     "LAC": [
       {
+        "player": "Daiyan Henley",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
         "player": "Kimani Vidal",
+        "position": "RB",
+        "status": "Out"
+      }
+    ],
+    "LAR": [
+      {
+        "player": "Omar Speights",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Josh Wallace",
+        "position": "CB",
+        "status": "Doubtful"
+      }
+    ],
+    "MIA": [
+      {
+        "player": "Jared Wayne",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Ollie Gordon II",
         "position": "RB",
         "status": "Doubtful"
       }
@@ -292,8 +411,35 @@
         "status": "Out"
       },
       {
+        "player": "Martin Emerson Jr.",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
         "player": "Barion Brown",
         "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "PHI": [
+      {
+        "player": "Kelee Ringo",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Jonathan Jones",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Jeremiah Trotter Jr.",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Riq Woolen",
+        "position": "CB",
         "status": "Out"
       }
     ],
@@ -304,7 +450,31 @@
         "status": "Out"
       }
     ],
+    "SEA": [
+      {
+        "player": "Nehemiah Pritchett",
+        "position": "CB",
+        "status": "Out"
+      }
+    ],
+    "TEN": [
+      {
+        "player": "Truman Jones",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
     "WSH": [
+      {
+        "player": "Charles Omenihu",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Luke McCaffrey",
+        "position": "WR",
+        "status": "Out"
+      },
       {
         "player": "Antonio Williams",
         "position": "WR",
