@@ -33,7 +33,7 @@
       "away": "ATL",
       "spread": 3,
       "favourite": "home",
-      "overUnder": 35.5,
+      "overUnder": 36.5,
       "broadcast": "CBS",
       "venue": "Huntington Bank Field",
       "neutralSite": false
@@ -43,7 +43,7 @@
       "kickoff": "2026-12-13T18:00Z",
       "home": "DET",
       "away": "TEN",
-      "spread": 10,
+      "spread": 9.5,
       "favourite": "home",
       "overUnder": 53.5,
       "broadcast": "Fox",
@@ -55,9 +55,9 @@
       "kickoff": "2026-12-13T18:00Z",
       "home": "MIA",
       "away": "CHI",
-      "spread": 15.5,
+      "spread": 16.5,
       "favourite": "away",
-      "overUnder": 40.5,
+      "overUnder": 39.5,
       "broadcast": "CBS",
       "venue": "Hard Rock Stadium",
       "neutralSite": false
@@ -177,7 +177,7 @@
       "away": "PIT",
       "spread": 6.5,
       "favourite": "home",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "broadcast": "ESPN",
       "venue": "EverBank Stadium",
       "neutralSite": false
@@ -284,13 +284,6 @@
         "status": "Out"
       }
     ],
-    "DET": [
-      {
-        "player": "Joe Bachie",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
     "GB": [
       {
         "player": "Skyy Moore",
@@ -312,6 +305,11 @@
     ],
     "IND": [
       {
+        "player": "Seth McGowan",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
         "player": "Arden Key",
         "position": "DE",
         "status": "Out"
@@ -319,6 +317,13 @@
       {
         "player": "Will Mallory",
         "position": "TE",
+        "status": "Out"
+      }
+    ],
+    "JAX": [
+      {
+        "player": "Parker Washington",
+        "position": "WR",
         "status": "Out"
       }
     ],
@@ -448,6 +453,16 @@
         "player": "Donte Kent",
         "position": "CB",
         "status": "Out"
+      },
+      {
+        "player": "Jack Sawyer",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Brandin Echols",
+        "position": "CB",
+        "status": "Out"
       }
     ],
     "SEA": [
@@ -468,11 +483,6 @@
       {
         "player": "Charles Omenihu",
         "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Luke McCaffrey",
-        "position": "WR",
         "status": "Out"
       },
       {
