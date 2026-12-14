@@ -1,6 +1,60 @@
 {
   "candidates": [
     {
+      "id": "50775346",
+      "headline": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history",
+      "description": "Mayfield made some dramatic history to keep the Buccaneers in the playoff hunt and extend the Ravens' misery in close games.",
+      "published": "2026-12-14",
+      "likelyKind": "transaction",
+      "teams": [
+        "Tampa Bay Buccaneers",
+        "Baltimore Ravens"
+      ],
+      "teamIds": [
+        "TB",
+        "BAL"
+      ],
+      "players": [
+        {
+          "id": "3052587",
+          "name": "Baker Mayfield",
+          "position": "Quarterback",
+          "currentTeam": "TB"
+        },
+        {
+          "id": "4243331",
+          "name": "Cade Otton",
+          "position": "Tight End",
+          "currentTeam": "TB"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
+      "attempts": 0
+    },
+    {
+      "id": "50258881",
+      "headline": "A sack, a sign and the amazing story of one Bengals star",
+      "description": "Bengals DE Boye Mafe uses sign language to say \"I love you\" to his mother, Bola, who died of pancreatic cancer in 2018.",
+      "published": "2026-12-13",
+      "likelyKind": "transaction",
+      "teams": [
+        "Cincinnati Bengals"
+      ],
+      "teamIds": [
+        "CIN"
+      ],
+      "players": [
+        {
+          "id": "4240754",
+          "name": "Boye Mafe",
+          "position": "Defensive End",
+          "currentTeam": "CIN"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50258881/cincinnati-bengals-boye-mafe-sign-language",
+      "attempts": 0
+    },
+    {
       "id": "50754728",
       "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
       "description": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
@@ -963,7 +1017,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50569797/fernando-mendoza-settling-raiders-starting-quarterback",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50557657",
       "headline": "Sources: Ex-Colts QB Daniel Jones likely to wait before signing with new team",
@@ -985,7 +1041,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50557657/sources-daniel-jones-likely-wait-joining-new-team",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-14"
     },
     {
       "id": "50473666",
@@ -1014,10 +1072,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50473666/atlanta-falcons-trade-deadline-jessie-bates-morale",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-14"
+    },
     {
       "id": "50543025",
       "headline": "Justin Reid posts Saints farewell as team releases safety",
@@ -3913,62 +3971,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50308919/jets-wr-garrett-wilson-says-want-traded",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-05"
-    },
-    {
-      "id": "50311100",
-      "headline": "Brian Thomas Jr. trying to ignore trade talk, 'keep working hard' for Jaguars",
-      "description": "Jaguars receiver Brian Thomas Jr. said Wednesday that he isn't concerned about being the subject of recent trade rumors.",
-      "published": "2026-10-28",
-      "likelyKind": "transaction",
-      "teams": [
-        "Jacksonville Jaguars"
-      ],
-      "teamIds": [
-        "JAX"
-      ],
-      "players": [
-        {
-          "id": "4432773",
-          "name": "Brian Thomas Jr.",
-          "position": "Wide Receiver",
-          "currentTeam": "JAX"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50311100/jaguars-brian-thomas-jr-trying-ignore-trade-talk",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-05"
-    },
-    {
-      "id": "50309159",
-      "headline": "Source: Colts' Josh Downs requests trade; Jonathan Taylor hasn't, per coach",
-      "description": "Colts wide receiver Josh Downs is requesting a trade amid the team's rebuilding efforts, a source told ESPN's Jeremy Fowler on Wednesday.",
-      "published": "2026-10-28",
-      "likelyKind": "transaction",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "4688813",
-          "name": "Josh Downs",
-          "position": "Wide Receiver",
-          "currentTeam": "IND"
-        },
-        {
-          "id": "4242335",
-          "name": "Jonathan Taylor",
-          "position": "Running Back",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50309159/source-wr-downs-requests-trade-rb-taylor-per-coach",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-05"
