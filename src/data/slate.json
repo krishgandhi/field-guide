@@ -3,15 +3,15 @@
   "week": 14,
   "games": [
     {
-      "id": "401873122",
-      "kickoff": "2026-12-14T01:20Z",
-      "home": "GB",
-      "away": "BUF",
+      "id": "401873109",
+      "kickoff": "2026-12-11T01:15Z",
+      "home": "NE",
+      "away": "MIN",
       "spread": null,
       "favourite": null,
       "overUnder": null,
-      "broadcast": "NBC",
-      "venue": "Lambeau Field",
+      "broadcast": "Prime Video",
+      "venue": "Gillette Stadium",
       "neutralSite": false
     },
     {
@@ -159,15 +159,15 @@
       "neutralSite": false
     },
     {
-      "id": "401873109",
-      "kickoff": "2026-12-11T01:15Z",
-      "home": "NE",
-      "away": "MIN",
+      "id": "401873122",
+      "kickoff": "2026-12-14T01:20Z",
+      "home": "GB",
+      "away": "BUF",
       "spread": null,
       "favourite": null,
       "overUnder": null,
-      "broadcast": "Prime Video",
-      "venue": "Gillette Stadium",
+      "broadcast": "NBC",
+      "venue": "Lambeau Field",
       "neutralSite": false
     },
     {
@@ -175,9 +175,9 @@
       "kickoff": "2026-12-15T01:15Z",
       "home": "JAX",
       "away": "PIT",
-      "spread": 6.5,
-      "favourite": "home",
-      "overUnder": 37.5,
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
       "broadcast": "ESPN",
       "venue": "EverBank Stadium",
       "neutralSite": false
@@ -212,45 +212,30 @@
     ],
     "ATL": [
       {
-        "player": "Jack Strand",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
         "player": "LaCale London",
         "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Robert Longerbeam",
-        "position": "CB",
         "status": "Out"
       },
       {
         "player": "Beaux Collins",
         "position": "WR",
         "status": "Out"
+      },
+      {
+        "player": "Billy Bowman Jr.",
+        "position": "CB",
+        "status": "Out"
       }
     ],
     "BAL": [
       {
-        "player": "Rashod Bateman",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Adam Randall",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Chandler Rivers",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
         "player": "Trey Hendrickson",
         "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Rashod Bateman",
+        "position": "WR",
         "status": "Out"
       }
     ],
@@ -261,20 +246,15 @@
         "status": "Out"
       },
       {
-        "player": "Landon Jackson",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Skyler Bell",
-        "position": "WR",
+        "player": "Dee Alford",
+        "position": "CB",
         "status": "Out"
       }
     ],
     "CAR": [
       {
-        "player": "Haynes King",
-        "position": "QB",
+        "player": "Devin Lloyd",
+        "position": "LB",
         "status": "Out"
       },
       {
@@ -290,13 +270,13 @@
     ],
     "CHI": [
       {
-        "player": "Case Keenum",
-        "position": "QB",
-        "status": "Out"
+        "player": "Cam Lewis",
+        "position": "CB",
+        "status": "Doubtful"
       },
       {
-        "player": "D'Andre Swift",
-        "position": "RB",
+        "player": "Stephen Carlson",
+        "position": "TE",
         "status": "Out"
       },
       {
@@ -305,42 +285,15 @@
         "status": "Out"
       },
       {
-        "player": "Keyshaun Elliott",
+        "player": "Devin Bush",
         "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "CIN": [
-      {
-        "player": "Mitchell Tinsley",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Jalen Davis",
-        "position": "CB",
         "status": "Out"
       }
     ],
     "CLE": [
       {
-        "player": "Taylen Green",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Isaiah Bond",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
         "player": "Quinshon Judkins",
         "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Toriano Pride Jr.",
-        "position": "CB",
         "status": "Out"
       }
     ],
@@ -351,25 +304,13 @@
         "status": "Out"
       },
       {
-        "player": "Jonathan Mingo",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
         "player": "Jake Ferguson",
         "position": "TE",
         "status": "Out"
-      }
-    ],
-    "DEN": [
-      {
-        "player": "Sam Ehlinger",
-        "position": "QB",
-        "status": "Out"
       },
       {
-        "player": "Dallen Bentley",
-        "position": "TE",
+        "player": "Jonathan Mingo",
+        "position": "WR",
         "status": "Out"
       }
     ],
@@ -388,36 +329,26 @@
         "player": "DeAndre Carter",
         "position": "WR",
         "status": "Out"
-      },
-      {
-        "player": "Keith Abney II",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "GB": [
       {
-        "player": "MarShawn Lloyd",
-        "position": "RB",
+        "player": "Tucker Kraft",
+        "position": "TE",
         "status": "Out"
+      },
+      {
+        "player": "Brandon Cisse",
+        "position": "CB",
+        "status": "Doubtful"
       },
       {
         "player": "Skyy Moore",
         "position": "WR",
         "status": "Out"
-      },
-      {
-        "player": "Benjamin St-Juste",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "HOU": [
-      {
-        "player": "Brevin Jordan",
-        "position": "TE",
-        "status": "Out"
-      },
       {
         "player": "Jake Hansen",
         "position": "LB",
@@ -427,17 +358,12 @@
         "player": "Kayshon Boutte",
         "position": "WR",
         "status": "Out"
-      },
-      {
-        "player": "Josh Kelly",
-        "position": "WR",
-        "status": "Out"
       }
     ],
     "IND": [
       {
-        "player": "Shane Buechele",
-        "position": "QB",
+        "player": "Sauce Gardner",
+        "position": "CB",
         "status": "Out"
       },
       {
@@ -451,65 +377,43 @@
         "status": "Out"
       },
       {
-        "player": "Kapena Gushiken",
-        "position": "CB",
+        "player": "Seth McGowan",
+        "position": "RB",
         "status": "Out"
       }
     ],
     "JAX": [
+      {
+        "player": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "CJ Williams",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Bryan Thomas Jr.",
+        "position": "DE",
+        "status": "Out"
+      },
       {
         "player": "Parker Washington",
         "position": "WR",
         "status": "Out"
       }
     ],
-    "KC": [
-      {
-        "player": "Garrett Nussmeier",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Tyreke Smith",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
     "LV": [
-      {
-        "player": "Carter Runyon",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Dont'e Thornton Jr.",
-        "position": "WR",
-        "status": "Out"
-      },
       {
         "player": "Darrell Luter Jr.",
         "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Malik Benson",
-        "position": "WR",
         "status": "Out"
       }
     ],
     "LAC": [
       {
-        "player": "Jake Browning",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Bud Dupree",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Jaleel McLaughlin",
+        "player": "Kimani Vidal",
         "position": "RB",
         "status": "Out"
       },
@@ -517,66 +421,56 @@
         "player": "Tre' Harris",
         "position": "WR",
         "status": "Out"
+      },
+      {
+        "player": "Daiyan Henley",
+        "position": "LB",
+        "status": "Out"
       }
     ],
     "LAR": [
       {
-        "player": "Ty Simpson",
-        "position": "QB",
+        "player": "Omar Speights",
+        "position": "LB",
         "status": "Out"
       },
       {
         "player": "Josh Wallace",
         "position": "CB",
         "status": "Out"
-      },
-      {
-        "player": "Brennan Presley",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Omar Speights",
-        "position": "LB",
-        "status": "Out"
       }
     ],
     "MIA": [
-      {
-        "player": "Ollie Gordon II",
-        "position": "RB",
-        "status": "Out"
-      },
       {
         "player": "Jared Wayne",
         "position": "WR",
         "status": "Out"
       },
       {
-        "player": "Marcellas Dial Jr.",
-        "position": "CB",
+        "player": "Ollie Gordon II",
+        "position": "RB",
         "status": "Out"
       }
     ],
     "MIN": [
       {
-        "player": "Carson Wentz",
-        "position": "QB",
+        "player": "Myles Price",
+        "position": "WR",
         "status": "Out"
       },
       {
-        "player": "Max Brosmer",
-        "position": "QB",
+        "player": "Isaiah Rodgers",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Andrew Van Ginkel",
+        "position": "LB",
         "status": "Out"
       },
       {
         "player": "Gavin Bartholomew",
         "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Myles Price",
-        "position": "WR",
         "status": "Out"
       }
     ],
@@ -584,16 +478,6 @@
       {
         "player": "Drake Maye",
         "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Kyle Williams",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Channing Canada",
-        "position": "CB",
         "status": "Out"
       }
     ],
@@ -604,7 +488,7 @@
         "status": "Out"
       },
       {
-        "player": "Bryce Lance",
+        "player": "Barion Brown",
         "position": "WR",
         "status": "Out"
       },
@@ -612,45 +496,16 @@
         "player": "Martin Emerson Jr.",
         "position": "CB",
         "status": "Out"
-      },
-      {
-        "player": "Christian Braswell",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "NYG": [
-      {
-        "player": "Theo Johnson",
-        "position": "TE",
-        "status": "Out"
-      }
-    ],
-    "NYJ": [
-      {
-        "player": "Jelani Woods",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Trevin Wallace",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Tim Patrick",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Jarvis Brownlee Jr.",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "PHI": [
       {
         "player": "Riq Woolen",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Kelee Ringo",
         "position": "CB",
         "status": "Out"
       },
@@ -663,17 +518,17 @@
         "player": "Jonathan Jones",
         "position": "CB",
         "status": "Out"
-      },
-      {
-        "player": "Kelee Ringo",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "PIT": [
       {
-        "player": "Donte Kent",
-        "position": "CB",
+        "player": "Drew Allar",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Gabriel Rubio",
+        "position": "DE",
         "status": "Out"
       },
       {
@@ -682,39 +537,12 @@
         "status": "Out"
       },
       {
-        "player": "Brandin Echols",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "SF": [
-      {
-        "player": "Kurtis Rourke",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Brandin Cooks",
+        "player": "Kaden Wetjen",
         "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Ephesians Prysock",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Khalid Kareem",
-        "position": "DE",
         "status": "Out"
       }
     ],
     "SEA": [
-      {
-        "player": "Nick Mullens",
-        "position": "QB",
-        "status": "Out"
-      },
       {
         "player": "Nehemiah Pritchett",
         "position": "CB",
@@ -723,11 +551,6 @@
     ],
     "TB": [
       {
-        "player": "Easton Stick",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
         "player": "Chris Godwin Jr.",
         "position": "WR",
         "status": "Out"
@@ -735,45 +558,30 @@
     ],
     "TEN": [
       {
-        "player": "Dorian Mausi",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Corey Thornton",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
         "player": "Truman Jones",
         "position": "DE",
         "status": "Out"
       },
       {
-        "player": "Jaylon Jones",
-        "position": "CB",
+        "player": "Dorian Mausi",
+        "position": "LB",
         "status": "Out"
       }
     ],
     "WSH": [
-      {
-        "player": "Athan Kaliakmanis",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Robert Henry Jr.",
-        "position": "RB",
-        "status": "Out"
-      },
       {
         "player": "Antonio Williams",
         "position": "WR",
         "status": "Out"
       },
       {
-        "player": "Fabian Moreau",
-        "position": "CB",
+        "player": "Dyami Brown",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Charles Omenihu",
+        "position": "DE",
         "status": "Out"
       }
     ]
