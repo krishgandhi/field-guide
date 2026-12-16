@@ -13,12 +13,12 @@
         "offence": {
           "players": [
             {
-              "id": "4430841",
-              "name": "Carson Beck",
+              "id": "4428512",
+              "name": "Kedon Slovis",
               "label": "QB",
               "debutYear": null,
-              "experience": 0,
-              "draftedBy": "2026: Rd 3, Pk 65 (ARI)"
+              "experience": 2,
+              "draftedBy": null
             },
             {
               "id": "4373626",
@@ -98,9 +98,9 @@
               "rank": 10
             }
           },
-          "passPlayShare": 60,
+          "passPlayShare": 60.2,
           "passPlayShareRank": 12,
-          "quarterbackCarries": 1
+          "quarterbackCarries": 4
         },
         "defence": {
           "players": [
@@ -5622,11 +5622,11 @@
               "draftedBy": null
             },
             {
-              "id": "4430871",
-              "name": "Sean Tucker",
+              "id": "5097554",
+              "name": "Kameron Johnson",
               "label": "KR",
               "debutYear": null,
-              "experience": 4,
+              "experience": 3,
               "draftedBy": null
             }
           ],
