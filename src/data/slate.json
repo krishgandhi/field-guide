@@ -188,175 +188,34 @@
     "DAL"
   ],
   "injuries": {
-    "ARI": [
-      {
-        "player": "Carson Beck",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Eku Leota",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Max Melton",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Cody Simon",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "ATL": [
-      {
-        "player": "LaCale London",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Beaux Collins",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Billy Bowman Jr.",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "BAL": [
-      {
-        "player": "Trey Hendrickson",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Rashod Bateman",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "BUF": [
-      {
-        "player": "Greg Rousseau",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Dee Alford",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
     "CAR": [
       {
         "player": "Devin Lloyd",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Darren Waller",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Patrick Jones II",
         "position": "LB",
         "status": "Out"
       }
     ],
     "CHI": [
       {
-        "player": "Cam Lewis",
-        "position": "CB",
-        "status": "Doubtful"
-      },
-      {
-        "player": "Stephen Carlson",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
         "player": "Colston Loveland",
         "position": "TE",
         "status": "Out"
       },
       {
-        "player": "Devin Bush",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "CLE": [
-      {
-        "player": "Quinshon Judkins",
-        "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "DAL": [
-      {
-        "player": "KaVontae Turpin",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Jake Ferguson",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Jonathan Mingo",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "DET": [
-      {
-        "player": "Jahmyr Gibbs",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Ennis Rakestraw Jr.",
+        "player": "Cam Lewis",
         "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "DeAndre Carter",
-        "position": "WR",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "GB": [
       {
-        "player": "Tucker Kraft",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
         "player": "Brandon Cisse",
         "position": "CB",
-        "status": "Doubtful"
-      },
-      {
-        "player": "Skyy Moore",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "HOU": [
-      {
-        "player": "Jake Hansen",
-        "position": "LB",
         "status": "Out"
       },
       {
-        "player": "Kayshon Boutte",
-        "position": "WR",
+        "player": "Tucker Kraft",
+        "position": "TE",
         "status": "Out"
       }
     ],
@@ -365,119 +224,38 @@
         "player": "Sauce Gardner",
         "position": "CB",
         "status": "Out"
-      },
-      {
-        "player": "Arden Key",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Will Mallory",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Seth McGowan",
-        "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "JAX": [
-      {
-        "player": "Chris Rodriguez Jr.",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "CJ Williams",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Bryan Thomas Jr.",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Parker Washington",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "LV": [
-      {
-        "player": "Darrell Luter Jr.",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "LAC": [
       {
         "player": "Kimani Vidal",
         "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Tre' Harris",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Daiyan Henley",
-        "position": "LB",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "LAR": [
       {
         "player": "Omar Speights",
         "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Josh Wallace",
-        "position": "CB",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "MIA": [
       {
-        "player": "Jared Wayne",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
         "player": "Ollie Gordon II",
         "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "MIN": [
-      {
-        "player": "Myles Price",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Isaiah Rodgers",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Andrew Van Ginkel",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Gavin Bartholomew",
-        "position": "TE",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "NE": [
       {
         "player": "Drake Maye",
         "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Harold Landry III",
+        "position": "LB",
         "status": "Out"
       }
     ],
@@ -491,97 +269,19 @@
         "player": "Barion Brown",
         "position": "WR",
         "status": "Out"
-      },
-      {
-        "player": "Martin Emerson Jr.",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "PHI": [
-      {
-        "player": "Riq Woolen",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Kelee Ringo",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Jeremiah Trotter Jr.",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Jonathan Jones",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "PIT": [
       {
-        "player": "Drew Allar",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Gabriel Rubio",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Jack Sawyer",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Kaden Wetjen",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "SEA": [
-      {
-        "player": "Nehemiah Pritchett",
+        "player": "Donte Kent",
         "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "TB": [
-      {
-        "player": "Chris Godwin Jr.",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "TEN": [
-      {
-        "player": "Truman Jones",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Dorian Mausi",
-        "position": "LB",
         "status": "Out"
       }
     ],
     "WSH": [
       {
-        "player": "Antonio Williams",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
         "player": "Dyami Brown",
         "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Charles Omenihu",
-        "position": "DE",
         "status": "Out"
       }
     ]

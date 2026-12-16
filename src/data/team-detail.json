@@ -1721,20 +1721,20 @@
               "draftedBy": "2026: Rd 4, Pk 108 (DEN)"
             },
             {
-              "id": "4372016",
-              "name": "Jaylen Waddle",
-              "label": "WR",
-              "debutYear": null,
-              "experience": 6,
-              "draftedBy": "2021: Rd 1, Pk 6 (MIA)"
-            },
-            {
               "id": "4600981",
               "name": "Pat Bryant",
               "label": "WR",
               "debutYear": null,
               "experience": 2,
               "draftedBy": "2025: Rd 3, Pk 74 (DEN)"
+            },
+            {
+              "id": "4372016",
+              "name": "Jaylen Waddle",
+              "label": "WR",
+              "debutYear": null,
+              "experience": 6,
+              "draftedBy": "2021: Rd 1, Pk 6 (MIA)"
             },
             {
               "id": "3051876",
@@ -4821,12 +4821,12 @@
               "draftedBy": "2023: Rd 7, Pk 249 (PHI)"
             },
             {
-              "id": "3916409",
-              "name": "Jonathan Greenard",
+              "id": "4257591",
+              "name": "Arnold Ebiketie",
               "label": "LB",
-              "debutYear": 2020,
-              "experience": 7,
-              "draftedBy": "2020: Rd 3, Pk 90 (HOU)"
+              "debutYear": null,
+              "experience": 5,
+              "draftedBy": "2022: Rd 2, Pk 38 (ATL)"
             },
             {
               "id": "2971027",

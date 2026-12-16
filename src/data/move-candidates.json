@@ -1,6 +1,100 @@
 {
   "candidates": [
     {
+      "id": "50793791",
+      "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
+      "description": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery.",
+      "published": "2026-12-16",
+      "likelyKind": "injury",
+      "teams": [
+        "New Orleans Saints"
+      ],
+      "teamIds": [
+        "NO"
+      ],
+      "players": [
+        {
+          "id": "4360689",
+          "name": "Tyler Shough",
+          "position": "Quarterback",
+          "currentTeam": "NO"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
+      "attempts": 0
+    },
+    {
+      "id": "50792168",
+      "headline": "Texans claim former Patriots DL Christian Barmore off waivers",
+      "description": "Defensive lineman Christian Barmore, who was released by the Patriots on Monday, has been claimed off waivers by the Texans.",
+      "published": "2026-12-16",
+      "likelyKind": "transaction",
+      "teams": [
+        "New England Patriots",
+        "Houston Texans"
+      ],
+      "teamIds": [
+        "NE",
+        "HOU"
+      ],
+      "players": [
+        {
+          "id": "4372030",
+          "name": "Christian Barmore",
+          "position": "Defensive Tackle",
+          "currentTeam": "HOU"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
+      "attempts": 0
+    },
+    {
+      "id": "50726456",
+      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
+      "description": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
+      "published": "2026-12-15",
+      "likelyKind": "transaction",
+      "teams": [
+        "New England Patriots"
+      ],
+      "teamIds": [
+        "NE"
+      ],
+      "players": [
+        {
+          "id": "4047646",
+          "name": "A.J. Brown",
+          "position": "Wide Receiver",
+          "currentTeam": "NE"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
+      "attempts": 0
+    },
+    {
+      "id": "50791389",
+      "headline": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
+      "description": "Jarvis Brownlee Jr., who began the season as a starting nickel but was a healthy scratch in the last four games, was released by the Jets.",
+      "published": "2026-12-15",
+      "likelyKind": "transaction",
+      "teams": [
+        "New York Jets"
+      ],
+      "teamIds": [
+        "NYJ"
+      ],
+      "players": [
+        {
+          "id": "4426817",
+          "name": "Jarvis Brownlee Jr.",
+          "position": "Cornerback",
+          "currentTeam": "NYJ"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50791389/source-jets-release-ex-starting-db-jarvis-brownlee",
+      "attempts": 0
+    },
+    {
       "id": "50787037",
       "headline": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
       "description": "J.K. Dobbins rushed for 47 yards and a touchdown on nine carries in his first game with Jacksonville after getting waived by Denver earlier this month.",
@@ -252,29 +346,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
-      "attempts": 0
-    },
-    {
-      "id": "50726456",
-      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
-      "description": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
-      "published": "2026-12-10",
-      "likelyKind": "transaction",
-      "teams": [
-        "New England Patriots"
-      ],
-      "teamIds": [
-        "NE"
-      ],
-      "players": [
-        {
-          "id": "4047646",
-          "name": "A.J. Brown",
-          "position": "Wide Receiver",
-          "currentTeam": "NE"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
       "attempts": 0
     },
     {
@@ -956,7 +1027,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50582759",
       "headline": "How will Packers use Micah Parsons in return from torn ACL?",
@@ -978,7 +1051,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50582759/micah-parsons-packers-acl-return-snap-count-rams",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-16"
     },
     {
       "id": "50574387",
@@ -1001,7 +1076,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50574387/puka-nacua-injury-last-season-los-angeles-rams-week-12",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-16"
     },
     {
       "id": "50589757",
@@ -1030,10 +1107,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-16"
+    },
     {
       "id": "50585397",
       "headline": "Source: Ravens cut punt returner LaJohntay Wester after his two muffs in loss",
@@ -3903,89 +3980,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-07"
-    },
-    {
-      "id": "50327830",
-      "headline": "Inside how Titans were convinced to trade their best player",
-      "description": "Titans GM Mike Borgonzi got an offer he couldn't refuse, and now Jeffery Simmons is a Chicago Bear.",
-      "published": "2026-10-30",
-      "likelyKind": "transaction",
-      "teams": [
-        "Tennessee Titans"
-      ],
-      "teamIds": [
-        "TEN"
-      ],
-      "players": [
-        {
-          "id": "4035369",
-          "name": "Jeffery Simmons",
-          "position": "Defensive Tackle",
-          "currentTeam": "CHI"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50327830/titans-call-too-good-pass-next-trading-jeffery-simmons",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-07"
-    },
-    {
-      "id": "50313034",
-      "headline": "When will the Raiders make Fernando Mendoza the starting QB?",
-      "description": "Making the case for and against the Raiders switching to Fernando Mendoza as QB1.",
-      "published": "2026-10-30",
-      "likelyKind": "role",
-      "teams": [
-        "Las Vegas Raiders"
-      ],
-      "teamIds": [
-        "LV"
-      ],
-      "players": [
-        {
-          "id": "4837248",
-          "name": "Fernando Mendoza",
-          "position": "Quarterback",
-          "currentTeam": "LV"
-        },
-        {
-          "id": "14880",
-          "name": "Kirk Cousins",
-          "position": "Quarterback",
-          "currentTeam": "LV"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50313034/las-vegas-raiders-fernando-mendoza-starter-kirk-cousins",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-07"
-    },
-    {
-      "id": "50319153",
-      "headline": "Bears get Jeffery Simmons: Key intel on blockbuster trade",
-      "description": "Is Jeffery Simmons the key missing piece for the Bears' Super Bowl puzzle? Here are key takeaways from the blockbuster trade.",
-      "published": "2026-10-29",
-      "likelyKind": "transaction",
-      "teams": [
-        "Chicago Bears",
-        "Tennessee Titans"
-      ],
-      "teamIds": [
-        "CHI",
-        "TEN"
-      ],
-      "players": [
-        {
-          "id": "4035369",
-          "name": "Jeffery Simmons",
-          "position": "Defensive Tackle",
-          "currentTeam": "CHI"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50319153/jeffery-simmons-trade-titans-bears-draft-picks-deadline",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-06"
     }
   ]
 }
