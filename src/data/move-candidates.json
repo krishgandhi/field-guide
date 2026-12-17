@@ -1,6 +1,41 @@
 {
   "candidates": [
     {
+      "id": "50801827",
+      "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+      "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
+      "published": "2026-12-16",
+      "likelyKind": "role",
+      "teams": [
+        "Arizona Cardinals"
+      ],
+      "teamIds": [
+        "ARI"
+      ],
+      "players": [
+        {
+          "id": "4428512",
+          "name": "Kedon Slovis",
+          "position": "Quarterback",
+          "currentTeam": "ARI"
+        },
+        {
+          "id": "4430841",
+          "name": "Carson Beck",
+          "position": "Quarterback",
+          "currentTeam": "ARI"
+        },
+        {
+          "id": "4870808",
+          "name": "Jeremiyah Love",
+          "position": "Running Back",
+          "currentTeam": "ARI"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+      "attempts": 0
+    },
+    {
       "id": "50793791",
       "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
       "description": "Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery.",
@@ -1004,7 +1039,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/31433043/from-holdout-concession-how-aaron-rodgers-green-bay-packers-got-here",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50595660",
       "headline": "Sources: Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview",
@@ -1026,10 +1063,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-17"
+    },
     {
       "id": "50582759",
       "headline": "How will Packers use Micah Parsons in return from torn ACL?",
@@ -3955,31 +3992,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-08"
-    },
-    {
-      "id": "50331045",
-      "headline": "Colts' Shane Steichen: WR Josh Downs 'ready to go' despite trade request",
-      "description": "Colts coach Shane Steichen says receiver Josh Downs practiced all week and is \"ready to go\" despite the trade request he made earlier this week.",
-      "published": "2026-10-30",
-      "likelyKind": "transaction",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "4688813",
-          "name": "Josh Downs",
-          "position": "Wide Receiver",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50331045/colts-steichen-wr-downs-ready-go-trade-demand",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-07"
     }
   ]
 }

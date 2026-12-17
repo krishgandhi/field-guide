@@ -21,7 +21,7 @@
       "away": "SEA",
       "spread": 11.5,
       "favourite": "away",
-      "overUnder": 39.5,
+      "overUnder": 38.5,
       "broadcast": "Fox",
       "venue": "Lincoln Financial Field",
       "neutralSite": false
@@ -139,7 +139,7 @@
       "kickoff": "2026-12-20T21:05Z",
       "home": "ARI",
       "away": "NYJ",
-      "spread": 4.5,
+      "spread": 5.5,
       "favourite": "away",
       "overUnder": 43.5,
       "broadcast": "Fox",
@@ -221,18 +221,18 @@
         "player": "Brandon Cisse",
         "position": "CB",
         "status": "Out"
-      },
-      {
-        "player": "Tucker Kraft",
-        "position": "TE",
-        "status": "Out"
       }
     ],
     "LAC": [
       {
+        "player": "Daiyan Henley",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
         "player": "Kimani Vidal",
         "position": "RB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "LAR": [
@@ -266,9 +266,23 @@
         "status": "Out"
       }
     ],
+    "NYJ": [
+      {
+        "player": "Tyler Baron",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
     "PIT": [
       {
         "player": "Donte Kent",
+        "position": "CB",
+        "status": "Out"
+      }
+    ],
+    "SF": [
+      {
+        "player": "Deommodore Lenoir",
         "position": "CB",
         "status": "Out"
       }
