@@ -2,15 +2,6 @@
   "season": 2026,
   "isPreviousSeason": false,
   "teams": {
-    "LAC": {
-      "wins": 2,
-      "losses": 11,
-      "ties": 0,
-      "pointDifferential": -108,
-      "pointsFor": 231,
-      "pointsAgainst": 339,
-      "conferenceRank": 14
-    },
     "TEN": {
       "wins": 2,
       "losses": 11,
@@ -18,6 +9,15 @@
       "pointDifferential": -110,
       "pointsFor": 268,
       "pointsAgainst": 378,
+      "conferenceRank": 14
+    },
+    "LAC": {
+      "wins": 2,
+      "losses": 12,
+      "ties": 0,
+      "pointDifferential": -118,
+      "pointsFor": 252,
+      "pointsAgainst": 370,
       "conferenceRank": 15
     },
     "MIA": {
@@ -147,12 +147,12 @@
       "conferenceRank": 13
     },
     "SF": {
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
       "ties": 0,
-      "pointDifferential": 138,
-      "pointsFor": 396,
-      "pointsAgainst": 258,
+      "pointDifferential": 148,
+      "pointsFor": 427,
+      "pointsAgainst": 279,
       "conferenceRank": 1
     },
     "ARI": {

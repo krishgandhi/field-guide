@@ -1,6 +1,41 @@
 {
   "candidates": [
     {
+      "id": "50810492",
+      "headline": "Texans' run game has struggled to find its footing for a second straight season",
+      "description": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
+      "published": "2026-12-18",
+      "likelyKind": "transaction",
+      "teams": [
+        "Houston Texans"
+      ],
+      "teamIds": [
+        "HOU"
+      ],
+      "players": [
+        {
+          "id": "4035538",
+          "name": "David Montgomery",
+          "position": "Running Back",
+          "currentTeam": "HOU"
+        },
+        {
+          "id": "4432577",
+          "name": "C.J. Stroud",
+          "position": "Quarterback",
+          "currentTeam": "HOU"
+        },
+        {
+          "id": "4429059",
+          "name": "Woody Marks",
+          "position": "Running Back",
+          "currentTeam": "HOU"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50810492/texans-struggling-run-game-david-montgomery-woody-marks",
+      "attempts": 0
+    },
+    {
       "id": "50801827",
       "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
       "description": "Kedon Slovis will start at quarterback for the Cardinals for the second game in a row on Sunday.",
@@ -1016,7 +1051,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "31433043",
       "headline": "Aaron Rodgers' timeline with Packers, ending in trade to Jets",
@@ -1038,10 +1075,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/31433043/from-holdout-concession-how-aaron-rodgers-green-bay-packers-got-here",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-18"
+    },
     {
       "id": "50595660",
       "headline": "Sources: Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview",
@@ -3964,31 +4001,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50336399/source-commanders-dt-payne-suffered-season-ending-foot-injury",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-08"
-    },
-    {
-      "id": "50331651",
-      "headline": "'No way' that Jets trade star WR Garrett Wilson before deadline, source says",
-      "description": "The Jets are not expected to trade Garrett Wilson, sources told ESPN, despite increased speculation about the star wide receiver's future.",
-      "published": "2026-10-31",
-      "likelyKind": "transaction",
-      "teams": [
-        "New York Jets"
-      ],
-      "teamIds": [
-        "NYJ"
-      ],
-      "players": [
-        {
-          "id": "4569618",
-          "name": "Garrett Wilson",
-          "position": "Wide Receiver",
-          "currentTeam": "NYJ"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50331651/no-way-jets-trade-garrett-wilson-deadline-source-says",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-08"

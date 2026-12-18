@@ -7,9 +7,9 @@
       "kickoff": "2026-12-18T01:15Z",
       "home": "LAC",
       "away": "SF",
-      "spread": 10.5,
-      "favourite": "away",
-      "overUnder": 50.5,
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
       "broadcast": "Prime Video",
       "venue": "SoFi Stadium",
       "neutralSite": false
@@ -127,9 +127,9 @@
       "kickoff": "2026-12-20T18:00Z",
       "home": "HOU",
       "away": "JAX",
-      "spread": 3,
+      "spread": 3.5,
       "favourite": "home",
-      "overUnder": 42.5,
+      "overUnder": 40.5,
       "broadcast": "CBS",
       "venue": "Reliant Stadium",
       "neutralSite": false
@@ -197,7 +197,19 @@
   ],
   "byes": [],
   "injuries": {
+    "BUF": [
+      {
+        "player": "Keleki Latu",
+        "position": "TE",
+        "status": "Out"
+      }
+    ],
     "CAR": [
+      {
+        "player": "Darren Waller",
+        "position": "TE",
+        "status": "Doubtful"
+      },
       {
         "player": "Devin Lloyd",
         "position": "LB",
@@ -206,14 +218,19 @@
     ],
     "CHI": [
       {
-        "player": "Colston Loveland",
-        "position": "TE",
+        "player": "Cam Lewis",
+        "position": "CB",
         "status": "Out"
       },
       {
-        "player": "Cam Lewis",
+        "player": "Clark Phillips III",
         "position": "CB",
-        "status": "Doubtful"
+        "status": "Out"
+      },
+      {
+        "player": "Colston Loveland",
+        "position": "TE",
+        "status": "Out"
       }
     ],
     "GB": [
@@ -223,15 +240,32 @@
         "status": "Out"
       }
     ],
+    "JAX": [
+      {
+        "player": "Trevor Lawrence",
+        "position": "QB",
+        "status": "Out"
+      }
+    ],
     "LAC": [
       {
-        "player": "Daiyan Henley",
-        "position": "LB",
+        "player": "Jake Browning",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Tre' Harris",
+        "position": "WR",
         "status": "Out"
       },
       {
         "player": "Kimani Vidal",
         "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Isas Waxter",
+        "position": "CB",
         "status": "Out"
       }
     ],
@@ -273,6 +307,28 @@
         "status": "Out"
       }
     ],
+    "PHI": [
+      {
+        "player": "Kelee Ringo",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Riq Woolen",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Darius Cooper",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Dallas Goedert",
+        "position": "TE",
+        "status": "Out"
+      }
+    ],
     "PIT": [
       {
         "player": "Donte Kent",
@@ -282,8 +338,35 @@
     ],
     "SF": [
       {
-        "player": "Deommodore Lenoir",
+        "player": "Kurtis Rourke",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Jacob Cowing",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Brandin Cooks",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Khalid Kareem",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
+    "SEA": [
+      {
+        "player": "Nehemiah Pritchett",
         "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "DeMarcus Lawrence",
+        "position": "LB",
         "status": "Out"
       }
     ],
