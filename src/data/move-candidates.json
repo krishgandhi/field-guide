@@ -1,6 +1,31 @@
 {
   "candidates": [
     {
+      "id": "50800102",
+      "headline": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
+      "description": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
+      "published": "2026-12-19",
+      "likelyKind": "transaction",
+      "teams": [
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "teamIds": [
+        "BUF",
+        "CHI"
+      ],
+      "players": [
+        {
+          "id": "3915416",
+          "name": "DJ Moore",
+          "position": "Wide Receiver",
+          "currentTeam": "BUF"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
+      "attempts": 0
+    },
+    {
       "id": "50810492",
       "headline": "Texans' run game has struggled to find its footing for a second straight season",
       "description": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
@@ -1014,7 +1039,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50614218/ravens-marlon-humphrey-return-lineup-role-uncertain",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50511931",
       "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
@@ -1050,10 +1077,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-19"
+    },
     {
       "id": "31433043",
       "headline": "Aaron Rodgers' timeline with Packers, ending in trade to Jets",
@@ -3979,31 +4006,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-09"
-    },
-    {
-      "id": "50336399",
-      "headline": "Source: Commanders DT Daron Payne suffered season-ending foot injury",
-      "description": "Commanders defensive tackle Daron Payne suffered a season-ending Jones fracture in practice Friday, a source told ESPN's Adam Schefter.",
-      "published": "2026-10-31",
-      "likelyKind": "injury",
-      "teams": [
-        "Washington Commanders"
-      ],
-      "teamIds": [
-        "WSH"
-      ],
-      "players": [
-        {
-          "id": "3925354",
-          "name": "Daron Payne",
-          "position": "Defensive Tackle",
-          "currentTeam": "WSH"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50336399/source-commanders-dt-payne-suffered-season-ending-foot-injury",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-08"
     }
   ]
 }

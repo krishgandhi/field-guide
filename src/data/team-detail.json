@@ -497,12 +497,12 @@
               "draftedBy": "2008: Rd 2, Pk 50 (ARI)"
             },
             {
-              "id": "3052743",
-              "name": "Trey Hendrickson",
+              "id": "4839501",
+              "name": "Zion Young",
               "label": "LB",
-              "debutYear": 2017,
-              "experience": 10,
-              "draftedBy": "2017: Rd 3, Pk 103 (NO)"
+              "debutYear": null,
+              "experience": 0,
+              "draftedBy": "2026: Rd 2, Pk 45 (BAL)"
             },
             {
               "id": "4601278",
@@ -538,12 +538,12 @@
         "specialTeams": {
           "players": [
             {
-              "id": "4243371",
-              "name": "Riley Patterson",
+              "id": "4697745",
+              "name": "Tyler Loop",
               "label": "K",
               "debutYear": null,
-              "experience": 6,
-              "draftedBy": null
+              "experience": 2,
+              "draftedBy": "2025: Rd 6, Pk 186 (BAL)"
             },
             {
               "id": "4696882",
