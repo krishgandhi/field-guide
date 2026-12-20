@@ -1,6 +1,54 @@
 {
   "candidates": [
     {
+      "id": "50834837",
+      "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+      "description": "Chris Hubbard, who wasn't on an NFL roster less than a month ago, will start at left tackle for the Lions against the Vikings, sources told ESPN.",
+      "published": "2026-12-20",
+      "likelyKind": "role",
+      "teams": [
+        "Detroit Lions",
+        "Minnesota Vikings"
+      ],
+      "teamIds": [
+        "DET",
+        "MIN"
+      ],
+      "players": [
+        {
+          "id": "16076",
+          "name": "Chris Hubbard",
+          "position": "Guard",
+          "currentTeam": "DET"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
+      "attempts": 0
+    },
+    {
+      "id": "50828937",
+      "headline": "Colts commit to kicker Spencer Shrader with multiyear extension",
+      "description": "The Colts have signed kicker Spencer Shrader to a multiyear contract extension, with a source telling ESPN the new deal runs through the 2029 season.",
+      "published": "2026-12-19",
+      "likelyKind": "transaction",
+      "teams": [
+        "Indianapolis Colts"
+      ],
+      "teamIds": [
+        "IND"
+      ],
+      "players": [
+        {
+          "id": "4571557",
+          "name": "Spencer Shrader",
+          "position": "Place Kicker",
+          "currentTeam": "IND"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension",
+      "attempts": 0
+    },
+    {
       "id": "50800102",
       "headline": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
       "description": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
@@ -981,7 +1029,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50618077",
       "headline": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
@@ -1009,7 +1059,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-20"
     },
     {
       "id": "50614218",
@@ -1038,10 +1090,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50614218/ravens-marlon-humphrey-return-lineup-role-uncertain",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-20"
+    },
     {
       "id": "50511931",
       "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
@@ -3953,56 +4005,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50340504/chargers-safety-james-hamstring-placed-injured-reserve",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-09"
-    },
-    {
-      "id": "50339066",
-      "headline": "T'Vondre Sweat placed on injured reserve with knee injury",
-      "description": "The Jets will be without T'Vondre Sweat for at least the next four games, as the starting nose tackle was placed on injured reserve Saturday with a knee sprain.",
-      "published": "2026-10-31",
-      "likelyKind": "injury",
-      "teams": [
-        "New York Jets"
-      ],
-      "teamIds": [
-        "NYJ"
-      ],
-      "players": [
-        {
-          "id": "4428617",
-          "name": "T'Vondre Sweat",
-          "position": "Defensive Tackle",
-          "currentTeam": "NYJ"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50339066/tvondre-sweat-placed-injured-reserve-knee-injury",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-09"
-    },
-    {
-      "id": "50338005",
-      "headline": "NFL to review additional allegations against Packers RB Josh Jacobs",
-      "description": "The NFL said it will look into additional allegations of physical and verbal abuse by Packers RB Josh Jacobs that were revealed as part of a public records release from the Hobart/Lawrence Police Department.",
-      "published": "2026-10-31",
-      "likelyKind": "transaction",
-      "teams": [
-        "Green Bay Packers"
-      ],
-      "teamIds": [
-        "GB"
-      ],
-      "players": [
-        {
-          "id": "4047365",
-          "name": "Josh Jacobs",
-          "position": "Running Back",
-          "currentTeam": "GB"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50338005/nfl-review-additional-allegations-packers-jacobs",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-09"

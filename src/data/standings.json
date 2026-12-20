@@ -2,6 +2,15 @@
   "season": 2026,
   "isPreviousSeason": false,
   "teams": {
+    "BUF": {
+      "wins": 12,
+      "losses": 2,
+      "ties": 0,
+      "pointDifferential": 115,
+      "pointsFor": 424,
+      "pointsAgainst": 309,
+      "conferenceRank": 1
+    },
     "TEN": {
       "wins": 2,
       "losses": 11,
@@ -28,15 +37,6 @@
       "pointsFor": 202,
       "pointsAgainst": 343,
       "conferenceRank": 16
-    },
-    "BUF": {
-      "wins": 11,
-      "losses": 2,
-      "ties": 0,
-      "pointDifferential": 109,
-      "pointsFor": 390,
-      "pointsAgainst": 281,
-      "conferenceRank": 1
     },
     "DEN": {
       "wins": 10,
@@ -164,6 +164,15 @@
       "pointsAgainst": 388,
       "conferenceRank": 13
     },
+    "PHI": {
+      "wins": 4,
+      "losses": 10,
+      "ties": 0,
+      "pointDifferential": -105,
+      "pointsFor": 261,
+      "pointsAgainst": 366,
+      "conferenceRank": 14
+    },
     "ATL": {
       "wins": 3,
       "losses": 10,
@@ -184,11 +193,11 @@
     },
     "CHI": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "pointDifferential": 93,
-      "pointsFor": 357,
-      "pointsAgainst": 264,
+      "pointDifferential": 87,
+      "pointsFor": 385,
+      "pointsAgainst": 298,
       "conferenceRank": 2
     },
     "DET": {
@@ -210,12 +219,12 @@
       "conferenceRank": 6
     },
     "SEA": {
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "pointDifferential": 99,
-      "pointsFor": 314,
-      "pointsAgainst": 215,
+      "pointDifferential": 107,
+      "pointsFor": 339,
+      "pointsAgainst": 232,
       "conferenceRank": 7
     },
     "NYG": {
@@ -280,15 +289,6 @@
       "pointsFor": 385,
       "pointsAgainst": 387,
       "conferenceRank": 12
-    },
-    "PHI": {
-      "wins": 4,
-      "losses": 9,
-      "ties": 0,
-      "pointDifferential": -97,
-      "pointsFor": 244,
-      "pointsAgainst": 341,
-      "conferenceRank": 14
     }
   }
 }
