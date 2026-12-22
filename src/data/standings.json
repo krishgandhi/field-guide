@@ -20,6 +20,33 @@
       "pointsAgainst": 233,
       "conferenceRank": 3
     },
+    "HOU": {
+      "wins": 5,
+      "losses": 9,
+      "ties": 0,
+      "pointDifferential": 28,
+      "pointsFor": 324,
+      "pointsAgainst": 296,
+      "conferenceRank": 9
+    },
+    "LV": {
+      "wins": 5,
+      "losses": 9,
+      "ties": 0,
+      "pointDifferential": -73,
+      "pointsFor": 339,
+      "pointsAgainst": 412,
+      "conferenceRank": 10
+    },
+    "NYJ": {
+      "wins": 5,
+      "losses": 9,
+      "ties": 0,
+      "pointDifferential": -27,
+      "pointsFor": 301,
+      "pointsAgainst": 328,
+      "conferenceRank": 11
+    },
     "BAL": {
       "wins": 4,
       "losses": 9,
@@ -74,15 +101,6 @@
       "pointsAgainst": 299,
       "conferenceRank": 2
     },
-    "KC": {
-      "wins": 9,
-      "losses": 4,
-      "ties": 0,
-      "pointDifferential": 102,
-      "pointsFor": 318,
-      "pointsAgainst": 216,
-      "conferenceRank": 5
-    },
     "CIN": {
       "wins": 9,
       "losses": 5,
@@ -91,6 +109,15 @@
       "pointsFor": 377,
       "pointsAgainst": 316,
       "conferenceRank": 4
+    },
+    "KC": {
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pointDifferential": 99,
+      "pointsFor": 338,
+      "pointsAgainst": 239,
+      "conferenceRank": 5
     },
     "PIT": {
       "wins": 8,
@@ -101,6 +128,15 @@
       "pointsAgainst": 256,
       "conferenceRank": 6
     },
+    "NE": {
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointDifferential": 8,
+      "pointsFor": 314,
+      "pointsAgainst": 306,
+      "conferenceRank": 7
+    },
     "CLE": {
       "wins": 8,
       "losses": 6,
@@ -108,43 +144,7 @@
       "pointDifferential": -12,
       "pointsFor": 268,
       "pointsAgainst": 280,
-      "conferenceRank": 7
-    },
-    "NE": {
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "pointDifferential": 5,
-      "pointsFor": 291,
-      "pointsAgainst": 286,
       "conferenceRank": 8
-    },
-    "HOU": {
-      "wins": 5,
-      "losses": 9,
-      "ties": 0,
-      "pointDifferential": 28,
-      "pointsFor": 324,
-      "pointsAgainst": 296,
-      "conferenceRank": 9
-    },
-    "LV": {
-      "wins": 5,
-      "losses": 9,
-      "ties": 0,
-      "pointDifferential": -73,
-      "pointsFor": 339,
-      "pointsAgainst": 412,
-      "conferenceRank": 10
-    },
-    "NYJ": {
-      "wins": 5,
-      "losses": 9,
-      "ties": 0,
-      "pointDifferential": -27,
-      "pointsFor": 301,
-      "pointsAgainst": 328,
-      "conferenceRank": 11
     },
     "SF": {
       "wins": 13,

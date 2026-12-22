@@ -1,6 +1,93 @@
 {
   "candidates": [
     {
+      "id": "50859041",
+      "headline": "Colts' CJ Allen, Grover Stewart to IR, done for season",
+      "description": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
+      "published": "2026-12-22",
+      "likelyKind": "injury",
+      "teams": [
+        "Indianapolis Colts"
+      ],
+      "teamIds": [
+        "IND"
+      ],
+      "players": [
+        {
+          "id": "4870598",
+          "name": "CJ Allen",
+          "position": "Linebacker",
+          "currentTeam": "IND"
+        },
+        {
+          "id": "4058825",
+          "name": "Grover Stewart",
+          "position": "Defensive Tackle",
+          "currentTeam": "IND"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
+      "attempts": 0
+    },
+    {
+      "id": "50859032",
+      "headline": "Sources: Falcons to start Daniel Jones vs. Bucs",
+      "description": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
+      "published": "2026-12-22",
+      "likelyKind": "role",
+      "teams": [
+        "Atlanta Falcons"
+      ],
+      "teamIds": [
+        "ATL"
+      ],
+      "players": [
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "14012",
+          "name": "Andy Dalton",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "4360423",
+          "name": "Michael Penix Jr.",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+      "attempts": 0
+    },
+    {
+      "id": "50858521",
+      "headline": "Source: Vikings, still seeking dependable No. 3 WR, reach deal with Slayton",
+      "description": "The Vikings have agreed to terms with veteran receiver Darius Slayton, a source told ESPN's Jeremy Fowler on Tuesday.",
+      "published": "2026-12-22",
+      "likelyKind": "transaction",
+      "teams": [
+        "Minnesota Vikings"
+      ],
+      "teamIds": [
+        "MIN"
+      ],
+      "players": [
+        {
+          "id": "3916945",
+          "name": "Darius Slayton",
+          "position": "Wide Receiver",
+          "currentTeam": "MIN"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton",
+      "attempts": 0
+    },
+    {
       "id": "50834837",
       "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
       "description": "Chris Hubbard, who wasn't on an NFL roster less than a month ago, will start at left tackle for the Lions against the Vikings, sources told ESPN.",
@@ -948,7 +1035,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50646225/cleveland-browns-shedeur-sanders-deshaun-watson-draft",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50646527",
       "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
@@ -976,7 +1065,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-22"
     },
     {
       "id": "50645695",
@@ -999,7 +1090,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-22"
     },
     {
       "id": "50623183",
@@ -1028,10 +1121,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-22"
+    },
     {
       "id": "50618077",
       "headline": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
@@ -3921,93 +4014,6 @@
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-10"
-    },
-    {
-      "id": "50329135",
-      "headline": "Will usually active Jets play or pass before trade deadline?",
-      "description": "New York could look to add to its pile of assets ahead of the Nov. 10 trade deadline.",
-      "published": "2026-11-01",
-      "likelyKind": "transaction",
-      "teams": [
-        "New York Jets"
-      ],
-      "teamIds": [
-        "NYJ"
-      ],
-      "players": [
-        {
-          "id": "4685247",
-          "name": "Braelon Allen",
-          "position": "Running Back",
-          "currentTeam": "NYJ"
-        },
-        {
-          "id": "4569618",
-          "name": "Garrett Wilson",
-          "position": "Wide Receiver",
-          "currentTeam": "NYJ"
-        },
-        {
-          "id": "4361331",
-          "name": "Jamien Sherwood",
-          "position": "Linebacker",
-          "currentTeam": "NYJ"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50329135/jets-trade-deadline-rumors-allen-mcdonald-brownlee",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-09"
-    },
-    {
-      "id": "50323095",
-      "headline": "Sources: Colts willing to trade RB Jonathan Taylor, active in talks with teams",
-      "description": "The Colts now are open to trading Jonathan Taylor, sources told ESPN and NFL Network, and multiple teams have reached out to Indianapolis.",
-      "published": "2026-11-01",
-      "likelyKind": "transaction",
-      "teams": [
-        "Indianapolis Colts"
-      ],
-      "teamIds": [
-        "IND"
-      ],
-      "players": [
-        {
-          "id": "4242335",
-          "name": "Jonathan Taylor",
-          "position": "Running Back",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50323095/sources-colts-willing-trade-star-rb-jonathan-taylor",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-09"
-    },
-    {
-      "id": "50340504",
-      "headline": "Derwin James placed on injured reserve after hamstring rehab setback",
-      "description": "The Chargers have placed safety Derwin James Jr. on injured reserve because of a hamstring injury.",
-      "published": "2026-10-31",
-      "likelyKind": "injury",
-      "teams": [
-        "Los Angeles Chargers"
-      ],
-      "teamIds": [
-        "LAC"
-      ],
-      "players": [
-        {
-          "id": "3691739",
-          "name": "Derwin James Jr.",
-          "position": "Safety",
-          "currentTeam": "LAC"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50340504/chargers-safety-james-hamstring-placed-injured-reserve",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-09"
     }
   ]
 }
