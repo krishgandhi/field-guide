@@ -1,197 +1,197 @@
 {
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "games": [
     {
-      "id": "401873124",
-      "kickoff": "2026-12-18T01:15Z",
-      "home": "LAC",
-      "away": "SF",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Prime Video",
-      "venue": "SoFi Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873125",
-      "kickoff": "2026-12-19T22:00Z",
+      "id": "401873140",
+      "kickoff": "2026-12-25T01:15Z",
       "home": "PHI",
-      "away": "SEA",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
+      "away": "HOU",
+      "spread": 7,
+      "favourite": "away",
+      "overUnder": 36.5,
+      "broadcast": "Prime Video",
       "venue": "Lincoln Financial Field",
       "neutralSite": false
     },
     {
-      "id": "401873126",
-      "kickoff": "2026-12-20T01:20Z",
-      "home": "BUF",
-      "away": "CHI",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
-      "venue": "Highmark Stadium",
+      "id": "401873141",
+      "kickoff": "2026-12-25T18:00Z",
+      "home": "CHI",
+      "away": "GB",
+      "spread": 3.5,
+      "favourite": "home",
+      "overUnder": 48.5,
+      "broadcast": "Netflix",
+      "venue": "Soldier Field",
       "neutralSite": false
     },
     {
-      "id": "401873133",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "GB",
-      "away": "MIA",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873142",
+      "kickoff": "2026-12-25T21:30Z",
+      "home": "DEN",
+      "away": "BUF",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 52.5,
+      "broadcast": "Netflix",
+      "venue": "Empower Field at Mile High",
+      "neutralSite": false
+    },
+    {
+      "id": "401873143",
+      "kickoff": "2026-12-26T01:15Z",
+      "home": "SEA",
+      "away": "LAR",
+      "spread": 3.5,
+      "favourite": "home",
+      "overUnder": 40.5,
       "broadcast": "Fox",
-      "venue": "Lambeau Field",
+      "venue": "Lumen Field",
       "neutralSite": false
     },
     {
-      "id": "401873131",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "TEN",
-      "away": "IND",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873145",
+      "kickoff": "2026-12-26T21:30Z",
+      "home": "IND",
+      "away": "CIN",
+      "spread": 7,
+      "favourite": "away",
+      "overUnder": 53.5,
+      "broadcast": "NFL Net",
+      "venue": "Lucas Oil Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873147",
+      "kickoff": "2026-12-27T01:00Z",
+      "home": "MIN",
+      "away": "WSH",
+      "spread": 7,
+      "favourite": "home",
+      "overUnder": 42.5,
+      "broadcast": "NFL Net",
+      "venue": "U.S. Bank Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873146",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "ATL",
+      "away": "TB",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 42.5,
       "broadcast": "CBS",
-      "venue": "Nissan Stadium",
+      "venue": "Mercedes-Benz Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873130",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "NYG",
-      "away": "CLE",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873150",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "MIA",
+      "away": "LAC",
+      "spread": 4.5,
+      "favourite": "away",
+      "overUnder": 41.5,
+      "broadcast": "Fox",
+      "venue": "Hard Rock Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873148",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "NO",
+      "away": "ARI",
+      "spread": 6,
+      "favourite": "home",
+      "overUnder": 44.5,
+      "broadcast": "Fox",
+      "venue": "Caesars Superdome",
+      "neutralSite": false
+    },
+    {
+      "id": "401873151",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "NYJ",
+      "away": "NE",
+      "spread": 1.5,
+      "favourite": "home",
+      "overUnder": 40.5,
       "broadcast": "CBS",
       "venue": "MetLife Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873128",
-      "kickoff": "2026-12-20T18:00Z",
+      "id": "401873144",
+      "kickoff": "2026-12-27T18:00Z",
       "home": "PIT",
-      "away": "BAL",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
+      "away": "CAR",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 42.5,
+      "broadcast": "Fox",
       "venue": "Acrisure Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873134",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "TB",
-      "away": "NO",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "Raymond James Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873127",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "WSH",
-      "away": "ATL",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "Northwest Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873129",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "CAR",
-      "away": "CIN",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "Bank of America Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873132",
-      "kickoff": "2026-12-20T18:00Z",
-      "home": "HOU",
-      "away": "JAX",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873149",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "BAL",
+      "away": "CLE",
+      "spread": 3,
+      "favourite": "home",
+      "overUnder": 40.5,
       "broadcast": "CBS",
-      "venue": "Reliant Stadium",
+      "venue": "M&T Bank Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873135",
-      "kickoff": "2026-12-20T21:05Z",
-      "home": "ARI",
-      "away": "NYJ",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "State Farm Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873137",
-      "kickoff": "2026-12-20T21:25Z",
+      "id": "401873152",
+      "kickoff": "2026-12-27T21:05Z",
       "home": "LV",
-      "away": "DEN",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
+      "away": "TEN",
+      "spread": 3,
+      "favourite": "home",
+      "overUnder": 51.5,
+      "broadcast": "Fox",
       "venue": "Allegiant Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873136",
-      "kickoff": "2026-12-20T21:25Z",
-      "home": "LAR",
-      "away": "DAL",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
-      "venue": "SoFi Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873138",
-      "kickoff": "2026-12-21T01:20Z",
-      "home": "MIN",
-      "away": "DET",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "NBC",
-      "venue": "U.S. Bank Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873139",
-      "kickoff": "2026-12-22T01:15Z",
+      "id": "401873153",
+      "kickoff": "2026-12-27T21:25Z",
       "home": "KC",
-      "away": "NE",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "ESPN, ABC",
+      "away": "SF",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 46.5,
+      "broadcast": "CBS",
       "venue": "Arrowhead Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873154",
+      "kickoff": "2026-12-28T01:20Z",
+      "home": "DAL",
+      "away": "JAX",
+      "spread": 3.5,
+      "favourite": "away",
+      "overUnder": 54.5,
+      "broadcast": "NBC",
+      "venue": "AT&T Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873155",
+      "kickoff": "2026-12-29T01:15Z",
+      "home": "DET",
+      "away": "NYG",
+      "spread": 6,
+      "favourite": "home",
+      "overUnder": 50.5,
+      "broadcast": "ESPN, ABC",
+      "venue": "Ford Field",
       "neutralSite": false
     }
   ],
@@ -220,14 +220,28 @@
     ],
     "CHI": [
       {
-        "player": "Cam Lewis",
-        "position": "CB",
-        "status": "Doubtful"
-      },
-      {
         "player": "Kyler Gordon",
         "position": "CB",
         "status": "Doubtful"
+      }
+    ],
+    "CIN": [
+      {
+        "player": "Cedric Johnson",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Swayze Bozeman",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "DAL": [
+      {
+        "player": "Jake Ferguson",
+        "position": "TE",
+        "status": "Out"
       }
     ],
     "GB": [
@@ -270,11 +284,6 @@
         "player": "Drake Maye",
         "position": "QB",
         "status": "Out"
-      },
-      {
-        "player": "Harold Landry III",
-        "position": "LB",
-        "status": "Out"
       }
     ],
     "NO": [
@@ -286,7 +295,7 @@
       {
         "player": "Barion Brown",
         "position": "WR",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "NYJ": [
@@ -317,9 +326,9 @@
     ],
     "TB": [
       {
-        "player": "Kameron Johnson",
-        "position": "WR",
-        "status": "Out"
+        "player": "Bucky Irving",
+        "position": "RB",
+        "status": "Doubtful"
       }
     ],
     "WSH": [

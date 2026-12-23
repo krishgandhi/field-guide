@@ -1,9 +1,69 @@
 {
   "candidates": [
     {
+      "id": "50867378",
+      "headline": "Sources: Cowboys TE Jake Ferguson has season-ending surgery",
+      "description": "Cowboys tight end Jake Ferguson had clean-up surgery on his left knee Wednesday, ending his season, according to sources.",
+      "published": "2026-12-23",
+      "likelyKind": "injury",
+      "teams": [
+        "Dallas Cowboys"
+      ],
+      "teamIds": [
+        "DAL"
+      ],
+      "players": [
+        {
+          "id": "4242355",
+          "name": "Jake Ferguson",
+          "position": "Tight End",
+          "currentTeam": "DAL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50867378/sources-cowboys-te-jake-ferguson-season-ending-surgery",
+      "attempts": 0
+    },
+    {
+      "id": "50859032",
+      "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
+      "description": "The Falcons will start Daniel Jones at quarterback against the Buccaneers. He will be the team's fourth starting QB this season.",
+      "published": "2026-12-23",
+      "likelyKind": "role",
+      "teams": [
+        "Atlanta Falcons",
+        "Tampa Bay Buccaneers"
+      ],
+      "teamIds": [
+        "ATL",
+        "TB"
+      ],
+      "players": [
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "14012",
+          "name": "Andy Dalton",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        },
+        {
+          "id": "4360423",
+          "name": "Michael Penix Jr.",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+      "attempts": 0
+    },
+    {
       "id": "50859041",
       "headline": "Colts' CJ Allen, Grover Stewart to IR, done for season",
-      "description": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
+      "description": "Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
       "published": "2026-12-22",
       "likelyKind": "injury",
       "teams": [
@@ -27,41 +87,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
-      "attempts": 0
-    },
-    {
-      "id": "50859032",
-      "headline": "Sources: Falcons to start Daniel Jones vs. Bucs",
-      "description": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
-      "published": "2026-12-22",
-      "likelyKind": "role",
-      "teams": [
-        "Atlanta Falcons"
-      ],
-      "teamIds": [
-        "ATL"
-      ],
-      "players": [
-        {
-          "id": "3917792",
-          "name": "Daniel Jones",
-          "position": "Quarterback",
-          "currentTeam": "ATL"
-        },
-        {
-          "id": "14012",
-          "name": "Andy Dalton",
-          "position": "Quarterback",
-          "currentTeam": "ATL"
-        },
-        {
-          "id": "4360423",
-          "name": "Michael Penix Jr.",
-          "position": "Quarterback",
-          "currentTeam": "ATL"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
       "attempts": 0
     },
     {
@@ -1006,7 +1031,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50646225",
       "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
@@ -1034,10 +1061,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50646225/cleveland-browns-shedeur-sanders-deshaun-watson-draft",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-23"
+    },
     {
       "id": "50646527",
       "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
@@ -3980,37 +4007,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50336880/sources-eagles-trade-star-rb-saquon-barkley",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-10"
-    },
-    {
-      "id": "50335308",
-      "headline": "Sources: Raiders not planning on trading Maxx Crosby, who wants to stay",
-      "description": "The Raiders do not plan on trading Maxx Crosby, who wants to stay in Las Vegas, sources told ESPN.",
-      "published": "2026-11-01",
-      "likelyKind": "transaction",
-      "teams": [
-        "Las Vegas Raiders"
-      ],
-      "teamIds": [
-        "LV"
-      ],
-      "players": [
-        {
-          "id": "3916655",
-          "name": "Maxx Crosby",
-          "position": "Defensive End",
-          "currentTeam": "LV"
-        },
-        {
-          "id": "14880",
-          "name": "Kirk Cousins",
-          "position": "Quarterback",
-          "currentTeam": "LV"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50335308/raiders-not-planning-trading-maxx-crosby-sources-say",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-10"

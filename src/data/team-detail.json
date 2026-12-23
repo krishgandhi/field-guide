@@ -99,7 +99,7 @@
             }
           },
           "passPlayShare": 60.3,
-          "passPlayShareRank": 12,
+          "passPlayShareRank": 11,
           "quarterbackCarries": 2
         },
         "defence": {
@@ -851,7 +851,7 @@
             }
           },
           "passPlayShare": 60.6,
-          "passPlayShareRank": 10,
+          "passPlayShareRank": 9,
           "quarterbackCarries": 18
         },
         "defence": {
@@ -1549,12 +1549,12 @@
               "draftedBy": "2022: Rd 2, Pk 52 (PIT)"
             },
             {
-              "id": "4242355",
-              "name": "Jake Ferguson",
+              "id": "4360967",
+              "name": "Brevyn Spann-Ford",
               "label": "TE",
               "debutYear": null,
-              "experience": 5,
-              "draftedBy": "2022: Rd 4, Pk 129 (DAL)"
+              "experience": 3,
+              "draftedBy": null
             },
             {
               "id": "4609048",
@@ -1603,7 +1603,7 @@
             }
           },
           "passPlayShare": 61.4,
-          "passPlayShareRank": 6,
+          "passPlayShareRank": 5,
           "quarterbackCarries": 46
         },
         "defence": {
@@ -1791,7 +1791,7 @@
             }
           },
           "passPlayShare": 61.2,
-          "passPlayShareRank": 8,
+          "passPlayShareRank": 7,
           "quarterbackCarries": 55
         },
         "defence": {
@@ -2050,12 +2050,12 @@
               "draftedBy": null
             },
             {
-              "id": "2580216",
-              "name": "DeAndre Carter",
+              "id": "4361529",
+              "name": "Isiah Pacheco",
               "label": "KR",
-              "debutYear": 2015,
-              "experience": 9,
-              "draftedBy": null
+              "debutYear": null,
+              "experience": 5,
+              "draftedBy": "2022: Rd 7, Pk 251 (KC)"
             }
           ],
           "rank": 13,
@@ -2857,12 +2857,12 @@
               "draftedBy": "2023: Rd 2, Pk 55 (KC)"
             },
             {
-              "id": "4688813",
-              "name": "Josh Downs",
+              "id": "4683062",
+              "name": "Xavier Worthy",
               "label": "WR",
               "debutYear": null,
-              "experience": 4,
-              "draftedBy": "2023: Rd 3, Pk 79 (IND)"
+              "experience": 3,
+              "draftedBy": "2024: Rd 1, Pk 28 (KC)"
             },
             {
               "id": "15847",
@@ -3483,7 +3483,7 @@
             }
           },
           "passPlayShare": 60.5,
-          "passPlayShareRank": 11,
+          "passPlayShareRank": 10,
           "quarterbackCarries": 25
         },
         "defence": {
@@ -3859,7 +3859,7 @@
             }
           },
           "passPlayShare": 60.2,
-          "passPlayShareRank": 13,
+          "passPlayShareRank": 12,
           "quarterbackCarries": 40
         },
         "defence": {
@@ -4713,12 +4713,12 @@
         "offence": {
           "players": [
             {
-              "id": "4360698",
-              "name": "Joe Milton III",
+              "id": "4685201",
+              "name": "Tanner McKee",
               "label": "QB",
               "debutYear": null,
-              "experience": 3,
-              "draftedBy": "2024: Rd 6, Pk 193 (NE)"
+              "experience": 4,
+              "draftedBy": "2023: Rd 6, Pk 188 (PHI)"
             },
             {
               "id": "3929630",
@@ -4798,19 +4798,19 @@
               "rank": 17
             }
           },
-          "passPlayShare": 62.2,
-          "passPlayShareRank": 5,
-          "quarterbackCarries": 27
+          "passPlayShare": 60.8,
+          "passPlayShareRank": 8,
+          "quarterbackCarries": 8
         },
         "defence": {
           "players": [
             {
-              "id": "4685759",
-              "name": "Jalen Carter",
+              "id": "4569586",
+              "name": "Ty Robinson",
               "label": "DT",
               "debutYear": null,
-              "experience": 4,
-              "draftedBy": "2023: Rd 1, Pk 9 (PHI)"
+              "experience": 2,
+              "draftedBy": "2025: Rd 4, Pk 111 (PHI)"
             },
             {
               "id": "4362116",
@@ -4901,12 +4901,12 @@
         "offence": {
           "players": [
             {
-              "id": "3116407",
-              "name": "Mason Rudolph",
+              "id": "4429955",
+              "name": "Will Howard",
               "label": "QB",
-              "debutYear": 2018,
-              "experience": 9,
-              "draftedBy": "2018: Rd 3, Pk 76 (PIT)"
+              "debutYear": null,
+              "experience": 2,
+              "draftedBy": "2025: Rd 6, Pk 185 (PIT)"
             },
             {
               "id": "4569987",
@@ -4986,9 +4986,9 @@
               "rank": 27
             }
           },
-          "passPlayShare": 60.9,
-          "passPlayShareRank": 9,
-          "quarterbackCarries": 17
+          "passPlayShare": 59.7,
+          "passPlayShareRank": 14,
+          "quarterbackCarries": null
         },
         "defence": {
           "players": [
@@ -5505,12 +5505,12 @@
               "draftedBy": "2022: Rd 4, Pk 106 (TB)"
             },
             {
-              "id": "4240589",
-              "name": "Tristan Wirfs",
+              "id": "4690787",
+              "name": "Benjamin Chukwuma",
               "label": "OT",
-              "debutYear": 2020,
-              "experience": 7,
-              "draftedBy": "2020: Rd 1, Pk 13 (TB)"
+              "debutYear": null,
+              "experience": 2,
+              "draftedBy": null
             }
           ],
           "rank": 16,
@@ -5739,7 +5739,7 @@
             }
           },
           "passPlayShare": 61.3,
-          "passPlayShareRank": 7,
+          "passPlayShareRank": 6,
           "quarterbackCarries": 53
         },
         "defence": {
@@ -5927,7 +5927,7 @@
             }
           },
           "passPlayShare": 60,
-          "passPlayShareRank": 14,
+          "passPlayShareRank": 13,
           "quarterbackCarries": 69
         },
         "defence": {
