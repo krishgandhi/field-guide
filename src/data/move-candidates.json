@@ -1,6 +1,58 @@
 {
   "candidates": [
     {
+      "id": "50869082",
+      "headline": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+      "description": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+      "published": "2026-12-23",
+      "likelyKind": "role",
+      "teams": [
+        "Atlanta Falcons"
+      ],
+      "teamIds": [
+        "ATL"
+      ],
+      "players": [
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "Quarterback",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
+      "attempts": 0
+    },
+    {
+      "id": "50868631",
+      "headline": "Sources: Raiders, QB Aidan O'Connell reach 3-year, $20M extension",
+      "description": "The Raiders and quarterback Aidan O'Connell have agreed to terms on a new three-year, $20 million contract extension, sources told NFL Network.",
+      "published": "2026-12-23",
+      "likelyKind": "transaction",
+      "teams": [
+        "Las Vegas Raiders"
+      ],
+      "teamIds": [
+        "LV"
+      ],
+      "players": [
+        {
+          "id": "4260394",
+          "name": "Aidan O'Connell",
+          "position": "Quarterback",
+          "currentTeam": "LV"
+        },
+        {
+          "id": "4837248",
+          "name": "Fernando Mendoza",
+          "position": "Quarterback",
+          "currentTeam": "LV"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50868631/sources-raiders-qb-aidan-oconnell-reach-20m-extension",
+      "attempts": 0
+    },
+    {
       "id": "50867378",
       "headline": "Sources: Cowboys TE Jake Ferguson has season-ending surgery",
       "description": "Cowboys tight end Jake Ferguson had clean-up surgery on his left knee Wednesday, ending his season, according to sources.",
@@ -979,7 +1031,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50654574",
       "headline": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday",
@@ -1001,7 +1055,9 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-24"
     },
     {
       "id": "50647954",
@@ -1030,10 +1086,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-24"
+    },
     {
       "id": "50646225",
       "headline": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
@@ -3955,58 +4011,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50356092/saquon-barkley-assurances-eagles-dealt",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-10"
-    },
-    {
-      "id": "50343678",
-      "headline": "Sources: Bears, Titans used Myles Garrett deal as framework for Simmons trade",
-      "description": "The Bears and Titans came up with a Jeffery Simmons proposal that was based off this year's Myles Garrett trade, sources told ESPN.",
-      "published": "2026-11-01",
-      "likelyKind": "transaction",
-      "teams": [
-        "Chicago Bears",
-        "Tennessee Titans"
-      ],
-      "teamIds": [
-        "CHI",
-        "TEN"
-      ],
-      "players": [
-        {
-          "id": "4035369",
-          "name": "Jeffery Simmons",
-          "position": "Defensive Tackle",
-          "currentTeam": "CHI"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50343678/bears-trade-jeffery-simmons-based-myles-garrett-deal",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-10"
-    },
-    {
-      "id": "50336880",
-      "headline": "Sources: Saquon Barkley won't be traded by deadline despite Eagles' struggles",
-      "description": "Saquon Barkley will not be traded before the trade deadline, sources told NFL Network, putting an end to speculation that the Eagles RB could be on the move.",
-      "published": "2026-11-01",
-      "likelyKind": "transaction",
-      "teams": [
-        "Philadelphia Eagles"
-      ],
-      "teamIds": [
-        "PHI"
-      ],
-      "players": [
-        {
-          "id": "3929630",
-          "name": "Saquon Barkley",
-          "position": "Running Back",
-          "currentTeam": "PHI"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50336880/sources-eagles-trade-star-rb-saquon-barkley",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-10"

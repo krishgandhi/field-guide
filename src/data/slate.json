@@ -7,9 +7,9 @@
       "kickoff": "2026-12-25T01:15Z",
       "home": "PHI",
       "away": "HOU",
-      "spread": 7,
+      "spread": 6.5,
       "favourite": "away",
-      "overUnder": 36.5,
+      "overUnder": 35.5,
       "broadcast": "Prime Video",
       "venue": "Lincoln Financial Field",
       "neutralSite": false
@@ -45,7 +45,7 @@
       "away": "LAR",
       "spread": 3.5,
       "favourite": "home",
-      "overUnder": 40.5,
+      "overUnder": 38.5,
       "broadcast": "Fox",
       "venue": "Lumen Field",
       "neutralSite": false
@@ -55,7 +55,7 @@
       "kickoff": "2026-12-26T21:30Z",
       "home": "IND",
       "away": "CIN",
-      "spread": 7,
+      "spread": 7.5,
       "favourite": "away",
       "overUnder": 53.5,
       "broadcast": "NFL Net",
@@ -93,7 +93,7 @@
       "away": "LAC",
       "spread": 4.5,
       "favourite": "away",
-      "overUnder": 41.5,
+      "overUnder": 42.5,
       "broadcast": "Fox",
       "venue": "Hard Rock Stadium",
       "neutralSite": false
@@ -103,7 +103,7 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "NO",
       "away": "ARI",
-      "spread": 6,
+      "spread": 6.5,
       "favourite": "home",
       "overUnder": 44.5,
       "broadcast": "Fox",
@@ -115,9 +115,9 @@
       "kickoff": "2026-12-27T18:00Z",
       "home": "NYJ",
       "away": "NE",
-      "spread": 1.5,
+      "spread": 3,
       "favourite": "home",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "broadcast": "CBS",
       "venue": "MetLife Stadium",
       "neutralSite": false
@@ -141,7 +141,7 @@
       "away": "CLE",
       "spread": 3,
       "favourite": "home",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "broadcast": "CBS",
       "venue": "M&T Bank Stadium",
       "neutralSite": false
@@ -165,7 +165,7 @@
       "away": "SF",
       "spread": 3,
       "favourite": "away",
-      "overUnder": 46.5,
+      "overUnder": 47.5,
       "broadcast": "CBS",
       "venue": "Arrowhead Stadium",
       "neutralSite": false
@@ -197,13 +197,6 @@
   ],
   "byes": [],
   "injuries": {
-    "ARI": [
-      {
-        "player": "L.J. Collier",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
     "BAL": [
       {
         "player": "Rashod Bateman",
@@ -237,10 +230,10 @@
         "status": "Out"
       }
     ],
-    "DAL": [
+    "DEN": [
       {
-        "player": "Jake Ferguson",
-        "position": "TE",
+        "player": "Alex Singleton",
+        "position": "LB",
         "status": "Out"
       }
     ],
@@ -251,6 +244,18 @@
         "status": "Doubtful"
       }
     ],
+    "HOU": [
+      {
+        "player": "Henry To'oTo'o",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Marlin Klein",
+        "position": "TE",
+        "status": "Out"
+      }
+    ],
     "KC": [
       {
         "player": "Felix Anudike-Uzomah",
@@ -258,17 +263,17 @@
         "status": "Doubtful"
       }
     ],
-    "LAC": [
-      {
-        "player": "Kimani Vidal",
-        "position": "RB",
-        "status": "Doubtful"
-      }
-    ],
     "LAR": [
       {
         "player": "Omar Speights",
         "position": "LB",
+        "status": "Doubtful"
+      }
+    ],
+    "MIA": [
+      {
+        "player": "Jalen Reagor",
+        "position": "WR",
         "status": "Doubtful"
       }
     ],
@@ -307,9 +312,19 @@
     ],
     "PHI": [
       {
-        "player": "Joe Milton III",
-        "position": "QB",
-        "status": "Doubtful"
+        "player": "Riq Woolen",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Darius Cooper",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Will Shipley",
+        "position": "RB",
+        "status": "Out"
       }
     ],
     "PIT": [
@@ -321,6 +336,13 @@
       {
         "player": "Donte Kent",
         "position": "CB",
+        "status": "Out"
+      }
+    ],
+    "SF": [
+      {
+        "player": "Isaac Guerendo",
+        "position": "RB",
         "status": "Out"
       }
     ],
