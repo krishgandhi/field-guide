@@ -21,12 +21,12 @@
       "conferenceRank": 3
     },
     "HOU": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
-      "pointDifferential": 28,
-      "pointsFor": 324,
-      "pointsAgainst": 296,
+      "pointDifferential": 32,
+      "pointsFor": 341,
+      "pointsAgainst": 309,
       "conferenceRank": 9
     },
     "LV": {
@@ -211,11 +211,11 @@
     },
     "PHI": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pointDifferential": -105,
-      "pointsFor": 261,
-      "pointsAgainst": 366,
+      "pointDifferential": -109,
+      "pointsFor": 274,
+      "pointsAgainst": 383,
       "conferenceRank": 16
     },
     "CHI": {

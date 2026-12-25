@@ -3,25 +3,13 @@
   "week": 16,
   "games": [
     {
-      "id": "401873140",
-      "kickoff": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
-      "spread": 6.5,
-      "favourite": "away",
-      "overUnder": 35.5,
-      "broadcast": "Prime Video",
-      "venue": "Lincoln Financial Field",
-      "neutralSite": false
-    },
-    {
       "id": "401873141",
       "kickoff": "2026-12-25T18:00Z",
       "home": "CHI",
       "away": "GB",
       "spread": 3.5,
       "favourite": "home",
-      "overUnder": 48.5,
+      "overUnder": 47.5,
       "broadcast": "Netflix",
       "venue": "Soldier Field",
       "neutralSite": false
@@ -33,7 +21,7 @@
       "away": "BUF",
       "spread": 3,
       "favourite": "away",
-      "overUnder": 52.5,
+      "overUnder": 53.5,
       "broadcast": "Netflix",
       "venue": "Empower Field at Mile High",
       "neutralSite": false
@@ -48,6 +36,18 @@
       "overUnder": 38.5,
       "broadcast": "Fox",
       "venue": "Lumen Field",
+      "neutralSite": false
+    },
+    {
+      "id": "401873140",
+      "kickoff": "2026-12-25T01:15Z",
+      "home": "PHI",
+      "away": "HOU",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "Prime Video",
+      "venue": "Lincoln Financial Field",
       "neutralSite": false
     },
     {
@@ -177,7 +177,7 @@
       "away": "JAX",
       "spread": 3.5,
       "favourite": "away",
-      "overUnder": 54.5,
+      "overUnder": 55.5,
       "broadcast": "NBC",
       "venue": "AT&T Stadium",
       "neutralSite": false
@@ -204,6 +204,18 @@
         "status": "Out"
       }
     ],
+    "BUF": [
+      {
+        "player": "Landon Jackson",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Keleki Latu",
+        "position": "TE",
+        "status": "Out"
+      }
+    ],
     "CAR": [
       {
         "player": "Devin Lloyd",
@@ -213,9 +225,24 @@
     ],
     "CHI": [
       {
-        "player": "Kyler Gordon",
+        "player": "Case Keenum",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Salvon Ahmed",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Buddy Johnson",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Clark Phillips III",
         "position": "CB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "CIN": [
@@ -232,6 +259,11 @@
     ],
     "DEN": [
       {
+        "player": "Jonathon Cooper",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
         "player": "Alex Singleton",
         "position": "LB",
         "status": "Out"
@@ -239,12 +271,27 @@
     ],
     "GB": [
       {
+        "player": "Kaleb Johnson",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Kamal Hadden",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
         "player": "Brandon Cisse",
         "position": "CB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "HOU": [
+      {
+        "player": "Tank Dell",
+        "position": "WR",
+        "status": "Out"
+      },
       {
         "player": "Henry To'oTo'o",
         "position": "LB",
@@ -253,6 +300,13 @@
       {
         "player": "Marlin Klein",
         "position": "TE",
+        "status": "Out"
+      }
+    ],
+    "IND": [
+      {
+        "player": "Justin Walley",
+        "position": "CB",
         "status": "Out"
       }
     ],
@@ -267,7 +321,7 @@
       {
         "player": "Omar Speights",
         "position": "LB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "MIA": [
@@ -281,7 +335,7 @@
       {
         "player": "Kyle Van Noy",
         "position": "LB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "NE": [
@@ -312,18 +366,23 @@
     ],
     "PHI": [
       {
+        "player": "Jonathan Jones",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
         "player": "Riq Woolen",
         "position": "CB",
         "status": "Out"
       },
       {
-        "player": "Darius Cooper",
-        "position": "WR",
+        "player": "Will Shipley",
+        "position": "RB",
         "status": "Out"
       },
       {
-        "player": "Will Shipley",
-        "position": "RB",
+        "player": "Grant Calcaterra",
+        "position": "TE",
         "status": "Out"
       }
     ],
@@ -346,6 +405,18 @@
         "status": "Out"
       }
     ],
+    "SEA": [
+      {
+        "player": "Josh Jobe",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Zach Charbonnet",
+        "position": "RB",
+        "status": "Out"
+      }
+    ],
     "TB": [
       {
         "player": "Bucky Irving",
@@ -355,9 +426,14 @@
     ],
     "WSH": [
       {
+        "player": "Charles Omenihu",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
         "player": "Treylon Burks",
         "position": "WR",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ]
   }
