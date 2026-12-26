@@ -3,12 +3,12 @@
   "isPreviousSeason": false,
   "teams": {
     "BUF": {
-      "wins": 12,
+      "wins": 13,
       "losses": 2,
       "ties": 0,
-      "pointDifferential": 115,
-      "pointsFor": 424,
-      "pointsAgainst": 309,
+      "pointDifferential": 119,
+      "pointsFor": 448,
+      "pointsAgainst": 329,
       "conferenceRank": 1
     },
     "JAX": {
@@ -94,11 +94,11 @@
     },
     "DEN": {
       "wins": 11,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pointDifferential": 38,
-      "pointsFor": 337,
-      "pointsAgainst": 299,
+      "pointDifferential": 34,
+      "pointsFor": 357,
+      "pointsAgainst": 323,
       "conferenceRank": 2
     },
     "CIN": {
@@ -164,6 +164,24 @@
       "pointsAgainst": 374,
       "conferenceRank": 4
     },
+    "CHI": {
+      "wins": 12,
+      "losses": 3,
+      "ties": 0,
+      "pointDifferential": 89,
+      "pointsFor": 406,
+      "pointsAgainst": 317,
+      "conferenceRank": 2
+    },
+    "DET": {
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "pointDifferential": 82,
+      "pointsFor": 401,
+      "pointsAgainst": 319,
+      "conferenceRank": 5
+    },
     "TB": {
       "wins": 5,
       "losses": 9,
@@ -218,24 +236,6 @@
       "pointsAgainst": 383,
       "conferenceRank": 16
     },
-    "CHI": {
-      "wins": 11,
-      "losses": 3,
-      "ties": 0,
-      "pointDifferential": 87,
-      "pointsFor": 385,
-      "pointsAgainst": 298,
-      "conferenceRank": 2
-    },
-    "DET": {
-      "wins": 11,
-      "losses": 3,
-      "ties": 0,
-      "pointDifferential": 82,
-      "pointsFor": 401,
-      "pointsAgainst": 319,
-      "conferenceRank": 5
-    },
     "MIN": {
       "wins": 10,
       "losses": 4,
@@ -246,12 +246,12 @@
       "conferenceRank": 6
     },
     "SEA": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
-      "pointDifferential": 107,
-      "pointsFor": 339,
-      "pointsAgainst": 232,
+      "pointDifferential": 114,
+      "pointsFor": 359,
+      "pointsAgainst": 245,
       "conferenceRank": 7
     },
     "NYG": {
@@ -265,20 +265,20 @@
     },
     "LAR": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointDifferential": 59,
-      "pointsFor": 326,
-      "pointsAgainst": 267,
+      "pointDifferential": 52,
+      "pointsFor": 339,
+      "pointsAgainst": 287,
       "conferenceRank": 8
     },
     "GB": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointDifferential": 23,
-      "pointsFor": 337,
-      "pointsAgainst": 314,
+      "pointDifferential": 21,
+      "pointsFor": 356,
+      "pointsAgainst": 335,
       "conferenceRank": 9
     },
     "WSH": {
