@@ -58,11 +58,11 @@
     },
     "IND": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pointDifferential": -69,
-      "pointsFor": 282,
-      "pointsAgainst": 351,
+      "pointDifferential": -87,
+      "pointsFor": 305,
+      "pointsAgainst": 392,
       "conferenceRank": 13
     },
     "TEN": {
@@ -102,12 +102,12 @@
       "conferenceRank": 2
     },
     "CIN": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
-      "pointDifferential": 61,
-      "pointsFor": 377,
-      "pointsAgainst": 316,
+      "pointDifferential": 79,
+      "pointsFor": 418,
+      "pointsAgainst": 339,
       "conferenceRank": 4
     },
     "KC": {
@@ -238,11 +238,11 @@
     },
     "MIN": {
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pointDifferential": 50,
-      "pointsFor": 278,
-      "pointsAgainst": 228,
+      "pointDifferential": 43,
+      "pointsFor": 288,
+      "pointsAgainst": 245,
       "conferenceRank": 6
     },
     "SEA": {
@@ -282,12 +282,12 @@
       "conferenceRank": 9
     },
     "WSH": {
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 1,
-      "pointDifferential": -20,
-      "pointsFor": 308,
-      "pointsAgainst": 328,
+      "pointDifferential": -13,
+      "pointsFor": 325,
+      "pointsAgainst": 338,
       "conferenceRank": 10
     }
   }

@@ -3,27 +3,111 @@
   "week": 16,
   "games": [
     {
-      "id": "401873145",
-      "kickoff": "2026-12-26T21:30Z",
-      "home": "IND",
-      "away": "CIN",
-      "spread": 9.5,
+      "id": "401873146",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "ATL",
+      "away": "TB",
+      "spread": 3,
       "favourite": "away",
-      "overUnder": 54.5,
-      "broadcast": "NFL Net",
-      "venue": "Lucas Oil Stadium",
+      "overUnder": 40.5,
+      "broadcast": "CBS",
+      "venue": "Mercedes-Benz Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873147",
-      "kickoff": "2026-12-27T01:00Z",
-      "home": "MIN",
-      "away": "WSH",
-      "spread": 7,
+      "id": "401873150",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "MIA",
+      "away": "LAC",
+      "spread": 4.5,
+      "favourite": "away",
+      "overUnder": 42.5,
+      "broadcast": "Fox",
+      "venue": "Hard Rock Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873148",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "NO",
+      "away": "ARI",
+      "spread": 7.5,
+      "favourite": "home",
+      "overUnder": 44.5,
+      "broadcast": "Fox",
+      "venue": "Caesars Superdome",
+      "neutralSite": false
+    },
+    {
+      "id": "401873151",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "NYJ",
+      "away": "NE",
+      "spread": 2.5,
+      "favourite": "home",
+      "overUnder": 41.5,
+      "broadcast": "CBS",
+      "venue": "MetLife Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873144",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "PIT",
+      "away": "CAR",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 42.5,
+      "broadcast": "Fox",
+      "venue": "Acrisure Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873149",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "BAL",
+      "away": "CLE",
+      "spread": 3,
       "favourite": "home",
       "overUnder": 42.5,
-      "broadcast": "NFL Net",
-      "venue": "U.S. Bank Stadium",
+      "broadcast": "CBS",
+      "venue": "M&T Bank Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873152",
+      "kickoff": "2026-12-27T21:05Z",
+      "home": "LV",
+      "away": "TEN",
+      "spread": 3,
+      "favourite": "home",
+      "overUnder": 51.5,
+      "broadcast": "Fox",
+      "venue": "Allegiant Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873153",
+      "kickoff": "2026-12-27T21:25Z",
+      "home": "KC",
+      "away": "SF",
+      "spread": 2.5,
+      "favourite": "away",
+      "overUnder": 47.5,
+      "broadcast": "CBS",
+      "venue": "Arrowhead Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873154",
+      "kickoff": "2026-12-28T01:20Z",
+      "home": "DAL",
+      "away": "JAX",
+      "spread": 3,
+      "favourite": "away",
+      "overUnder": 55.5,
+      "broadcast": "NBC",
+      "venue": "AT&T Stadium",
       "neutralSite": false
     },
     {
@@ -75,111 +159,27 @@
       "neutralSite": false
     },
     {
-      "id": "401873146",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "ATL",
-      "away": "TB",
-      "spread": 3,
-      "favourite": "away",
-      "overUnder": 41.5,
-      "broadcast": "CBS",
-      "venue": "Mercedes-Benz Stadium",
+      "id": "401873145",
+      "kickoff": "2026-12-26T21:30Z",
+      "home": "IND",
+      "away": "CIN",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "NFL Net",
+      "venue": "Lucas Oil Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873150",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "MIA",
-      "away": "LAC",
-      "spread": 4.5,
-      "favourite": "away",
-      "overUnder": 42.5,
-      "broadcast": "Fox",
-      "venue": "Hard Rock Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873148",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "NO",
-      "away": "ARI",
-      "spread": 6.5,
-      "favourite": "home",
-      "overUnder": 45.5,
-      "broadcast": "Fox",
-      "venue": "Caesars Superdome",
-      "neutralSite": false
-    },
-    {
-      "id": "401873151",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "NYJ",
-      "away": "NE",
-      "spread": 2.5,
-      "favourite": "home",
-      "overUnder": 40.5,
-      "broadcast": "CBS",
-      "venue": "MetLife Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873144",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "PIT",
-      "away": "CAR",
-      "spread": 3,
-      "favourite": "away",
-      "overUnder": 42.5,
-      "broadcast": "Fox",
-      "venue": "Acrisure Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873149",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "BAL",
-      "away": "CLE",
-      "spread": 3,
-      "favourite": "home",
-      "overUnder": 41.5,
-      "broadcast": "CBS",
-      "venue": "M&T Bank Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873152",
-      "kickoff": "2026-12-27T21:05Z",
-      "home": "LV",
-      "away": "TEN",
-      "spread": 3,
-      "favourite": "home",
-      "overUnder": 51.5,
-      "broadcast": "Fox",
-      "venue": "Allegiant Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873153",
-      "kickoff": "2026-12-27T21:25Z",
-      "home": "KC",
-      "away": "SF",
-      "spread": 2.5,
-      "favourite": "away",
-      "overUnder": 46.5,
-      "broadcast": "CBS",
-      "venue": "Arrowhead Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873154",
-      "kickoff": "2026-12-28T01:20Z",
-      "home": "DAL",
-      "away": "JAX",
-      "spread": 3.5,
-      "favourite": "away",
-      "overUnder": 55.5,
-      "broadcast": "NBC",
-      "venue": "AT&T Stadium",
+      "id": "401873147",
+      "kickoff": "2026-12-27T01:00Z",
+      "home": "MIN",
+      "away": "WSH",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "NFL Net",
+      "venue": "U.S. Bank Stadium",
       "neutralSite": false
     },
     {
@@ -204,15 +204,25 @@
         "status": "Out"
       },
       {
-        "player": "Karson Sharar",
-        "position": "LB",
+        "player": "Joey Aguilar",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Lake McRee",
+        "position": "TE",
+        "status": "Out"
+      },
+      {
+        "player": "Evan Hull",
+        "position": "RB",
         "status": "Out"
       }
     ],
     "ATL": [
       {
-        "player": "Billy Bowman Jr.",
-        "position": "CB",
+        "player": "Jack Strand",
+        "position": "QB",
         "status": "Out"
       },
       {
@@ -224,17 +234,27 @@
         "player": "Drake London",
         "position": "WR",
         "status": "Out"
+      },
+      {
+        "player": "C.J. Henderson",
+        "position": "CB",
+        "status": "Out"
       }
     ],
     "BAL": [
       {
-        "player": "Nate Wiggins",
-        "position": "CB",
-        "status": "Doubtful"
+        "player": "Adam Randall",
+        "position": "RB",
+        "status": "Out"
       },
       {
-        "player": "Mike Green",
-        "position": "LB",
+        "player": "Nate Wiggins",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Keyon Martin",
+        "position": "CB",
         "status": "Out"
       },
       {
@@ -267,9 +287,14 @@
     ],
     "CAR": [
       {
+        "player": "Haynes King",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
         "player": "Darren Waller",
         "position": "TE",
-        "status": "Doubtful"
+        "status": "Out"
       },
       {
         "player": "Patrick Jones II",
@@ -284,6 +309,11 @@
         "status": "Out"
       },
       {
+        "player": "Kyle Monangai",
+        "position": "RB",
+        "status": "Doubtful"
+      },
+      {
         "player": "Salvon Ahmed",
         "position": "RB",
         "status": "Out"
@@ -292,14 +322,19 @@
         "player": "Buddy Johnson",
         "position": "LB",
         "status": "Out"
-      },
-      {
-        "player": "Clark Phillips III",
-        "position": "CB",
-        "status": "Out"
       }
     ],
     "CIN": [
+      {
+        "player": "Colbie Young",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Chase Brown",
+        "position": "RB",
+        "status": "Out"
+      },
       {
         "player": "Cedric Johnson",
         "position": "DE",
@@ -313,15 +348,23 @@
     ],
     "CLE": [
       {
+        "player": "Taylen Green",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Isaiah Bond",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Justin Jefferson",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
         "player": "Tyson Campbell",
         "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "DAL": [
-      {
-        "player": "Camden Brown",
-        "position": "WR",
         "status": "Out"
       }
     ],
@@ -383,8 +426,18 @@
     ],
     "IND": [
       {
+        "player": "Shane Buechele",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
         "player": "Justin Walley",
         "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "C.J. Ravenell",
+        "position": "DE",
         "status": "Out"
       }
     ],
@@ -411,8 +464,18 @@
     ],
     "LAC": [
       {
-        "player": "Daiyan Henley",
-        "position": "LB",
+        "player": "Jake Browning",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Greg Desrosiers Jr.",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Kyu Blu Kelly",
+        "position": "CB",
         "status": "Out"
       },
       {
@@ -445,12 +508,42 @@
     ],
     "MIA": [
       {
+        "player": "Brady Cook",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "JuJu Brents",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Carlos Washington Jr.",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
         "player": "Jalen Reagor",
         "position": "WR",
         "status": "Out"
       }
     ],
     "MIN": [
+      {
+        "player": "Carson Wentz",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Max Brosmer",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "James Pierre",
+        "position": "CB",
+        "status": "Out"
+      },
       {
         "player": "Kyle Van Noy",
         "position": "LB",
@@ -462,6 +555,16 @@
         "player": "Drake Maye",
         "position": "QB",
         "status": "Out"
+      },
+      {
+        "player": "Karon Prunty",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Channing Canada",
+        "position": "CB",
+        "status": "Out"
       }
     ],
     "NO": [
@@ -471,13 +574,13 @@
         "status": "Out"
       },
       {
-        "player": "Anfernee Jennings",
-        "position": "LB",
+        "player": "Bryce Lance",
+        "position": "WR",
         "status": "Out"
       },
       {
-        "player": "Martin Emerson Jr.",
-        "position": "CB",
+        "player": "Anfernee Jennings",
+        "position": "LB",
         "status": "Out"
       },
       {
@@ -486,10 +589,42 @@
         "status": "Out"
       }
     ],
+    "NYG": [
+      {
+        "player": "Deonte Banks",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Paulson Adebo",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Darnell Mooney",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
     "NYJ": [
       {
-        "player": "Tyler Baron",
-        "position": "DE",
+        "player": "Jelani Woods",
+        "position": "TE",
+        "status": "Out"
+      },
+      {
+        "player": "Trevin Wallace",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Tim Patrick",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Jaden Keller",
+        "position": "LB",
         "status": "Out"
       }
     ],
@@ -522,17 +657,27 @@
         "status": "Out"
       },
       {
-        "player": "Sean Murphy-Bunting",
-        "position": "CB",
+        "player": "Cooper Rush",
+        "position": "QB",
         "status": "Out"
       },
       {
-        "player": "Donte Kent",
-        "position": "CB",
+        "player": "Kaden Wetjen",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Dean Lowry",
+        "position": "DE",
         "status": "Out"
       }
     ],
     "SF": [
+      {
+        "player": "Isaac Guerendo",
+        "position": "RB",
+        "status": "Out"
+      },
       {
         "player": "Deommodore Lenoir",
         "position": "CB",
@@ -546,11 +691,6 @@
       {
         "player": "Mike Evans",
         "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Isaac Guerendo",
-        "position": "RB",
         "status": "Out"
       }
     ],
@@ -578,6 +718,16 @@
     ],
     "TB": [
       {
+        "player": "Easton Stick",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Jack Pyburn",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
         "player": "Bucky Irving",
         "position": "RB",
         "status": "Out"
@@ -602,8 +752,18 @@
     ],
     "WSH": [
       {
+        "player": "Athan Kaliakmanis",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
         "player": "Charles Omenihu",
         "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Robert Henry Jr.",
+        "position": "RB",
         "status": "Out"
       },
       {
