@@ -3,18 +3,6 @@
   "week": 16,
   "games": [
     {
-      "id": "401873155",
-      "kickoff": "2026-12-29T01:15Z",
-      "home": "DET",
-      "away": "NYG",
-      "spread": 7,
-      "favourite": "home",
-      "overUnder": 50.5,
-      "broadcast": "ESPN, ABC",
-      "venue": "Ford Field",
-      "neutralSite": false
-    },
-    {
       "id": "401873140",
       "kickoff": "2026-12-25T01:15Z",
       "home": "PHI",
@@ -193,95 +181,27 @@
       "broadcast": "NBC",
       "venue": "AT&T Stadium",
       "neutralSite": false
+    },
+    {
+      "id": "401873155",
+      "kickoff": "2026-12-29T01:15Z",
+      "home": "DET",
+      "away": "NYG",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "ESPN, ABC",
+      "venue": "Ford Field",
+      "neutralSite": false
     }
   ],
   "byes": [],
   "injuries": {
-    "ARI": [
-      {
-        "player": "Kedon Slovis",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Karson Sharar",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "ATL": [
-      {
-        "player": "Drake London",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Bijan Robinson",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "C.J. Henderson",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Billy Bowman Jr.",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "BAL": [
-      {
-        "player": "Nate Wiggins",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Keyon Martin",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "BUF": [
-      {
-        "player": "Keleki Latu",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Landon Jackson",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "CAR": [
-      {
-        "player": "Darren Waller",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Patrick Jones II",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
     "CHI": [
-      {
-        "player": "Clark Phillips III",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Buddy Johnson",
-        "position": "LB",
-        "status": "Out"
-      },
       {
         "player": "Kyler Gordon",
         "position": "CB",
-        "status": "Out"
+        "status": "Doubtful"
       },
       {
         "player": "Kyle Monangai",
@@ -291,34 +211,17 @@
     ],
     "CIN": [
       {
-        "player": "Colbie Young",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Swayze Bozeman",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Cedric Johnson",
+        "player": "Shemar Stewart",
         "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Chase Brown",
-        "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "CLE": [
-      {
-        "player": "Tyson Campbell",
-        "position": "CB",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "DAL": [
+      {
+        "player": "Luke Schoonmaker",
+        "position": "TE",
+        "status": "Out"
+      },
       {
         "player": "Shavon Revel Jr.",
         "position": "CB",
@@ -330,120 +233,19 @@
         "player": "Alex Singleton",
         "position": "LB",
         "status": "Out"
-      },
-      {
-        "player": "Jonathon Cooper",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "GB": [
-      {
-        "player": "Kamal Hadden",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Brandon Cisse",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "HOU": [
-      {
-        "player": "Henry To'oTo'o",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "Marlin Klein",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Tank Dell",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "IND": [
-      {
-        "player": "Justin Walley",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "JAX": [
-      {
-        "player": "LeQuint Allen Jr.",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Travis Hunter",
-        "position": "WR",
-        "status": "Out"
-      }
-    ],
-    "KC": [
-      {
-        "player": "Felix Anudike-Uzomah",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "LV": [
-      {
-        "player": "Michael Mayer",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "player": "Maxx Crosby",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "LAC": [
-      {
-        "player": "Tre' Harris",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Daiyan Henley",
-        "position": "LB",
-        "status": "Out"
       }
     ],
     "LAR": [
       {
         "player": "Omar Speights",
         "position": "LB",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "MIA": [
       {
-        "player": "Jalen Reagor",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "JuJu Brents",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "MIN": [
-      {
-        "player": "Kyle Van Noy",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "player": "James Pierre",
-        "position": "CB",
+        "player": "Malik Willis",
+        "position": "QB",
         "status": "Out"
       }
     ],
@@ -461,31 +263,16 @@
         "status": "Out"
       },
       {
-        "player": "Anfernee Jennings",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
         "player": "Barion Brown",
         "position": "WR",
-        "status": "Out"
+        "status": "Doubtful"
       }
     ],
     "NYG": [
       {
-        "player": "Deonte Banks",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Paulson Adebo",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Darnell Mooney",
-        "position": "WR",
-        "status": "Out"
+        "player": "J.J. McCarthy",
+        "position": "QB",
+        "status": "Doubtful"
       }
     ],
     "NYJ": [
@@ -499,21 +286,6 @@
       {
         "player": "Jeremiah Trotter Jr.",
         "position": "LB",
-        "status": "Doubtful"
-      },
-      {
-        "player": "Riq Woolen",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Will Shipley",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "player": "Jonathan Jones",
-        "position": "CB",
         "status": "Out"
       }
     ],
@@ -524,11 +296,6 @@
         "status": "Out"
       },
       {
-        "player": "Pat Freiermuth",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
         "player": "Donte Kent",
         "position": "CB",
         "status": "Out"
@@ -536,18 +303,8 @@
     ],
     "SF": [
       {
-        "player": "Deebo Samuel Sr.",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Deommodore Lenoir",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Mike Evans",
-        "position": "WR",
+        "player": "Romello Height",
+        "position": "DE",
         "status": "Out"
       },
       {
@@ -556,56 +313,15 @@
         "status": "Out"
       }
     ],
-    "SEA": [
-      {
-        "player": "Josh Jobe",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "player": "Irv Charles",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "Zach Charbonnet",
-        "position": "RB",
-        "status": "Out"
-      }
-    ],
     "TB": [
+      {
+        "player": "Josiah Trotter",
+        "position": "LB",
+        "status": "Out"
+      },
       {
         "player": "Bucky Irving",
         "position": "RB",
-        "status": "Out"
-      }
-    ],
-    "TEN": [
-      {
-        "player": "Carnell Tate",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "player": "John Franklin-Myers",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Truman Jones",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "WSH": [
-      {
-        "player": "Charles Omenihu",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
-        "player": "Treylon Burks",
-        "position": "WR",
         "status": "Out"
       }
     ]
