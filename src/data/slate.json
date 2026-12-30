@@ -1,202 +1,214 @@
 {
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "games": [
     {
-      "id": "401873140",
-      "kickoff": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873156",
+      "kickoff": "2027-01-01T01:15Z",
+      "home": "CIN",
+      "away": "BAL",
+      "spread": 11.5,
+      "favourite": "home",
+      "overUnder": 51.5,
       "broadcast": "Prime Video",
-      "venue": "Lincoln Financial Field",
+      "venue": "Paycor Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873141",
-      "kickoff": "2026-12-25T18:00Z",
-      "home": "CHI",
-      "away": "GB",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Netflix",
-      "venue": "Soldier Field",
-      "neutralSite": false
-    },
-    {
-      "id": "401873142",
-      "kickoff": "2026-12-25T21:30Z",
-      "home": "DEN",
-      "away": "BUF",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Netflix",
-      "venue": "Empower Field at Mile High",
-      "neutralSite": false
-    },
-    {
-      "id": "401873143",
-      "kickoff": "2026-12-26T01:15Z",
-      "home": "SEA",
-      "away": "LAR",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "Lumen Field",
-      "neutralSite": false
-    },
-    {
-      "id": "401873145",
-      "kickoff": "2026-12-26T21:30Z",
-      "home": "IND",
-      "away": "CIN",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "NFL Net",
-      "venue": "Lucas Oil Stadium",
-      "neutralSite": false
-    },
-    {
-      "id": "401873147",
-      "kickoff": "2026-12-27T01:00Z",
-      "home": "MIN",
+      "id": "401873160",
+      "kickoff": "2027-01-02T21:30Z",
+      "home": "JAX",
       "away": "WSH",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "NFL Net",
-      "venue": "U.S. Bank Stadium",
+      "spread": 6.5,
+      "favourite": "home",
+      "overUnder": 43.5,
+      "broadcast": "NBC",
+      "venue": "EverBank Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873146",
-      "kickoff": "2026-12-27T18:00Z",
+      "id": "401873158",
+      "kickoff": "2027-01-03T01:00Z",
+      "home": "LAC",
+      "away": "KC",
+      "spread": 7.5,
+      "favourite": "away",
+      "overUnder": 43.5,
+      "broadcast": "Peacock",
+      "venue": "SoFi Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873164",
+      "kickoff": "2027-01-03T18:00Z",
       "home": "ATL",
-      "away": "TB",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
+      "away": "NO",
+      "spread": 2.5,
+      "favourite": "away",
+      "overUnder": 45.5,
+      "broadcast": "Fox",
       "venue": "Mercedes-Benz Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873150",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "MIA",
-      "away": "LAC",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873162",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "CLE",
+      "away": "IND",
+      "spread": 6,
+      "favourite": "home",
+      "overUnder": 40.5,
       "broadcast": "Fox",
+      "venue": "Huntington Bank Field",
+      "neutralSite": false
+    },
+    {
+      "id": "401873165",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "DAL",
+      "away": "NYG",
+      "spread": 3,
+      "favourite": "home",
+      "overUnder": 53.5,
+      "broadcast": "Fox",
+      "venue": "AT&T Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873166",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "TEN",
+      "away": "PIT",
+      "spread": 2.5,
+      "favourite": "away",
+      "overUnder": 38.5,
+      "broadcast": "CBS",
+      "venue": "Nissan Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873161",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "MIA",
+      "away": "BUF",
+      "spread": 15.5,
+      "favourite": "away",
+      "overUnder": 43.5,
+      "broadcast": "CBS",
       "venue": "Hard Rock Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873148",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "NO",
-      "away": "ARI",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Fox",
-      "venue": "Caesars Superdome",
-      "neutralSite": false
-    },
-    {
-      "id": "401873151",
-      "kickoff": "2026-12-27T18:00Z",
+      "id": "401873163",
+      "kickoff": "2027-01-03T18:00Z",
       "home": "NYJ",
-      "away": "NE",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "away": "MIN",
+      "spread": 4.5,
+      "favourite": "away",
+      "overUnder": 38.5,
       "broadcast": "CBS",
       "venue": "MetLife Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873144",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "PIT",
-      "away": "CAR",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873159",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "TB",
+      "away": "LAR",
+      "spread": 3.5,
+      "favourite": "away",
+      "overUnder": 40.5,
       "broadcast": "Fox",
-      "venue": "Acrisure Stadium",
+      "venue": "Raymond James Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873149",
-      "kickoff": "2026-12-27T18:00Z",
-      "home": "BAL",
-      "away": "CLE",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873167",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "CAR",
+      "away": "SEA",
+      "spread": 3.5,
+      "favourite": "away",
+      "overUnder": 45.5,
       "broadcast": "CBS",
-      "venue": "M&T Bank Stadium",
+      "venue": "Bank of America Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873152",
-      "kickoff": "2026-12-27T21:05Z",
-      "home": "LV",
-      "away": "TEN",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873168",
+      "kickoff": "2027-01-03T21:05Z",
+      "home": "ARI",
+      "away": "LV",
+      "spread": 5.5,
+      "favourite": "away",
+      "overUnder": 46.5,
+      "broadcast": "CBS",
+      "venue": "State Farm Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873169",
+      "kickoff": "2027-01-03T21:25Z",
+      "home": "CHI",
+      "away": "DET",
+      "spread": 5.5,
+      "favourite": "home",
+      "overUnder": 49.5,
       "broadcast": "Fox",
-      "venue": "Allegiant Stadium",
+      "venue": "Soldier Field",
       "neutralSite": false
     },
     {
-      "id": "401873153",
-      "kickoff": "2026-12-27T21:25Z",
-      "home": "KC",
-      "away": "SF",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "CBS",
-      "venue": "Arrowhead Stadium",
+      "id": "401873170",
+      "kickoff": "2027-01-03T21:25Z",
+      "home": "SF",
+      "away": "PHI",
+      "spread": 16.5,
+      "favourite": "home",
+      "overUnder": 41.5,
+      "broadcast": "Fox",
+      "venue": "Levi's Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873154",
-      "kickoff": "2026-12-28T01:20Z",
-      "home": "DAL",
-      "away": "JAX",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
+      "id": "401873157",
+      "kickoff": "2027-01-04T01:20Z",
+      "home": "NE",
+      "away": "DEN",
+      "spread": 2.5,
+      "favourite": "away",
+      "overUnder": 38.5,
       "broadcast": "NBC",
-      "venue": "AT&T Stadium",
+      "venue": "Gillette Stadium",
       "neutralSite": false
     },
     {
-      "id": "401873155",
-      "kickoff": "2026-12-29T01:15Z",
-      "home": "DET",
-      "away": "NYG",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "ESPN, ABC",
-      "venue": "Ford Field",
+      "id": "401873171",
+      "kickoff": "2027-01-05T01:15Z",
+      "home": "GB",
+      "away": "HOU",
+      "spread": 3.5,
+      "favourite": "home",
+      "overUnder": 41.5,
+      "broadcast": "ESPN",
+      "venue": "Lambeau Field",
       "neutralSite": false
     }
   ],
   "byes": [],
   "injuries": {
+    "BAL": [
+      {
+        "player": "Marlon Humphrey",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Chidobe Awuzie",
+        "position": "CB",
+        "status": "Out"
+      }
+    ],
     "CHI": [
       {
         "player": "Kyler Gordon",
@@ -206,25 +218,52 @@
       {
         "player": "Kyle Monangai",
         "position": "RB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "CIN": [
       {
+        "player": "Dax Hill",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
         "player": "Shemar Stewart",
         "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Cedric Johnson",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
+        "player": "Swayze Bozeman",
+        "position": "LB",
+        "status": "Out"
+      }
+    ],
+    "CLE": [
+      {
+        "player": "Tyson Campbell",
+        "position": "CB",
         "status": "Doubtful"
       }
     ],
     "DAL": [
       {
-        "player": "Luke Schoonmaker",
-        "position": "TE",
+        "player": "Shavon Revel Jr.",
+        "position": "CB",
         "status": "Out"
       },
       {
-        "player": "Shavon Revel Jr.",
-        "position": "CB",
+        "player": "Jonathan Mingo",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
+        "player": "Luke Schoonmaker",
+        "position": "TE",
         "status": "Out"
       }
     ],
@@ -242,13 +281,6 @@
         "status": "Doubtful"
       }
     ],
-    "MIA": [
-      {
-        "player": "Malik Willis",
-        "position": "QB",
-        "status": "Out"
-      }
-    ],
     "NE": [
       {
         "player": "Drake Maye",
@@ -256,36 +288,17 @@
         "status": "Out"
       }
     ],
-    "NO": [
-      {
-        "player": "Tyler Shough",
-        "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Barion Brown",
-        "position": "WR",
-        "status": "Doubtful"
-      }
-    ],
     "NYG": [
       {
         "player": "J.J. McCarthy",
         "position": "QB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "NYJ": [
       {
         "player": "Tyler Baron",
         "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "PHI": [
-      {
-        "player": "Jeremiah Trotter Jr.",
-        "position": "LB",
         "status": "Out"
       }
     ],
@@ -303,22 +316,12 @@
     ],
     "SF": [
       {
-        "player": "Romello Height",
-        "position": "DE",
-        "status": "Out"
-      },
-      {
         "player": "Isaac Guerendo",
         "position": "RB",
         "status": "Out"
       }
     ],
     "TB": [
-      {
-        "player": "Josiah Trotter",
-        "position": "LB",
-        "status": "Out"
-      },
       {
         "player": "Bucky Irving",
         "position": "RB",

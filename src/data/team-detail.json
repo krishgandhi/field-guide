@@ -805,12 +805,12 @@
               "draftedBy": "2021: Rd 3, Pk 83 (CAR)"
             },
             {
-              "id": "4427132",
-              "name": "Ikem Ekwonu",
+              "id": "4361429",
+              "name": "Rasheed Walker",
               "label": "OT",
               "debutYear": null,
               "experience": 5,
-              "draftedBy": "2022: Rd 1, Pk 6 (CAR)"
+              "draftedBy": "2022: Rd 7, Pk 249 (GB)"
             }
           ],
           "rank": 4,
@@ -1603,7 +1603,7 @@
             }
           },
           "passPlayShare": 61.9,
-          "passPlayShareRank": 5,
+          "passPlayShareRank": 4,
           "quarterbackCarries": 47
         },
         "defence": {
@@ -1791,7 +1791,7 @@
             }
           },
           "passPlayShare": 61.9,
-          "passPlayShareRank": 6,
+          "passPlayShareRank": 5,
           "quarterbackCarries": 56
         },
         "defence": {
@@ -1933,12 +1933,12 @@
               "draftedBy": "2023: Rd 2, Pk 34 (DET)"
             },
             {
-              "id": "16076",
-              "name": "Chris Hubbard",
-              "label": "G",
-              "debutYear": 2013,
-              "experience": 12,
-              "draftedBy": null
+              "id": "4241217",
+              "name": "Larry Borom",
+              "label": "OT",
+              "debutYear": null,
+              "experience": 6,
+              "draftedBy": "2021: Rd 5, Pk 151 (CHI)"
             }
           ],
           "rank": 6,
@@ -2497,12 +2497,12 @@
               "draftedBy": "2025: Rd 1, Pk 14 (IND)"
             },
             {
-              "id": "4362580",
-              "name": "Bernhard Raimann",
+              "id": "4361979",
+              "name": "Luke Tenuta",
               "label": "OT",
               "debutYear": null,
-              "experience": 5,
-              "draftedBy": "2022: Rd 3, Pk 77 (IND)"
+              "experience": 4,
+              "draftedBy": "2022: Rd 6, Pk 209 (BUF)"
             }
           ],
           "rank": 23,
@@ -2753,12 +2753,12 @@
               "draftedBy": "2019: Rd 1, Pk 7 (JAX)"
             },
             {
-              "id": "4334300",
-              "name": "Dennis Gardeck",
+              "id": "4576129",
+              "name": "Jalen McLeod",
               "label": "LB",
-              "debutYear": 2018,
-              "experience": 9,
-              "draftedBy": null
+              "debutYear": null,
+              "experience": 2,
+              "draftedBy": "2025: Rd 6, Pk 194 (JAX)"
             },
             {
               "id": "4685415",
@@ -3113,12 +3113,12 @@
         "defence": {
           "players": [
             {
-              "id": "4374269",
-              "name": "Teair Tart",
+              "id": "4682818",
+              "name": "Nick Barrett",
               "label": "DT",
-              "debutYear": 2020,
-              "experience": 7,
-              "draftedBy": null
+              "debutYear": null,
+              "experience": 0,
+              "draftedBy": "2026: Rd 5, Pk 145 (LAC)"
             },
             {
               "id": "4567138",
@@ -3742,12 +3742,12 @@
               "draftedBy": "2018: Rd 5, Pk 167 (MIN)"
             },
             {
-              "id": "4682745",
-              "name": "Jaylen Wright",
+              "id": "4383391",
+              "name": "Jayden Price",
               "label": "KR",
               "debutYear": null,
-              "experience": 3,
-              "draftedBy": "2024: Rd 4, Pk 120 (MIA)"
+              "experience": 1,
+              "draftedBy": null
             }
           ],
           "rank": 27,
@@ -4149,12 +4149,12 @@
         "offence": {
           "players": [
             {
-              "id": "4360689",
-              "name": "Tyler Shough",
+              "id": "4426339",
+              "name": "Spencer Rattler",
               "label": "QB",
               "debutYear": null,
-              "experience": 2,
-              "draftedBy": "2025: Rd 2, Pk 40 (NO)"
+              "experience": 3,
+              "draftedBy": "2024: Rd 5, Pk 150 (NO)"
             },
             {
               "id": "4239996",
@@ -4234,9 +4234,9 @@
               "rank": 4
             }
           },
-          "passPlayShare": 63.2,
-          "passPlayShareRank": 4,
-          "quarterbackCarries": 47
+          "passPlayShare": 61,
+          "passPlayShareRank": 7,
+          "quarterbackCarries": 13
         },
         "defence": {
           "players": [
@@ -4486,11 +4486,11 @@
         "specialTeams": {
           "players": [
             {
-              "id": "4566158",
-              "name": "Ben Sauls",
+              "id": "5082424",
+              "name": "Dominic Zvada",
               "label": "K",
               "debutYear": null,
-              "experience": 1,
+              "experience": 0,
               "draftedBy": null
             },
             {
@@ -5739,7 +5739,7 @@
             }
           },
           "passPlayShare": 61.7,
-          "passPlayShareRank": 7,
+          "passPlayShareRank": 6,
           "quarterbackCarries": 56
         },
         "defence": {
