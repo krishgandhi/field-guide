@@ -7,7 +7,7 @@
       "kickoff": "2027-01-01T01:15Z",
       "home": "CIN",
       "away": "BAL",
-      "spread": 11.5,
+      "spread": 10.5,
       "favourite": "home",
       "overUnder": 51.5,
       "broadcast": "Prime Video",
@@ -33,7 +33,7 @@
       "away": "KC",
       "spread": 7.5,
       "favourite": "away",
-      "overUnder": 43.5,
+      "overUnder": 44.5,
       "broadcast": "Peacock",
       "venue": "SoFi Stadium",
       "neutralSite": false
@@ -55,9 +55,9 @@
       "kickoff": "2027-01-03T18:00Z",
       "home": "CLE",
       "away": "IND",
-      "spread": 6,
+      "spread": 6.5,
       "favourite": "home",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "broadcast": "Fox",
       "venue": "Huntington Bank Field",
       "neutralSite": false
@@ -91,7 +91,7 @@
       "kickoff": "2027-01-03T18:00Z",
       "home": "MIA",
       "away": "BUF",
-      "spread": 15.5,
+      "spread": 16.5,
       "favourite": "away",
       "overUnder": 43.5,
       "broadcast": "CBS",
@@ -103,7 +103,7 @@
       "kickoff": "2027-01-03T18:00Z",
       "home": "NYJ",
       "away": "MIN",
-      "spread": 4.5,
+      "spread": 3.5,
       "favourite": "away",
       "overUnder": 38.5,
       "broadcast": "CBS",
@@ -199,12 +199,12 @@
   "injuries": {
     "BAL": [
       {
-        "player": "Marlon Humphrey",
+        "player": "Chidobe Awuzie",
         "position": "CB",
         "status": "Out"
       },
       {
-        "player": "Chidobe Awuzie",
+        "player": "Marlon Humphrey",
         "position": "CB",
         "status": "Out"
       }
@@ -223,8 +223,8 @@
     ],
     "CIN": [
       {
-        "player": "Dax Hill",
-        "position": "CB",
+        "player": "Cedric Johnson",
+        "position": "DE",
         "status": "Out"
       },
       {
@@ -233,13 +233,13 @@
         "status": "Out"
       },
       {
-        "player": "Cedric Johnson",
-        "position": "DE",
+        "player": "Swayze Bozeman",
+        "position": "LB",
         "status": "Out"
       },
       {
-        "player": "Swayze Bozeman",
-        "position": "LB",
+        "player": "Dax Hill",
+        "position": "CB",
         "status": "Out"
       }
     ],
@@ -295,29 +295,10 @@
         "status": "Out"
       }
     ],
-    "NYJ": [
-      {
-        "player": "Tyler Baron",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
     "PIT": [
       {
         "player": "Mason Rudolph",
         "position": "QB",
-        "status": "Out"
-      },
-      {
-        "player": "Donte Kent",
-        "position": "CB",
-        "status": "Out"
-      }
-    ],
-    "SF": [
-      {
-        "player": "Isaac Guerendo",
-        "position": "RB",
         "status": "Out"
       }
     ],
@@ -325,6 +306,13 @@
       {
         "player": "Bucky Irving",
         "position": "RB",
+        "status": "Out"
+      }
+    ],
+    "WSH": [
+      {
+        "player": "Treylon Burks",
+        "position": "WR",
         "status": "Out"
       }
     ]

@@ -1,6 +1,29 @@
 {
   "candidates": [
     {
+      "id": "50930690",
+      "headline": "Sources: Falcons release Pearce after 2 fights with teammate Smith",
+      "description": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with teammate Za'Darius Smith at the team's facility, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport.",
+      "published": "2026-12-31",
+      "likelyKind": "transaction",
+      "teams": [
+        "Atlanta Falcons"
+      ],
+      "teamIds": [
+        "ATL"
+      ],
+      "players": [
+        {
+          "id": "5081394",
+          "name": "James Pearce Jr.",
+          "position": "Linebacker",
+          "currentTeam": "ATL"
+        }
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      "attempts": 0
+    },
+    {
       "id": "50903148",
       "headline": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
       "description": "Raiders starting center Tyler Linderbaum will undergo season-ending bicep surgery and be placed on injured reserve.",
@@ -990,7 +1013,9 @@
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
       "attempts": 0
-    },
+    }
+  ],
+  "givenUp": [
     {
       "id": "50666481",
       "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
@@ -1024,10 +1049,10 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
-      "attempts": 0
-    }
-  ],
-  "givenUp": [
+      "attempts": 0,
+      "reason": "backlog over the worklist limit, never drafted",
+      "givenUpOn": "2026-12-31"
+    },
     {
       "id": "50667708",
       "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
@@ -3982,33 +4007,6 @@
         }
       ],
       "url": "https://www.espn.com/nfl/story/_/id/50360680/lions-lb-jack-campbell-hospital-signs-positive",
-      "attempts": 0,
-      "reason": "backlog over the worklist limit, never drafted",
-      "givenUpOn": "2026-11-10"
-    },
-    {
-      "id": "50360220",
-      "headline": "Shane Steichen sticking with Daniel Jones as Colts' QB1 for Week 9 vs. Cowboys",
-      "description": "Daniel Jones will remain the Colts' starting quarterback for Sunday's game against the Cowboys.",
-      "published": "2026-11-02",
-      "likelyKind": "role",
-      "teams": [
-        "Indianapolis Colts",
-        "Dallas Cowboys"
-      ],
-      "teamIds": [
-        "IND",
-        "DAL"
-      ],
-      "players": [
-        {
-          "id": "3917792",
-          "name": "Daniel Jones",
-          "position": "Quarterback",
-          "currentTeam": "IND"
-        }
-      ],
-      "url": "https://www.espn.com/nfl/story/_/id/50360220/colts-sticking-daniel-jones-qb1-week-9",
       "attempts": 0,
       "reason": "backlog over the worklist limit, never drafted",
       "givenUpOn": "2026-11-10"

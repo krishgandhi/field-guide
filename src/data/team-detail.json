@@ -309,12 +309,12 @@
               "draftedBy": "2024: Rd 4, Pk 109 (ATL)"
             },
             {
-              "id": "5081394",
-              "name": "James Pearce Jr.",
-              "label": "LB",
-              "debutYear": null,
-              "experience": 2,
-              "draftedBy": "2025: Rd 1, Pk 26 (ATL)"
+              "id": "3045527",
+              "name": "Samson Ebukam",
+              "label": "DE",
+              "debutYear": 2017,
+              "experience": 10,
+              "draftedBy": "2017: Rd 4, Pk 125 (LAR)"
             },
             {
               "id": "4239995",
@@ -805,12 +805,12 @@
               "draftedBy": "2021: Rd 3, Pk 83 (CAR)"
             },
             {
-              "id": "4361429",
-              "name": "Rasheed Walker",
+              "id": "4427132",
+              "name": "Ikem Ekwonu",
               "label": "OT",
               "debutYear": null,
               "experience": 5,
-              "draftedBy": "2022: Rd 7, Pk 249 (GB)"
+              "draftedBy": "2022: Rd 1, Pk 6 (CAR)"
             }
           ],
           "rank": 4,
@@ -5622,11 +5622,11 @@
               "draftedBy": null
             },
             {
-              "id": "4430871",
-              "name": "Sean Tucker",
+              "id": "4568024",
+              "name": "Josh Williams",
               "label": "KR",
               "debutYear": null,
-              "experience": 4,
+              "experience": 2,
               "draftedBy": null
             }
           ],
