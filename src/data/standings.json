@@ -20,6 +20,15 @@
       "pointsAgainst": 257,
       "conferenceRank": 3
     },
+    "CIN": {
+      "wins": 11,
+      "losses": 5,
+      "ties": 0,
+      "pointDifferential": 86,
+      "pointsFor": 455,
+      "pointsAgainst": 369,
+      "conferenceRank": 4
+    },
     "DEN": {
       "wins": 11,
       "losses": 4,
@@ -58,11 +67,11 @@
     },
     "BAL": {
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 1,
-      "pointDifferential": -53,
-      "pointsFor": 333,
-      "pointsAgainst": 386,
+      "pointDifferential": -60,
+      "pointsFor": 363,
+      "pointsAgainst": 423,
       "conferenceRank": 12
     },
     "IND": {
@@ -100,15 +109,6 @@
       "pointsFor": 229,
       "pointsAgainst": 393,
       "conferenceRank": 16
-    },
-    "CIN": {
-      "wins": 10,
-      "losses": 5,
-      "ties": 0,
-      "pointDifferential": 79,
-      "pointsFor": 418,
-      "pointsAgainst": 339,
-      "conferenceRank": 4
     },
     "KC": {
       "wins": 10,
