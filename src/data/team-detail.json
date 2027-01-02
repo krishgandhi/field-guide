@@ -2426,12 +2426,12 @@
               "draftedBy": null
             },
             {
-              "id": "4372716",
-              "name": "Nikko Remigio",
+              "id": "3134448",
+              "name": "Tremon Smith",
               "label": "KR",
-              "debutYear": null,
-              "experience": 2,
-              "draftedBy": null
+              "debutYear": 2018,
+              "experience": 9,
+              "draftedBy": "2018: Rd 6, Pk 196 (KC)"
             }
           ],
           "rank": 17,
@@ -4337,12 +4337,12 @@
         "offence": {
           "players": [
             {
-              "id": "4433970",
-              "name": "J.J. McCarthy",
+              "id": "2969939",
+              "name": "Jameis Winston",
               "label": "QB",
-              "debutYear": null,
-              "experience": 3,
-              "draftedBy": "2024: Rd 1, Pk 10 (MIN)"
+              "debutYear": 2015,
+              "experience": 12,
+              "draftedBy": "2015: Rd 1, Pk 1 (TB)"
             },
             {
               "id": "4696981",
@@ -4422,9 +4422,9 @@
               "rank": 12
             }
           },
-          "passPlayShare": 58.1,
+          "passPlayShare": 57.5,
           "passPlayShareRank": 19,
-          "quarterbackCarries": 38
+          "quarterbackCarries": 29
         },
         "defence": {
           "players": [

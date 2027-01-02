@@ -3,25 +3,13 @@
   "week": 17,
   "games": [
     {
-      "id": "401873156",
-      "kickoff": "2027-01-01T01:15Z",
-      "home": "CIN",
-      "away": "BAL",
-      "spread": null,
-      "favourite": null,
-      "overUnder": null,
-      "broadcast": "Prime Video",
-      "venue": "Paycor Stadium",
-      "neutralSite": false
-    },
-    {
       "id": "401873160",
       "kickoff": "2027-01-02T21:30Z",
       "home": "JAX",
       "away": "WSH",
       "spread": 6.5,
       "favourite": "home",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "broadcast": "NBC",
       "venue": "EverBank Stadium",
       "neutralSite": false
@@ -31,11 +19,23 @@
       "kickoff": "2027-01-03T01:00Z",
       "home": "LAC",
       "away": "KC",
-      "spread": 7.5,
+      "spread": 7,
       "favourite": "away",
-      "overUnder": 44.5,
+      "overUnder": 43.5,
       "broadcast": "Peacock",
       "venue": "SoFi Stadium",
+      "neutralSite": false
+    },
+    {
+      "id": "401873156",
+      "kickoff": "2027-01-01T01:15Z",
+      "home": "CIN",
+      "away": "BAL",
+      "spread": null,
+      "favourite": null,
+      "overUnder": null,
+      "broadcast": "Prime Video",
+      "venue": "Paycor Stadium",
       "neutralSite": false
     },
     {
@@ -91,7 +91,7 @@
       "kickoff": "2027-01-03T18:00Z",
       "home": "MIA",
       "away": "BUF",
-      "spread": 16.5,
+      "spread": 15.5,
       "favourite": "away",
       "overUnder": 44.5,
       "broadcast": "CBS",
@@ -141,7 +141,7 @@
       "away": "LV",
       "spread": 4.5,
       "favourite": "away",
-      "overUnder": 46.5,
+      "overUnder": 45.5,
       "broadcast": "CBS",
       "venue": "State Farm Stadium",
       "neutralSite": false
@@ -153,7 +153,7 @@
       "away": "DET",
       "spread": 6,
       "favourite": "home",
-      "overUnder": 49.5,
+      "overUnder": 48.5,
       "broadcast": "Fox",
       "venue": "Soldier Field",
       "neutralSite": false
@@ -165,7 +165,7 @@
       "away": "PHI",
       "spread": 15.5,
       "favourite": "home",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "broadcast": "Fox",
       "venue": "Levi's Stadium",
       "neutralSite": false
@@ -197,6 +197,25 @@
   ],
   "byes": [],
   "injuries": {
+    "ARI": [
+      {
+        "player": "Kedon Slovis",
+        "position": "QB",
+        "status": "Out"
+      },
+      {
+        "player": "Denzel Burke",
+        "position": "CB",
+        "status": "Out"
+      }
+    ],
+    "ATL": [
+      {
+        "player": "Zach Harrison",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
     "BAL": [
       {
         "player": "Marlon Humphrey",
@@ -216,8 +235,8 @@
     ],
     "BUF": [
       {
-        "player": "DJ Moore",
-        "position": "WR",
+        "player": "Keleki Latu",
+        "position": "TE",
         "status": "Out"
       },
       {
@@ -226,21 +245,33 @@
         "status": "Out"
       },
       {
-        "player": "Keleki Latu",
+        "player": "DJ Moore",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "CAR": [
+      {
+        "player": "Darren Waller",
         "position": "TE",
         "status": "Out"
       }
     ],
     "CHI": [
       {
-        "player": "Sam Roush",
-        "position": "TE",
+        "player": "Buddy Johnson",
+        "position": "LB",
         "status": "Out"
       },
       {
         "player": "Kyler Gordon",
         "position": "CB",
-        "status": "Doubtful"
+        "status": "Out"
+      },
+      {
+        "player": "Sam Roush",
+        "position": "TE",
+        "status": "Out"
       },
       {
         "player": "Kyle Monangai",
@@ -274,7 +305,7 @@
       {
         "player": "Tyson Campbell",
         "position": "CB",
-        "status": "Doubtful"
+        "status": "Out"
       }
     ],
     "DAL": [
@@ -300,6 +331,11 @@
     ],
     "KC": [
       {
+        "player": "Xavier Worthy",
+        "position": "WR",
+        "status": "Out"
+      },
+      {
         "player": "Jadon Canady",
         "position": "CB",
         "status": "Out"
@@ -308,10 +344,22 @@
         "player": "Felix Anudike-Uzomah",
         "position": "DE",
         "status": "Out"
+      }
+    ],
+    "LV": [
+      {
+        "player": "Dont'e Thornton Jr.",
+        "position": "WR",
+        "status": "Out"
       },
       {
-        "player": "Xavier Worthy",
-        "position": "WR",
+        "player": "Mike Washington Jr.",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "Ian Thomas",
+        "position": "TE",
         "status": "Out"
       }
     ],
@@ -326,7 +374,19 @@
       {
         "player": "Omar Speights",
         "position": "LB",
-        "status": "Doubtful"
+        "status": "Out"
+      },
+      {
+        "player": "Myles Garrett",
+        "position": "DE",
+        "status": "Out"
+      }
+    ],
+    "MIN": [
+      {
+        "player": "Kyle Van Noy",
+        "position": "LB",
+        "status": "Out"
       }
     ],
     "NE": [
@@ -343,8 +403,35 @@
     ],
     "NYG": [
       {
-        "player": "J.J. McCarthy",
-        "position": "QB",
+        "player": "Korie Black",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Dawuane Smoot",
+        "position": "LB",
+        "status": "Doubtful"
+      }
+    ],
+    "PHI": [
+      {
+        "player": "Kenny Moore II",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Quinyon Mitchell",
+        "position": "CB",
+        "status": "Out"
+      },
+      {
+        "player": "Will Shipley",
+        "position": "RB",
+        "status": "Out"
+      },
+      {
+        "player": "DeVonta Smith",
+        "position": "WR",
         "status": "Out"
       }
     ],
@@ -362,6 +449,11 @@
     ],
     "SF": [
       {
+        "player": "Mykel Williams",
+        "position": "DE",
+        "status": "Out"
+      },
+      {
         "player": "Isaac Guerendo",
         "position": "RB",
         "status": "Out"
@@ -369,10 +461,32 @@
       {
         "player": "Christian McCaffrey",
         "position": "RB",
-        "status": "Doubtful"
+        "status": "Out"
+      },
+      {
+        "player": "Deebo Samuel Sr.",
+        "position": "WR",
+        "status": "Out"
+      }
+    ],
+    "SEA": [
+      {
+        "player": "DeMarcus Lawrence",
+        "position": "LB",
+        "status": "Out"
+      },
+      {
+        "player": "Josh Jobe",
+        "position": "CB",
+        "status": "Out"
       }
     ],
     "TB": [
+      {
+        "player": "Jacob Parrish",
+        "position": "CB",
+        "status": "Out"
+      },
       {
         "player": "Bucky Irving",
         "position": "RB",
@@ -380,6 +494,11 @@
       }
     ],
     "TEN": [
+      {
+        "player": "Cor'Dale Flott",
+        "position": "CB",
+        "status": "Out"
+      },
       {
         "player": "Carnell Tate",
         "position": "WR",
